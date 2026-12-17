@@ -1,0 +1,43 @@
+{
+  "case_years": 168,
+  "sector_records": 3360,
+  "household_records": 504,
+  "errors": {
+    "price_decomposition": 1.0332412196716962e-15,
+    "production": 6.054308981288366e-16,
+    "labour_marginal_value": 5.977371632213744e-15,
+    "labour": 3.505245430536579e-13,
+    "household_time": 1.3687062091345567e-16,
+    "income": 2.1203810986959982e-16,
+    "household_budget": 2.2114812431556049e-16,
+    "saving": 0.0,
+    "end_balance": 0.0,
+    "saving_propensity": 5.551115123125783e-17,
+    "redemption": 0.0,
+    "fund": 2.489879329616712e-16,
+    "orders": 2.1912554912688033e-16,
+    "absorption": 2.2011646593436e-12,
+    "imports": 4.276950142991959e-16,
+    "trade": 1.5572921404991618e-12,
+    "real_output": 4.2694806345380183e-16,
+    "income_expenditure": 3.298350590383743e-16,
+    "initial_claims": 0.0,
+    "initial_capital": 0.0,
+    "initial_projects": 0.0,
+    "capital_transition": 3.917570510877755e-16,
+    "lagged_orders": 0.0,
+    "claims_rollover": 0.0,
+    "two_goods": 6.144280935889887e-11
+  },
+  "sha256": {
+    "C02-04.jpg": "bce2dc23b49335e9bdc2e5cb5cdf9091dac8aeff6f1b5e2aa5f142585e92e322",
+    "C03-10.jpg": "832b20529251aab8c20e312d6dfb1e21c0f92de7b10c9c3705ef5d23a12f18d0",
+    "C03-11.jpg": "23692c0d898c841d1ff59b676614ff66533a76aa7373eaf73a63eb0cdd1a2e42",
+    "C03-15.jpg": "c17cdd274c9c7f456e8017717924a83611c47661707f0266846d7e2108aff6ca",
+    "C03-23.jpg": "59065013c5b2023d344560e4f6db1c788fba2796cd5067e1869ed317a28ecc91",
+    "C04-02.jpg": "72b4c093c48938075943302259ddecdade86194cfdd52cd12511c9edf8e11bcc",
+    "domestic.txt": "1e664ec78c750b71fa764621840cbb60c30405a25dc64980fa1c4a93ffdaef32",
+    "imports.txt": "9b45af3885e30024f87d5163b7c4c8a700b6ce909d1615b6cc1d063d189d6d52",
+    "value_added.txt": "28aa6c00959aad8d5c2a53faf8f85c57f3ff5af7e90a60f19d7767bf29131a4e"
+  }
+}

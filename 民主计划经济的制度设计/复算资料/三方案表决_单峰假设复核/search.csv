@@ -1,0 +1,5 @@
+﻿rule,candidates,profiles,deviations,sp_profiles,one_off,minimum_one_off,unresolved_map
+majority,6561,24,36,0,12,12,LMLMLHHH
+condorcet,9,24,36,0,12,12,LMLMLHHH
+cycle_M,1,24,36,0,24,24,LMMMLMHH
+cycle_E,1,24,36,0,12,12,LMLMLHHH

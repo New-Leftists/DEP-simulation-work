@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>全国计划协调需要多少 B300</title><style>
+*{box-sizing:border-box}body{font:16px/1.8 "Microsoft YaHei",sans-serif;margin:0;background:#f6f6ef;color:#183846}main,header div{max-width:1050px;margin:auto;padding:24px 4%}header{background:#133547;color:#f8f7ec;border-bottom:4px solid #e89a57}header small{color:#ffcf8e;letter-spacing:.14em}h1,h2,p{margin:0 0 .7em}h1{font:700 clamp(30px,5vw,48px)/1.4 SimSun,serif;margin:12px 0}h2{font-size:21px;margin-top:20px}.grid,.outputs{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0}.outputs{grid-template-columns:repeat(2,minmax(0,1fr))}section,article{border:1px solid #cadaD5;background:#fffefa;border-radius:8px;padding:20px}article{border-top:4px solid #007568}article:last-child{border-top-color:#bb622e}b{font-weight:700}label,small{font-size:14px;color:#43606e}label b{color:#006955;float:right}input{display:block;width:100%;accent-color:#006e5c}button{border:1px solid #8ba8a1;background:white;color:#195047;border-radius:4px;margin:3px 4px 4px 0;padding:8px 10px;cursor:pointer}strong{color:#006955}article b{font-size:30px;display:block;line-height:1.55}.note{background:#faf0dd;border-left:4px solid #b67232;padding:13px 19px;margin:18px 0}a{color:#006855}.number{font-variant-numeric:tabular-nums}.foot{font-size:14px}summary{cursor:pointer;color:#006e5c;font-weight:700}li{margin-bottom:.55em}@media(max-width:740px){.grid{grid-template-columns:1fr 1fr}.outputs{grid-template-columns:1fr}section,article{padding:15px}}@media(max-width:485px){.grid{grid-template-columns:1fr}}
+</style></head><body><header><div><small>容量估算　/　全国分层计划</small><h1>协调一轮生产，需要多少 B300？</h1><p>这里估算跨省生产、库存和运输的连续线性规划。变更产品粒度和决策时限，看什么条件下增加并行卡数有用。</p></div></header><main>
+<p><strong>现有模型实测</strong>　20 部门十年模型用本机 i9-14900KF 的 CPU，单条路径中位耗时 2.13 毫秒。两批核心扫描合计 135,168 条路径，运行两次均约 4.32 秒，未计入读写、额外检验与报告生成。下方全国算例增加了产品、空间和月份维度，以公开基准作工程外推。</p>
+<section><button onclick="preset(0)">月度协调</button><button onclick="preset(1)">产品细分十倍</button><button onclick="preset(2)">放宽到一夜</button><button onclick="preset(3)">卡速减半</button>
+<div id="controls" class="grid"></div><div class="number" id="size"></div></section>
+<div id="answer" class="outputs number" aria-live="polite"></div>
+<div class="note">两栏对应两道不同的合成试题。求解器、误差要求、数据分布、硬件差异都影响耗时。两者只作参考点，不构成上下界。以单张卡独立跑完一个情景为前提，按八张一台向上取整。未在 B300 上实测。</div>
+<details open><summary>公式与单位</summary><ol>
+<li>节点数 = 31 × 产品组数 × 月数。每节点假定生产、库存、短缺、进口和 4 条外运量共 8 个变量，3 条约束。预算按每节点 35 个非零系数估计，包括 20 个工艺投入、1 个产出、2 个库存项、短缺与进口各 1 项、8 个运输端点及 2 个其他资源项。这里把所有组合看成有效节点。</li>
+<li>显存工作量估算为 [32 字节 × 非零数 + 128 字节 ×（变量数 + 约束数）] × 3，包含正反两个稀疏矩阵、向量和假定的预处理余量。以 200 GB 为规划可用显存。实际分配需测量。</li>
+<li>单次秒数 ≈ 原试题端到端秒数 × 非零数比例 ÷ 相对卡速。每卡可完成的整个情景数 = 向下取整（窗口秒数 × 可调度率 ÷ 单情景串行总秒数）。总卡数 = 向上取整（并行情景数 ÷ 单卡可完成情景数）。默认每情景串行求解三次，可理解为先保基本需求，再保运行，最后优化成本。</li>
+<li>时限或内存不足时，需要拆分单个线性规划、采用多卡并行解同一题或放宽时限。该估算不涵盖整数选址、逐时电网、企业本地计划、通信、审计、模型训练及容灾。</li></ol></details>
+<h2>公开依据</h2><p class="foot"><a href="https://arxiv.org/pdf/2609.09108#page=5">Deza 等的 SHARDLP 预印本表 1</a>给出单张 H200 对供应链和生产库存题的端到端实测，分别为约 4.03 亿非零项、224 秒和约 5.00 亿非零项、2358 秒。附录说明这两题相对目标间隙容差约 1%。<a href="https://dam-cdn.nvd.orangelogic.com/AssetLink/1k0p832eq8r5ca0u5383ie5o4tp3bst1.pdf#page=5">NVIDIA Blackwell Ultra 规格表第 5 页</a>列示 HGX B300 单卡 270 GB、7.7 TB/s、原生 FP64 约 1.2 TFLOPS。默认把单卡相对 H200 的应用速度暂设为 1，未按低精度 AI 峰值折算。<a href="https://developer.nvidia.com/blog/scaling-decision-optimization-to-100-million-variables-and-beyond-with-mpdlp-in-nvidia-cuopt/">cuOpt 多卡实测讨论</a>说明分区和通信会改变端到端加速。</p></main>
+<script>
+const $=id=>document.getElementById(id);
+const fields=[['goods','产品组数',1000,100000,1000,10000,''],['months','月度窗口',1,24,1,12,' 月'],['s','并行情景',1,256,1,32,' 个'],['stages','每情景串行求解',1,12,1,3,' 次'],['hours','计算时限',.5,24,.5,2,' 小时'],['avail','可调度率',30,100,5,70,'%'],['speed','单卡相对 H200 速度',.25,2,.25,1,' 倍']];
+$('controls').innerHTML=fields.map(([id,name,min,max,step,val])=>'<label>'+name+'<b id="'+id+'v"></b><input type="range" id="'+id+'" value="'+val+'" min="'+min+'" max="'+max+'" step="'+step+'"></label>').join('');
+function estimate(){
+ const v={};
+ for(const [id,,,,,,unit] of fields){v[id]=Number($(id).value);$(id+'v').textContent=v[id].toLocaleString('zh-CN')+unit;}
+ const n=v.goods*31*v.months,nnz=35*n,mem=3*(32*nnz+128*11*n)/1e9;
+ $('size').innerHTML='<strong>'+(n/1e4).toFixed(1)+' 万节点</strong>　'+(8*n/1e4).toFixed(1)+' 万变量　'+(nnz/1e8).toFixed(3)+' 亿非零项　约 '+mem.toFixed(1)+' GB / 情景';
+ $('answer').innerHTML=[['供应链题折算',224,403000100],['生产库存题折算',2358,500049700]].map(([name,time,ref])=>{
+ const sec=time*nnz/ref/v.speed;
+ const duration=v.stages*sec,count=Math.floor(3600*v.hours*v.avail/100/duration);
+ const cards=Math.ceil(v.s/Math.max(1,count));
+ return '<article>'+name+'<b>'+(mem>200?'需分区或多卡':!count?'单卡来不及':cards+' 张 B300')+'</b><p>'+(mem>200||!count?'无法只靠并行情景完成':'按八卡整机约 '+Math.ceil(cards/8)+' 台')+'</p><small>单次 '+sec.toFixed(1)+' 秒　·　每情景 '+(duration/60).toFixed(1)+' 分钟<br>本轮共 '+(duration*v.s/3600).toFixed(2)+' 卡时，未计调度损耗</small></article>';
+ }).join('');
+}
+function preset(k){fields.forEach(([id,,,,,val])=>$(id).value=val);if(k===1)$('goods').value=100000;if(k===2)$('hours').value=8;if(k===3)$('speed').value=.5;estimate();}
+$('controls').oninput=estimate;estimate();
+</script></body></html>

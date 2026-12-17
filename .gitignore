@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+/build/
+/计划经济理论基础与应用/
+*.zip
+**/results/part_[0-9]*.csv

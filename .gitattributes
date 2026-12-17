@@ -1,0 +1,8 @@
+# Preserve original manuscript bytes and the exported UTF-8 tables, including BOM and line endings.
+* -text
+*.png binary
+*.jpg binary
+*.pdf binary
+*.csv linguist-generated=true
+_book/*.png linguist-generated=true
+*.template linguist-language=HTML

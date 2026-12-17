@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>民主计划实验 · 分配与申报</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f0;color:#18383a;font:16px/1.72 'Microsoft YaHei',sans-serif}main,header>div{width:min(1100px,92%);margin:auto}header{background:#143a40;color:#f9faf5;padding:34px 0 29px}header small{color:#a2d3c8;letter-spacing:.2em}h1{font-size:clamp(26px,4vw,40px);line-height:1.3;margin:.35em 0}h2{font-size:20px;line-height:1.4;margin:0 0 14px}p{margin:.5em 0}header p{max-width:880px;color:#daeae7}main{padding:25px 0 45px}.controls,.pair{display:grid;gap:16px}.controls{grid-template-columns:repeat(3,1fr)}.pair{grid-template-columns:repeat(2,1fr)}.controls label,article,section{border:1px solid #d1ded7;background:#fffefa;border-radius:12px;padding:20px}.controls strong{float:right;color:#046d5d;font-variant-numeric:tabular-nums}input{accent-color:#147f71;width:100%;margin:15px 0 6px;cursor:pointer}.hint,small,footer{font-size:14px;color:#506b68}button{color:#185755;border:1px solid #a5c6c0;font:inherit;background:#f7fbf9;border-radius:24px;padding:5px 15px;cursor:pointer}button:hover,button:focus-visible{background:#ddf1eb}nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px}.key{font-size:13px;color:#54807a;letter-spacing:.09em}.meter{height:29px;display:flex;border-radius:5px;overflow:hidden;color:white;font-variant-numeric:tabular-nums;margin:13px 0 11px}.meter span{text-align:center;background:#207972}.meter span+span{background:#395978}.metrics{display:flex;gap:22px;flex-wrap:wrap;margin:8px 0 14px}.metrics b{display:block;font-size:26px;line-height:1.3}.bad{color:#a44422}.ok{color:#076859}section{margin-top:18px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}td,th{padding:8px 12px;text-align:right;border-bottom:1px solid #d8e5de}th{font-weight:500;background:#edf4ef}td:first-child,th:first-child{text-align:left}.note{border-left:4px solid #bd8435;background:#fff9e9;padding:11px 15px;margin-top:16px}summary{cursor:pointer;font-weight:bold}li{margin:6px 0}footer{margin-top:18px}a{color:#066960}output{display:block}input:focus-visible,button:focus-visible{outline:3px solid #946940;outline-offset:4px}article:nth-child(2){border-top:4px solid #137667}article:first-child{border-top:4px solid #655a42}
+@media(max-width:770px){.controls,.pair{grid-template-columns:1fr}.controls label,article,section{padding:15px}nav button{font-size:14px}header{padding:22px 0}.controls{gap:8px}}
+</style></head><body>
+<header><div><small>民主计划经济研究　 /　 机制设计实验</small><h1>多报需求，能多得多少？</h1><p>两个生产单位共用一批零件。每家本期需要 48 件或 96 件，只有自己知道真实需要。比较两种分配规则，看看虚报能否获利，再让程序筛选符合条件的规则。</p></div></header>
+<main><div class="controls">
+<label>可用零件<strong id="sv"></strong><input id="stock" type="range" min="96" max="144" value="120" step="6"><span class="hint">每家只能申报 48 件或 96 件。</span></label>
+<label>多领一件的价值<strong id="rv"></strong><input id="storage" type="range" min="0" max="0.5" value="0" step="0.05"><span class="hint">满足本期需求每件价值 1。多领的零件可以留作库存。</span></label>
+<label>允许的最大虚报收益<strong id="ev"></strong><input id="eps" type="range" min="0" max="16" value="0" step="0.5"><span class="hint">取 0 时要求任何单方虚报都不能提高自身效用。</span></label>
+</div>
+<nav><button onclick="preset(120,0,0)">恢复初始情况</button><button onclick="preset(120,0,4)">容许 4 点收益</button><button onclick="preset(120,0.25,0)">库存也有价值</button><button onclick="preset(120,0.25,6)">放宽限制再搜索</button></nav>
+<output aria-live="polite" id="result"></output>
+<section><details open><summary>自动设计的范围和检验条件</summary>
+<ol><li>两家地位相同。总申报量不超过库存时按申报分配，多余留在公共仓库。超额申报时用完库存，不给任何一方超过申报的数量。两家同报 96 件就平分。</li>
+<li>仅剩一个待设计的整数 x，即一方报 48 件、另一方报 96 件时，小额申报方拿多少。程序枚举从总库存减 96 到 48 的所有整数，大额申报方获得其余零件。</li>
+<li>对每个 x，枚举本方两种真实需求和另一方两种申报。用“虚报效用减真报效用”计算收益，和零取最大值。两家对称，只需检验一方的四种情况。效用等于本期使用量加上库存价值乘以超领量。</li>
+<li>筛除超过容许收益的规则。在剩余规则中，选择一低一高都真报时两家需求满足率较小者尽可能高的方案。若并列，优先选最大虚报收益较低的方案，再选 x 较小的方案。该目标是一次明确的公平选择，可以换成别的公共目标。</li>
+<li>真报无损允许真报与虚报一样好。它无法确保大家一定真报。模型只检验单期单方偏离，无核查、处罚、交易或跨期承诺。无解只针对上述规则范围。</li></ol>
+</details></section>
+<footer>教学算例，数据为构造值，全部运算在本地进行。思路可对照 <a href="https://www.cse.iitb.ac.in/~swaprava/courses/cs6001/sprumont91.pdf">Sprumont 的均匀分配规则</a> 与 <a href="https://ijcai.org/proceedings/2016/68">无货币自动机制设计</a>。这里的效用设定、目标和规则范围由本算例给定。</footer>
+</main><script>
+const needs = [48,96];
+function allocate(a,b,stock,small) {
+  if (a+b<=stock) return [a,b];
+  if (a===b) return [stock/2,stock/2];
+  return a===48 ? [small,stock-small] : [stock-small,small];
+}
+function utility(amount,need,storage) {
+  return Math.min(amount,need)+storage*Math.max(0,amount-need);
+}
+function evaluateRule(stock,small,storage) {
+  const cases=[];
+  // 交换两单位的标号不改变规则，故只需检验一方。
+  for (const need of needs) for(const other of needs) {
+    const lie=144-need;
+    const honestAmount=allocate(need,other,stock,small)[0];
+    const falseAmount=allocate(lie,other,stock,small)[0];
+    const gain=Math.round((utility(falseAmount,need,storage)-utility(honestAmount,need,storage))*20)/20; // 滑块精度为 0.05
+    cases.push({need,other,lie,honestAmount,falseAmount,gain});
+  }
+  const regret=Math.max(0,...cases.map(e=>e.gain));
+  const coverage=Math.min(small/48,(stock-small)/96);
+  return {small,big:stock-small,regret,coverage,cases};
+}
+function searchRules(stock,storage,epsilon){
+  const all=[];
+  for(let x=stock-96;x<=48;x++) all.push(evaluateRule(stock,x,storage));
+  const allowed=all.filter(r=>r.regret<=epsilon+1e-9);
+  const ordered=rules=>[...rules].sort((a,b)=>b.coverage-a.coverage || a.regret-b.regret || a.small-b.small);
+  const minRegret=Math.min(...all.map(r=>r.regret));
+  const fallback=ordered(all.filter(r=>r.regret<=minRegret+1e-9))[0];
+  return {all,allowed,best:ordered(allowed)[0],fallback,base:evaluateRule(stock,stock/3,storage)};
+}
+const get=id=>document.getElementById(id);
+const fmt=x=>Number(x.toFixed(2)).toString();
+const percent=x=>(100*x).toFixed(1)+'%';
+const signed=x=>(x>0?'+':'')+fmt(x);
+function card(title,subtitle,r,stock,info) {
+  return '<article><div class="key">'+subtitle+'</div><h2>'+title+'</h2><div>申报 48 件一方得 '+r.small+' 件，申报 96 件一方得 '+r.big+' 件</div>'+
+  '<div class="meter"><span style="width:'+percent(r.small/stock)+'">'+r.small+'</span><span style="flex:1">'+r.big+'</span></div>'+
+  '<div class="metrics"><div><small>两者中较低的满足率</small><b>'+percent(r.coverage)+'</b></div><div><small>最大单方虚报收益</small><b class="'+(r.regret>0?'bad':'ok')+'">'+fmt(r.regret)+'</b></div></div>'+info+'</article>';
+}
+function describe(rule){
+  if(rule.regret<1e-9) return '逐项检验均未发现有利的虚报。某些情况下，虚报与真报的效用可以相同。';
+  const c=rule.cases.find(z=>Math.abs(z.gain-rule.regret)<1e-9);
+  return '当对方报 '+c.other+' 件，本方实际需要 '+c.need+' 件却报 '+c.lie+' 件，所得从 '+c.honestAmount+' 件变为 '+c.falseAmount+' 件，效用增加 '+fmt(c.gain)+'。';
+}
+function render(){
+  const stock=+get('stock').value,storage=+get('storage').value,eps=+get('eps').value;
+  get('sv').textContent=stock+' 件'; get('rv').textContent=fmt(storage); get('ev').textContent=fmt(eps);
+  const res=searchRules(stock,storage,eps), r=res.best||res.fallback;
+  const info='共 '+res.all.length+' 条候选规则，'+res.allowed.length+' 条通过约束。';
+  const label=res.best?'按条件选出的分配规则':'没有合格规则，展示虚报收益最小者';
+  let result='<div class="pair">'+card('按申报比例分配','01　分析给定规则',res.base,stock,describe(res.base))+
+    card(label,'02　自动搜索规则',r,stock,info+describe(r))+'</div>';
+  result+='<section><h2>逐项检验　·　'+(res.best?'选出规则':'未通过的备选规则')+'</h2><p class="hint">检验本方能否改变申报而获益。最后一列按实际需要计算，正数表示有动机虚报。</p><div class="scroll"><table><thead><tr><th>真实需要</th><th>对方申报</th><th>真报所得</th><th>改报所得</th><th>效用变化</th></tr></thead><tbody>';
+  for(const c of r.cases)result+='<tr><td>'+c.need+'</td><td>'+c.other+'</td><td>'+c.honestAmount+'</td><td>'+c.falseAmount+'</td><td class="'+(c.gain>0?'bad':'ok')+'">'+signed(c.gain)+'</td></tr>';
+  result+='</tbody></table></div>';
+  let message;
+  if(!res.best)message='这组规则至少会留下 '+fmt(r.regret)+' 点虚报收益。若坚持更严格的要求，需要改变规则范围，例如对可核实的剩余物资设回收机制。';
+  else if(stock===144)message='库存足以满足两家各报 96 件以外的所有情形。即便 48 和 96 的组合刚好够分，也要检验改变申报能否囤货。';
+  else if(r.regret>0)message='当前方案允许虚报的收益不超过 '+fmt(eps)+'，仍存在有利可图的单方偏离。比较两张卡的满足率，看清放宽约束换来了什么。';
+  else message='满足率指标是在一方需 48 件、另一方需 96 件且双方真报时计算的。把多领一件的价值调高，可以检查制度结论对囤货动机的依赖。';
+  get('result').innerHTML=result+'<div class="note">'+message+'</div></section>';
+}
+function preset(a,b,c){get('stock').value=a;get('storage').value=b;get('eps').value=c;render()}
+document.querySelectorAll('input').forEach(e=>e.addEventListener('input',render));render();
+</script></body></html>

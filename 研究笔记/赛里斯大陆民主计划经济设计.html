@@ -1,0 +1,622 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共同决定投资｜中国大陆民主计划经济设计</title>
+<style>
+:root{--text:#182e3a;--paper:#faf9f4;--muted:#526470;--line:#d6ddd8;--jade:#006e61;--light:#e2f1e9;--navy:#123248;--clay:#a44329;--gold:#f2bc69;--serif:'Source Han Serif SC','Songti SC','Noto Serif CJK SC','SimSun',serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:17px/1.88 'Microsoft YaHei','PingFang SC',sans-serif;text-wrap:pretty}html{scroll-padding-top:68px}a{color:var(--jade);text-underline-offset:4px}a:hover{color:var(--clay)}strong{font-weight:700}h1,h2,h3,h4,p{margin:0}p{margin-bottom:1em}h1,h2,h3{line-height:1.4;letter-spacing:.015em}h2,h1{font-family:var(--serif);font-weight:800}h2{font-size:clamp(26px,2.6vw,37px);margin:8px 0 20px}h3{font-size:21px;margin:1.65em 0 .7em}h4{font-size:17px}small,.small,figcaption{font-size:14px;line-height:1.74;color:var(--muted)}sup a{text-decoration:none}button,select,input{font:inherit;accent-color:var(--jade)}button,select{font-size:14px;line-height:1.5;padding:8px 14px;border:1px solid #a5b8b4;background:#fff;color:var(--text);border-radius:6px;cursor:pointer;max-width:100%}button:hover,button.active{background:var(--light);border-color:var(--jade)}button.active{font-weight:bold;color:var(--jade)}button.primary{background:var(--jade);color:white;border-color:transparent}button.primary:hover{background:#004e46}input[type=range]{width:100%;min-width:60px;cursor:pointer;display:block;margin:10px 0 8px}button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #d3902d;outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50;background:#faf9f4f7;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);height:57px;padding:0 max(4%,calc((100% - 1420px)/2));font-size:14px}.top a{text-decoration:none;font-weight:700;color:var(--text)}.top .brand{display:flex;align-items:center;gap:10px}.stamp{width:22px;height:22px;background:linear-gradient(90deg,#1f5564 46%,transparent 46% 54%,#087761 54%) top/100% 46% no-repeat,linear-gradient(90deg,#ba5036 46%,transparent 46% 54%,#1f5564 54%) bottom/100% 46% no-repeat}.top button{padding:4px 10px;margin-left:14px;background:none}.top progress{position:absolute;left:0;bottom:-2px;width:100%;height:3px;border:none;appearance:none}.top progress::-webkit-progress-bar{background:transparent}.top progress::-webkit-progress-value{background:var(--clay)}
+.hero{background:#123248;color:#fff;overflow:hidden;border-bottom:5px solid #cc7449}.lead{width:min(92%,1420px);margin:auto;display:grid;grid-template-columns:1fr 48%;align-items:center;gap:2%;min-height:414px}.lead>div{padding:48px 0}.eyebrow,.no{font-size:13px;letter-spacing:.13em;font-weight:bold;color:var(--clay);display:block}.hero .eyebrow{color:#ecd097}.hero h1{font-size:clamp(39px,4.6vw,70px);letter-spacing:.045em;color:#fff9e9;margin:12px 0}.hero p{color:#d7e8e7;max-width:35em;font-size:clamp(16px,1.28vw,20px);line-height:1.8}.hero a{color:#ffdc9e;font-size:15px;text-decoration:none;display:inline-block;margin:4px 23px 0 0;border-bottom:1px solid #af9469}.scene{display:block;width:100%;height:auto}
+.wrap{width:min(92%,1420px);margin:auto;display:grid;grid-template-columns:216px minmax(0,1fr);gap:5%}aside{align-self:start;position:sticky;top:76px;max-height:calc(100vh - 88px);overflow:auto;padding:16px 0 30px}aside a{display:flex;align-items:center;gap:12px;font-size:14px;text-decoration:none;line-height:1.55;padding:10px 9px;border-left:2px solid var(--line);color:var(--muted)}aside a b{font:14px Georgia;color:#945338}aside a.sel{background:#e3eee7;color:var(--jade);border-color:var(--jade);font-weight:bold}aside .cap{padding:4px 0 13px;font-size:13px;font-weight:700;letter-spacing:.2em}aside .small{font-size:12px;padding:18px 5px}main{min-width:0;padding-bottom:70px}section{border-top:1px solid #9ab5b2;padding:48px 0 45px}section:first-child{border:none}section>:last-child,.box>:last-child,.lab>:last-child,details>:last-child,.note>:last-child,.split>div>:last-child{margin-bottom:0}section>p,.read{max-width:61em}
+.intro{color:#395464;font-size:1.12em;line-height:1.85}.quote{padding:22px 25px;color:#184b47;background:#e5f0ea;border-left:4px solid #118675;font-size:18px;margin:20px 0}.note{padding:17px 22px;background:#f7ecda;border-left:4px solid #c57f3f;margin:20px 0;font-size:16px}.note strong{color:#853a21}
+.split,.third,.metrics,.tiles{display:grid;gap:16px;margin:20px 0}.split{grid-template-columns:repeat(2,minmax(0,1fr))}.third{grid-template-columns:repeat(3,minmax(0,1fr))}.tiles,.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.box,.lab{border:1px solid var(--line);background:#fffefa;border-radius:9px;padding:22px;min-width:0}.box{font-size:16px}.box h3,.lab h3{margin:0 0 10px}.box h3{font-size:18px;color:var(--jade)}.box p{margin-bottom:.6em}.box .no{font-size:12px;margin-bottom:9px}.tile{border-top:3px solid #358a7f;padding:9px 0}.tile b,.metric b{display:block;color:var(--navy);font:700 clamp(24px,2.15vw,35px)/1.4 Georgia,'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}.tile b span,.metric b span{font-size:14px;font-weight:400}.tile p{margin:5px 0;font-size:15px;line-height:1.7}.metric{border-right:1px solid var(--line);min-width:0}.metric:last-child{border:0}.metric b{font-size:clamp(22px,2vw,31px)}.metric small{display:block}
+.scroll{overflow:auto;margin:20px 0;border-radius:6px;border:1px solid var(--line)}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.73;text-align:left;min-width:620px;font-variant-numeric:tabular-nums}th,td{padding:12px 15px;vertical-align:top;border-bottom:1px solid var(--line)}th{background:var(--navy);color:white;font-weight:500;text-align:left;white-space:nowrap}td:first-child{font-weight:700;min-width:105px;color:#174b53}td{background:#fffefa}tr:nth-child(even) td{background:#eff3f0}tr:last-child td{border-bottom:0}tr.chosen td{background:#d8eee4;color:#11574d}tr:hover td{background:#f7eddc}table.num{min-width:730px;font-size:14px}table.num td,table.num th{padding:8px 10px;text-align:right;white-space:nowrap}table.num td:first-child,table.num th:first-child{text-align:left}td button{font-size:13px;padding:2px 8px}ol,ul{padding-left:1.45em}li{margin:.47em 0}li::marker{font-weight:bold;color:var(--clay)}
+details{margin:16px 0;padding:0 20px;border:1px solid #cedbd7;border-radius:6px;background:#fffefa;font-size:16px;min-width:0}details[open]{padding-bottom:20px}summary{cursor:pointer;font-weight:bold;color:#225e59;padding:13px 0;line-height:1.7}details h3{font-size:18px;margin:14px 0 7px}.eq{background:#eef3f1;color:#193847;padding:14px 17px;margin:12px 0;overflow-x:auto;line-height:1.8;font-family:Cambria,'Times New Roman','Microsoft YaHei',serif;font-size:18px;font-variant-numeric:tabular-nums;border-radius:4px}.eq sub,.eq sup{line-height:0}.lab{border-top:4px solid var(--jade);box-shadow:0 9px 30px #142f4007;margin:24px 0;padding:clamp(16px,2.2vw,28px)}.labtitle{display:flex;gap:10px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}.flag{display:inline-block;border:1px solid #99beba;background:#ecf6f0;color:#155b52;font-size:13px;line-height:1.5;padding:3px 9px;border-radius:20px}.flag.demo{background:#fdf2df;color:#883a23;border-color:#deb07b}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px 25px;margin:19px 0;background:#eff4f1;padding:18px;border-radius:7px}label{font-size:14px;font-weight:500;display:block}label b{color:var(--jade);float:right;font-weight:700}label select{margin-top:6px;width:100%;padding:6px 7px}.statline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.bar{background:#e7ede9;height:10px;border-radius:2px;overflow:hidden;margin:5px 0 9px}.bar i{display:block;height:100%;background:#148373}.bar i.b{background:#4b718e}.bar i.c{background:#c37646}.green{color:var(--jade)}.red{color:var(--clay)}.ledger{padding:15px 18px;background:#f3f6f4;border-radius:6px}.strongline{border-top:1px solid var(--line);padding-top:10px}.row{display:grid;grid-template-columns:6em 1fr 8em;gap:12px;align-items:center;font-size:14px;margin:9px 0}.row strong{text-align:right;font-variant-numeric:tabular-nums}.row .bar{margin:0}.stack{display:flex;height:34px;overflow:hidden;border-radius:5px;margin:14px 0}.stack i{display:grid;place-items:center;color:white;font-style:normal;font-size:14px}.chain{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:22px 0}.chain div{padding:15px 14px 20px;background:#e5efe9;font-size:15px;line-height:1.72}.chain div:nth-child(2n){background:#e5edf2}.chain b{font-size:17px;display:block;margin-bottom:6px}.chain .no{margin-bottom:5px}.keys{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 15px}.keys span{display:inline-block;background:#dff0e9;color:#0b5c50;border-radius:4px;padding:4px 9px;font-size:14px}.keys span.off{background:#eef0ee;color:#52616d}.refs{font-size:15px}.refs li{margin:11px 0}.foot{background:var(--navy);color:white;padding:26px;border-radius:7px;margin-top:18px}.foot a{color:#ffdf9e}#menu{display:none}
+@media(max-width:1060px){.wrap{display:block;width:min(92%,920px)}aside{display:none}#menu{display:inline-block;font-size:14px;width:108px;padding:4px}.top{padding:0 4%}.lead{min-height:350px}.hero a{margin-right:12px}}
+@media(max-width:740px){.lead{display:block}.lead>div{padding:30px 0 0}.scene{max-height:210px;margin:0 auto}.hero h1{font-size:clamp(31px,8.9vw,45px)}.top .brand{font-size:13px;gap:7px}.top .wide,.wide{display:none}.top button{margin-left:4px}.top #menu{width:92px}.top{height:49px}.stamp{width:17px;height:17px}.split,.third,.controls{grid-template-columns:1fr}.tiles,.metrics,.chain{grid-template-columns:1fr 1fr}.metric:nth-child(2){border:0}body{font-size:16px}section{padding:33px 0}.row{grid-template-columns:5em 1fr 6em;font-size:13px;gap:6px}.lab{padding:14px}.controls{padding:14px;gap:12px}.box{padding:16px}.quote{padding:16px;font-size:16px}details{padding:0 12px}th,td{padding:9px 11px}.metric b{font-size:22px}.scene{margin-top:6px}.eq{font-size:16px}.actions{gap:6px}button{padding:7px 10px}.labtitle h3{margin:0}.labtitle{margin-bottom:14px}.small,small{font-size:13px}}
+@media print{body{background:white;font-size:10.5pt;line-height:1.6}.top,aside,.actions,input,button,select,.hero a{display:none!important}.wrap,.lead{display:block;width:100%}.hero{background:white;color:#173443}.hero h1,.hero p,.hero .eyebrow{color:#18383a}.hero h1{font-size:30pt}.lead>div{padding:5px 0}.scene{display:none}section{padding:14px 0}h2,h3,h4,summary{break-after:avoid}table,table.num{min-width:0;font-size:8pt;white-space:normal!important}table.num td,table.num th,td,th{white-space:normal;padding:4px 5px}th{background:#eee;color:#111}tr,.box,.note,.quote,.eq,.metrics{break-inside:avoid}.scroll,.eq{overflow:visible}details,.box,.chain div{font-size:10pt}.lab{box-shadow:none;padding:10px}details{padding:0 12px}.foot,.foot a{background:white;color:#164533}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}a{color:#144750;text-decoration:none}.controls{gap:8px}.row{font-size:9pt}.tiles{grid-template-columns:repeat(4,1fr)}@page{size:A4;margin:15mm}}
+@media print{.lead{min-height:0}td button{display:inline!important;border:none;background:transparent;padding:0;font-weight:700;font-size:8pt}table.num td:first-child{min-width:0}#prrows td:first-child{width:24%}.metric b{font-size:16pt}.chain{grid-template-columns:1fr 1fr}.chain div{break-inside:avoid}.statline label{display:none}}.metric b{overflow-wrap:anywhere}.no{font-variant-numeric:tabular-nums}#answer .statline{border-bottom:1px solid #dbe4df;font-size:15px;padding:3px 0}#answer .statline:last-child{border-bottom:none}@media(max-width:480px){.top button{font-size:13px;padding:5px 6px}.top #menu{width:74px}.chain{grid-template-columns:1fr}.ledger{padding:9px 12px}#answer .statline{gap:0}#answer .statline span:first-child{width:100%;font-size:13px;color:#536776}.metric b{font-size:20px}.metrics{gap:13px 6px}.metric b span{font-size:12px}.eq{overflow-wrap:anywhere}}@media(max-width:345px){.stamp{display:none}.top #menu{width:62px}}
+#motion{white-space:nowrap;min-height:40px}#voting .controls{padding:15px;gap:14px}#voting label{min-width:0}#voting{border-top-color:#bd5835}#voting #greenMotion{color:#8f391f;border-color:#c87c63;background:#fff3ec}button:disabled{color:#6c7877;cursor:default;background:#f5f5f5}#voting .ledger{margin-top:10px}.lab h3{scroll-margin-top:70px}@media (max-width:740px){.top #menu{font-size:13px}#motion{font-size:13px}#voting #votes{grid-template-columns:1fr!important}}@media print{#voting #votes{grid-template-columns:1fr 1fr!important}}
+</style></head><body>
+<div class="top"><a class="brand" href="#top"><span class="stamp"></span>民主计划经济<span class="wide">　/　中国大陆方案</span></a><div><a class="wide" href="#projects">试排预算</a><select id="menu" aria-label="选择章节"><option value="top">目录</option></select><button id="detailToggle">展开推导</button><button class="wide" onclick="print()">打印</button></div><progress max="1" value="0" id="progress" aria-label="阅读进度"></progress></div>
+<header class="hero" id="top"><div class="lead"><div><span class="eyebrow">中国大陆　 /　 一套可修改的制度草案</span><h1>共同决定投资</h1><p>当一座城市的钱只够做一部分事，谁有权决定先建学校、先办养老，还是先改电网？从这笔预算出发，设计十几亿人共同参与的经济制度。</p><a href="#choice">先看制度选择 ↓</a><a href="#projects">分配 100 亿元 ↓</a><a href="#equal">比较 31 地拨款 ↓</a></div>
+
+<svg class="scene" viewBox="0 0 660 380" role="img" aria-label="一座城市、一条铁路和周边乡村共享电网与河流的示意图">
+<defs><pattern id="win" width="12" height="14" patternUnits="userSpaceOnUse"><rect width="5" height="7" fill="#b3decc" opacity=".72"/></pattern><pattern id="wind" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="6" height="4" fill="#e1a165"/></pattern><g id="turbine" fill="#d2e8df"><path d="M-3 87L-1 2 1 2 3 87M-2-2L-4-38 0-54 3-5M3-2L36 16 45 28 1 4M-3 0L-33 21-47 25-4-4"/><circle r="5" fill="#f4bf76"/></g><g id="house" fill="#e8e1bd"><rect width="33" height="16" y="1"/><path d="M-5 1L8-10H30L39 1" fill="#df8865"/><path d="M5 8h6v9H5M19 7h9v5h-9" fill="#315464"/></g></defs>
+<g fill="none" stroke="#48717a" stroke-dasharray="2,7"><circle cx="348" cy="194" r="146"/><circle cx="348" cy="194" r="171"/><path d="M14 115H640M14 201H640M14 284H640M203 60V336M494 60V336"/></g>
+<circle cx="383" cy="130" r="76" fill="#efb365"/><path d="M8 205Q112 129 185 176T315 154Q350 137 420 174T548 144Q575 132 651 171V308H8" fill="#285665"/>
+<path d="M9 224Q116 165 209 197T426 197Q558 126 651 197V315H9" fill="#33766e"/>
+<use href="#turbine" transform="translate(534 100) scale(1.1)"/><use href="#turbine" transform="translate(604 141) scale(.64)"/><use href="#turbine" transform="translate(470 161) scale(.5)"/>
+<path d="M24 271V170H72V271M84 271V102H146V271M163 271V67H203V271M219 271V143H277V271M288 271V182H325V271" fill="#326571"/>
+<path d="M168 74h30v169h-30M91 110h47v153H91M224 151h49v107h-49" fill="url(#win)"/>
+<path d="M46 281V192H105V281M130 281V155H187V281M213 281V211H297V281" fill="#163d4c"/>
+<path d="M52 198h47v74H52M139 163h38v112h-38M220 223h66v46h-66" fill="url(#wind)"/>
+<path d="M297 269V223L346 200V222L399 200V222L451 200V269" fill="#f3e8c9"/><path d="M309 233h131v15H309" fill="url(#wind)"/>
+<g><use href="#house" x="514" y="226"/><use href="#house" x="570" y="212"/><use href="#house" x="611" y="235"/></g>
+<path d="M8 273Q180 287 324 270T652 256V337H8" fill="#0f4d52"/>
+<g fill="none" stroke="#b8d4b1" stroke-width="1.3"><path d="M359 334Q477 251 651 264M427 334Q506 269 651 274M493 334Q549 286 651 286M551 334Q584 306 651 298M617 334L651 312"/></g>
+<path d="M40 335Q82 304 246 304T458 259L485 259Q475 304 318 316T202 335" fill="#82c5bf"/>
+<g stroke="#9ebbb8" stroke-width="4"><path d="M18 288H491M55 288V336M140 288V336M225 288V336M310 288V336M395 288V314"/></g>
+<path d="M113 282l18-19h235q28 1 46 19z" fill="#ecebd7"/><path d="M136 269H380l9 7H131" fill="#318078"/><path d="M190 263V283M278 263V283M346 263V283" stroke="#f8e8ce" stroke-width="4"/>
+<path d="M68 156Q148 24 287 112T544 87" fill="none" stroke="#f8d99c" stroke-width="1.7" stroke-dasharray="4 5"/>
+<g fill="#fcdb9d" stroke="#133646" stroke-width="2"><circle cx="68" cy="156" r="6"/><circle cx="287" cy="112" r="6"/><circle cx="544" cy="87" r="6"/></g><g fill="#cce2dc" style="font:15px Microsoft YaHei,sans-serif;letter-spacing:3px"><text x="35" y="362">居住与照护</text><text x="264" y="362">产业与交通</text><text x="509" y="362">能源与农业</text></g></svg></div></header>
+<div class="wrap"><aside><div class="cap">阅读路线</div><nav id="chapters"></nav><div class="small">可以跳读，也可以改动试算。<br>数值算例均在本机运行。<br>联网仅在点击外部来源时需要。</div></aside><main>
+<section id="choice" data-name="我会怎样选"><span class="no">00　制度选择</span><h2>让社会决定新增能力，让人保留日常选择</h2>
+<p class="intro">我选择一种<strong>以社会统筹净投资为核心的民主混合经济</strong>。把未来十年要增加、维持和退出的生产能力放到公共决策中。对日常生产保留多种协调办法，对个人选择设置具有司法保障的边界。</p>
+<div class="third"><div class="box"><span class="no">交给公众</span><h3>改变未来的决定</h3><p>地铁通向哪里，电网如何改造，养老服务对谁免费，公共资本能投向哪些行业。公众决定优先次序，并可罢免失职的代理人。</p></div><div class="box"><span class="no">交给工作场所</span><h3>怎样完成承诺</h3><p>职工与专业团队决定工艺、班组、供应商和排班。跨出厂界的污染、搬迁和公共资金使用，要让其他受影响者加入决定。</p></div><div class="box"><span class="no">留给个人</span><h3>生活和退出的自由</h3><p>人可以拒绝工作、离开单位、迁居、组织工会、创业和改变消费。没有年度私人购物清单，基本服务不以政治态度或完成指标为条件。</p></div></div>
+<p>我把“优良”具体化为四道有先后次序的检验。第一，基本权利不可拿来换取更高产量。第二，照护、食物、基本能源和生态底线必须能兑现。第三，让处境最差的人和地区得到实质改善。第四，在通过前三项的方案中，权衡生产率、创新、闲暇和风险。把增长排在基本权利之后，意味着有时会放弃短期产出更高的工程。</p>
+<div class="quote"><strong>这套制度有一个可以检验的边界。</strong>即使一项投资很赚钱，只要它超过了所在流域的取水上限，就无法购买额外的破例资格。反过来，即使某项计划通过了全国表决，也没有人能被指定到这家工厂上班。</div>
+<p><strong>想先试一下决策权有多大？</strong> 直接看<a href="#voting">第 05 节的模拟表决</a>。点“载入基准节能替代案”，你能通过一个无论怎样调评分权重都拿不到第一的组合。再看<a href="#finance">第 08 节</a>，算一笔 99 亿元工程建成之后还要付多少。</p><h3>为什么需要为中国大陆单独设计</h3>
+<div class="tiles"><div class="tile"><small>2025 年末人口</small><b>14.05 <span>亿人</span></b><p>不可能让居民逐项审批全国物资，代表授权必须可追溯。</p></div><div class="tile"><small>65 岁及以上</small><b>2.24 <span>亿人</span></b><p>护理工时、基层服务半径要和建设资金同时入账。</p></div><div class="tile"><small>跨省流动的外出农民工</small><b>6,765 <span>万人</span></b><p>学位、医疗与预算参与权随常住地安排，原乡集体权另计。</p></div><div class="tile"><small>地方一般公共预算支出占比</small><b>85 <span>%</span></b><p>县市承担大量执行工作，必须有预算和提案权，并能向上追偿。</p></div></div>
+<p class="small">数据为 2025 年全国背景，采用国家统计局和财政部公布口径。“跨省流动的外出农民工”只指该统计群体。地方支出包括使用上级转移支付形成的支出。<a href="#sources">数据与文献出处</a></p>
+<p>下文假设社会经自由制宪建立新机构，保留大陆的人口分布、产业网络、家庭财产、对外联系和既有合同作为起点。制度参数均为我的设计选择，可在试验中修改。全文把统计事实、规范选择和演示算例分开标注。</p>
+</section>
+<section id="rights" data-name="谁来决定"><span class="no">01　基本权利与公共授权</span><h2>把提案、决定、执行和裁判分给不同的人</h2>
+<p>经济民主的起点是政治竞争。先保障结社、新闻出版、独立工会、罢工、迁徙、平等参选、秘密投票和正当程序。反对现行计划的人有同等权利组织下一次竞选、获取统计资料、向议会提交替代预算。任何党派、企业、工会或计划机关都没有永久决策席位。</p>
+<div class="scroll"><table><thead><tr><th>机构</th><th>怎样产生</th><th>能做什么</th><th>谁能阻止越权</th></tr></thead><tbody>
+<tr><td>公民议院</td><td>成年公民一人一票，任期四年。地方选区与全国补偿席位结合，按政党票校正总席位，独立候选人可参选。</td><td>决定全国税收、保障标准、净投资区间与行政团队。议会能以选出继任者的多数撤换行政团队。</td><td>定期改选、公开记名表决、独立审计和宪法法院。公共选举经费按统一标准发放，禁止法人政治捐款。</td></tr>
+<tr><td>地区议院</td><td>各省级地区直选，同等基础席位加人口平方根配额，每四年改选一半。</td><td>跨省水、电、搬迁、财力分配规则须两院同意。普通预算可退回一次，限 30 日附理由。</td><td>普通案经公民议院五分之三可再通过。跨省保留事项僵持时沿用原规则，进入联合调解。</td></tr>
+<tr><td>抽签公民大会</td><td>每年分层随机抽取 600 名成年常住居民，保障差旅、误工、照护、无障碍和语言支持。自愿接受，拒绝则同层补抽。</td><td>有独立研究经费和传召公开证人的程序。过半可强制排入议程，三分之二可要求一次 30 日复议。</td><td>议院 60 日内逐项答复并表决。大会无永久否决权，拒绝参与比例与代表偏差一并公布。</td></tr>
+<tr><td>投资委员会</td><td>按项目影响范围组建。职工、使用者、属地与受外溢影响者、公共出资人各占四分之一。分别由同类人选举或抽签授权。</td><td>在议院核定额度内选项目，举行反方听证，设定分阶段拨款条件。协商两次仍有分歧，以全体五分之三决定。</td><td>关联方回避并由预选替补接替。未通过的项目不自动上马。异议公开，可向同级议会提交替代组合。</td></tr>
+<tr><td>计划服务署</td><td>专业人员公开招聘，负责人由跨派别听证后任命，任期与选举错开。</td><td>出具多套可行方案、供应瓶颈、受损群体和敏感性报告。只可退回违反已批准约束的提案。</td><td>无权设定社会偏好或独占数据。公共大学、工会和反对派研究室有同等非隐私数据与复算经费。</td></tr>
+<tr><td>法院与审计署</td><td>独立提名委员会公开遴选，两院分别以三分之二确认高阶人选，错期、单任。司法与审计分设。</td><td>法院审权利和程序，能暂停违法工程。审计署追踪资金、预测偏差及利益冲突，向社会发布少数意见。</td><td>随机分案、公开裁判理由、上诉、财产利益披露。审计人员不得参与所审项目的立项和放贷。</td></tr>
+</tbody></table></div>
+<h3>全国多数也有不能做的事</h3>
+<p>居民享有不被强迫迁居、不受歧视和保有基本生计的保障。涉及集体土地长期转用、搬迁或不可逆生态影响时，受影响者有独立评估经费和暂停申请权。原则上须经相应权利人同意。仅在狭义公共必需、无损害更小的替代、先安置补偿、法院事前审查四项同时成立时，才能例外征用。一般商业园区不适用例外。</p>
+<p>任何成年人可低成本提出行政复议。项目方须在 15 个工作日内给出可核实的理由，逾期可直接申请司法审查。社区有 1% 的常住成年居民联署，即能要求举行预算听证。日常服务议题一人在一个常住地投一票，村集体资产议题依成员权另行投票。跨辖区受影响者能陈述和派代表，不能重复投同一张票。</p>
+<div class="note"><strong>遇到僵局怎么办？</strong> 预算逾期时，每月按上年全年必要服务经费的 1/12 续付，禁止借临时预算新开大项目。联合委员会 45 日内提交两份替代案。超过 90 日仍未通过，公民议院就普通预算重新表决，涉及地区保留事项继续用原规则。紧急行政调度 14 日自动失效，续期须公开表决，单次最长 30 日。</div>
+<details><summary>怎样防止少数有闲人垄断参与机会？</summary><p>选举、提案、抽签、申诉都保留线下渠道。每个居民每年可用两个带薪公共参与日，抽签及正式代表履职另计报酬。社区给出低门槛的正反两页方案，任何团体可以要求查看成本底稿。分别报告不同收入组、性别、年龄、残障和流动居民的参与率、议题进入率与受益结果。若重要群体持续缺席，先更换时间、语言和组织方式，不能把缺席默认为同意。</p><p>最终选民授权和权利审查不可由平台代行。公共平台只登记资格和匿名汇总，身份登记与秘密选票分开保管。居民可用纸票，重大表决用可独立核查的纸质记录复核。拒绝算法推荐不影响任何福利。</p></details>
+</section>
+<section id="ownership" data-name="所有权与劳动"><span class="no">02　产权、劳动和分配</span><h2>工厂卖得好，谁有权拿盈余扩建？</h2>
+<p class="intro">工人可以改善自己的工作条件。消费者可以换供应商。扩建一旦锁定大片土地、长期信用或全行业的产能，就需要额外授权。我会保留人民币、个人储蓄、普通商品交易和独立创业，限制凭资本规模取得的经济支配权。</p>
+<div class="scroll"><table><thead><tr><th>组织</th><th>谁持有资产、怎样治理</th><th>投资和盈余怎样处理</th></tr></thead><tbody>
+<tr><td>电网、干线铁路、供水等网络</td><td>不可分割的社会公产。跨地区公共信托持有，运营商与调价机构分离。董事由职工、用户、公共受托人各选三分之一。</td><td>按公开服务标准和审计成本收费。维护准备优先，剩余回公共基金。禁止靠减少检修制造年度盈利。</td></tr>
+<tr><td>基础教育、基本医疗、养老与保障住房</td><td>公共机构、非营利组织与合作社均可运营，专业人员和使用者共治。保障资格随人携带。</td><td>财政购买服务，按风险调整人头费、必要固定费和质量验收组合结算。不得只挑低成本服务对象。</td></tr>
+<tr><td>大型竞争性企业</td><td>长期目标为社会财富基金、职工信托和其他长期出资方共同持有。达到系统重要性门槛后，表决资本不再由单一私人集团控制。</td><td>日常自负盈亏。折旧、税费、债务和风险准备后，按预先约定分为职工分享、留存和各出资人分红。社会投资须争取授权，不可自动续资。</td></tr>
+<tr><td>合作社、小微企业、个体经营</td><td>自由进入、合作、转让和退出。反垄断、劳动保护和生态约束适用于所有组织，平台劳动者可集体谈判。</td><td>在开放行业内可自行投资。合并计算关联集团规模，禁止拆分项目以绕过审查。失败可以重组或清算。</td></tr>
+<tr><td>农业、村集体与家庭</td><td>保护家庭经营、长期用益和自愿合作。集体资产成员治理，经营、公共治理、土地收益分别列账。</td><td>主粮保底采购与轮换储备通过多年合同实现。超过合同的产品自由交易，歉收按保险共担，耕地保护成本由受益地区共同支付。</td></tr></tbody></table></div>
+<h3>投资权如何落到实处</h3>
+<p>每五年表决净投资占国民可支配净收入的目标区间，按行业给出新增能力上限、保障任务和开放投资空间。全国公共资本预算与各类长期贷款、发债、股权和自有资金投资统一登记，按项目编号去重。折旧替换和扩大产能分列。净投资目标允许随周期修订，流域取水、排放和关键网络接入属于有约束力的预算。</p>
+<p>所有重大净增项目无论所有制都要取得容量许可。试行门槛为单个关联集团三年累计同类新增能力超过所在地区该行业存量的 2%，或单项新增固定资本超过 10 亿元，或使用稀缺公共配额。新行业无基数时用后两项。小项目默认登记即行，在开放额度将满前公布下一批规则。公共投资无需盈利承诺，但须列出公益收益、替代方案和长期维护来源。</p>
+<p>我给成熟期设一道可审计的检验。按五年滚动口径，社会基金、公共预算及合作金融中接受民主投资组合决定的<strong>新增建设和设备扩张支出要超过全社会同口径的一半</strong>。统计最终用途，扣掉内部融资、旧资产买卖和单纯重置。单有环境许可不算社会决定。这个多数门槛是我的政治选择，若达不到，就应如实报告仍处于指导性混合经济阶段。</p>
+<details><summary>社会所有怎样避免变成少数基金经理所有？</summary><p>公有股权分散在若干全国、行业和地方信托。每个自然人有同等的公共受益资格，不能转卖、抵押和继承代表权。基金受托人由受益人直选、职工代表和独立专业人员分席产生，行政部门不得兼任基金投资负责人。单个基金在竞争性企业的表决权原则上不超过 15%，各基金投票理由公开，禁止交叉任职与一致行动协议。</p><p>系统重要企业的董事席位分成职工 40%、不同出资方 40%、消费者与属地公众 20%。董事会选聘经理。关闭、搬迁及基本养老金变更须董事三分之二同意并取得职工席位过半支持。若继续经营已无清偿能力，转入独立重整程序，不能用否决权强迫无限补贴。网络公用事业采用上表的专门规则。</p></details>
+<details><summary>有钱、有订单，扩建许可却不够分怎么办？</summary>
+<p>按流域、行业和网络节点公布可增加的能力、排放和接入容量。先为基本服务、已承诺的建设与应急留出资源，再划出不必逐项表决的小额开放额度。企业一次提交不同规模、用水量、岗位和成本的可交付版本。项目可同时申请融资与容量，但仅有银行贷款不能占住配额。自有资金、跨境融资和关联公司接受相同的限制。</p>
+<p>设某流域新增工业用水只剩每年 600 万立方米。两个厂各要 400 万，不能因为都能盈利就同时获批。若第二厂改用循环水可把需求降到 200 万，先比较两厂并行加改造、只建一厂、暂缓三种方案，计入回用电耗、下游水质和少建工程的机会成本。限定期内没有签约的额度退回公池，不可私下转售。</p>
+<p>若合格项目仍超额，委员会在同一轮比较每个组合的服务、全周期成本、就业转换和外部影响。充分同质、可以互换的普通接入按公示费率分配，条件相同且供给不足时公开抽签。影响基本权利的争议先退出排序，由法院审理。新进入者有单列通道，不能让在位企业用历史产量锁死份额。</p>
+<p>一般行业的全国净投资区间是引导目标。若实际投资偏低，先查需求、融资与供给风险，允许取消不值得做的项目。若过热，则重排公共开工批次、调整定向信用与宏观政策。任何临时收紧必须明示有效期和复审渠道。超出生态或安全约束的项目仍须停下。这样能区分公共出资人的决定权、监管权和经营者承担风险的空间。</p></details>
+<h3>一名劳动者能拿到什么</h3>
+<p>收入由基本服务、工资、适度的团队分享和社会分红组成。行业集体谈判约定工资下限、加班与危险岗位标准，岗位差额反映技能、负担和紧缺程度，禁止用单一努力评分决定生计。职工大会表决劳动组织、排班框架和分享公式，经理不能以完成计划为由取消休息。无酬照护可获得照护津贴、喘息服务与养老缴费记账。</p>
+<p>工资长期招不到人，先提高报酬、改善班次、扩充培训或改造技术，再向使用者公开缺口，修改交付期。公众有权要求政府解决用工问题，不能投票要求某个人从事特定职业。工会独立于经理和基金。裁员时先付欠薪和法定保障，提供跨企业转岗及限期收入保险。公共就业选择自愿加入，领取基本保障不以加入为前提。</p>
+</section>
+<section id="calendar" data-name="一年怎样过"><span class="no">03　年度运行</span><h2>一名随迁家长怎样改变计划</h2>
+<p>设想一家人在沿海工业城市生活，孩子即将入学，老人仍在内陆县城。家庭可在常住社区提出增设学位的申请。祖辈的照护需求在原居地登记。两地不能同时按同一个孩子领取整年教育拨款，乡村也不因年轻人离开就立刻失去诊所。</p>
+<div class="chain"><div><span class="no">1—3 月</span><b>家长提出缺口</b>学校公布等候、班额和通学时间。社区可比较改造空校、增开班次和新建学校。</div><div><span class="no">4—6 月</span><b>职工提出条件</b>教师说明招募期，供电方核验高峰负荷。县市出具三种方案的建设费与年运行费。</div><div><span class="no">7—9 月</span><b>地区交换方案</b>汇总教师、土地和资金缺口。服务署退回矛盾清单，基层保留修订权并可提交异议。</div><div><span class="no">10—12 月</span><b>议会批准次年预算</b>项目签订交付合同，公布每期能交多少、谁付款、未交付时由谁接手。</div></div>
+<p>正在等学位的孩子不必等到下一轮预算。县市有单独的周转经费，先租用合格场所、组织自愿跨校调剂和交通，再决定是否建设永久校舍。公民可凭项目编号查询，平台只显示汇总缺口。次年实际等候时间、师生比和人员流失率回到同一条记录。</p>
+<div class="scroll"><table><thead><tr><th>时间尺度</th><th>谁定什么</th><th>能否临时改变</th></tr></thead><tbody>
+<tr><td>15 年展望</td><td>多家独立机构提交人口、气候、外贸和技术路线，列出关键分叉，保留互相竞争的情景。</td><td>每三年重估。它不给未来政府预留不可撤回的空白支票。</td></tr>
+<tr><td>五年方向</td><td>两院表决保障标准、资本形成区间、跨省能力走廊和生态边界。必须有一个维持现状可行性的基准案。</td><td>改变基本权利要走制宪程序。结构性调整公开成本后重投，不准靠年中批文越线。</td></tr>
+<tr><td>年度承诺</td><td>县市、行业、企业相互提案。最多四轮人工修订，机器可多次计算。无法同时满足的选项交还授权机构取舍。</td><td>同一授权范围内的建设费变动不超过 5%，且不降低服务、不突破总额，可由执行方说明后调整。超出重审。</td></tr>
+<tr><td>日常运行</td><td>普通商品按订单、库存与零售反馈。医院、学校和基础网络按服务承诺运行。用电逐时核查，不拿全年总量顶替高峰能力。</td><td>偏差先本地处理。预计失约时当日上报，跨地区缺口交专业调度，保留全程记录和事后赔偿。</td></tr></tbody></table></div>
+<div class="quote">谁改动了原先的方案，谁就必须签署变更理由，承担由此增加的成本和延误责任。上级追加 2,000 个学位，就要同时落实经费、师资和过渡措施。基层可以凭证据拒绝没有资源的追加任务。</div>
+<h3>一张选票怎样变成一笔预算</h3>
+<p>在乡镇、区县和城市，居民直选议会，议会选出可被替换的执行团队。提案按影响范围办理。只影响一所学校的排课交学校，影响几所学校的学位分配交区县，涉及跨市招生和师资补助交省，牵涉全国最低标准才上交全国。两个地方意见不合时，各自出具成本账，由共同上一级主持听证，不能单凭行政隶属把负担推给下游。</p>
+<p>对全国净投资规模，独立财政办公室先把低、中、高三种方案换算为今年少消费多少、哪些服务延后、五年后多出多少能力。只有一个可排序议题且偏好近似单峰时，用理想点中位数作初案。对多维方案，允许跨派别共同提案、等额反方论证、逐对公布票数。若有一案逐对胜出，就把它送交两院。发生循环时，按事先公布的第一偏好票选前两案再决选，平票公开抽签决定进入次序。两院仍须依法批准预算。议程和入围方式本身会影响结果，每次都应公布换用另一规则的结果。</p>
+<details><summary>居民直接掌握的那部分钱，怎样让少数社区也有机会？</summary>
+<p>把必要服务、法定补偿和已经签约的工程先列足。剩下可自由选择的地方项目中，试用<a href="https://research.illc.uva.nl/COMSOC/proceedings/comsoc-2023/DominikPeters.pdf">等额份额法（Method of Equal Shares）</a>。技术小组先查项目是否合法、能否分开建、有没有维护经费。全体投票人可勾选多个项目。给每位有效投票者分一份相等的虚拟预算，用完即止，不能买卖或变现。</p>
+<div class="eq">每人初始份额 bᵢ = B/n<br>对每个项目 j 求最小 ρⱼ，使 Σ<sub>i 支持 j</sub> min(bᵢ,ρⱼ) = cⱼ</div>
+<p>选能筹齐且人均分摊上限 ρ 最小的项目，支持者按上式扣款，重算下一轮。无解的项目这轮不选。同值公开抽签。没有能筹足的项目时，余款结转下轮。每一轮还须检查项目组合的物理约束，超出时公布具体冲突。加入这些约束后，不能照搬原规则的公平性结论。</p>
+<p>例如 10 人分 100 万元，6 人支持两条各 40 万元的步道，另外 4 人只支持一条 40 万元的无障碍通道。按票数，前两名可能都是步道。按份额，6 人合计只有 60 万元，修完一条后余 20 万元，另一组仍能修通道。这种做法保护集中在少数人中的需求，但无法代表缺席者。无障碍的法定最低标准无论如何都要先保障，这里只讨论附加改善。</p>
+<p>浙江温岭泽国曾组织抽样居民审议建设项目并向当地人大提交结果。这个先例支持把造价和替代方案带到居民面前讨论。把一部分预算交给公民直接决定，以及使用上述计票规则，都是本文另加的选择。<a href="https://www.un.org/democracyfund/sites/www.un.org.democracyfund/files/newdemocracy-undef-handbook.pdf#page=108">联合国民主基金案例</a></p></details>
+<details><summary>平常的价格、排队和缺货怎样改变下一轮生产？</summary>
+<p>日用品允许不同商店自主定价，价格、销量、退货率和求购未果同时统计。只看交易会把卖光误读为恰好够用，也会把穷人买不起读成没有需要。基本品用独立住户调查校正，公共服务按需要登记，高峰用量和日常用量分开。商店传品类汇总，无须上交购物者的身份。</p>
+<div class="eq">预测需求ₜ₊₁ = (1−α) 预测需求ₜ + α (已交付ₜ + 新增未满足ₜ)<br>订货建议 = max{0, 交货期内预测需求 + 未结欠单 + 安全库存 − 在库 − 确认可到货量}</div>
+<p>这是稳定品类的简单起点，α 用滚动留出期比较预测误差。校正已交付的旧欠单，撤销和改买同类品的请求要去重。季节商品另建模型，新品以试销、小批预购和公共试用代替追溯历史。价格过高而需要很强时先查集中度、进入障碍和真实物耗。基本服务收费有上限，财政明补成本，排队按紧迫性、等待时间、同等抽签处理，保留人工复核。</p>
+<p>连续两个季度短缺只触发调查。先比维修、延长自愿班次、跨区调剂、进口、替代品和新建的全周期成本。既有企业在容量边界内自行应对，新增大型项目重新走投资程序。旧产能需求长期下滑则停发扩建承诺，先谈转产与转岗，公布最晚退出日和场地修复费。</p></details></section>
+<section id="equal" data-name="试算一 · 地区拨款"><span class="no">04　地区间的公平</span><h2>同一笔钱，按人头分还是按需要分？</h2>
+<p class="intro">我会先给所有地区一份可预期的基本服务财力，再按教育和照护需要加权。人口流入地要能及时增班，人口流出地要能维持最小服务网络。下面先单独观察年龄结构的影响。</p>
+<div class="lab"><div class="labtitle"><h3>分配一笔新增服务补助</h3><span class="flag">2020 年七普结构 × 假设预算</span></div>
+<p class="small">用同一普查时点的 31 地常住人口及年龄占比，估算两类人群规模。拖动比重，比较你关注的地区与按总人口等额分配的差别。</p>
+<div class="controls">
+<label>补助总额<b id="fLimit"></b><input id="f" type="range" min="200" max="3000" step="100" value="1000"></label>
+<label>按年龄分的比例<b id="shareLimit"></b><input id="share" type="range" min="0" max="100" step="5" value="60"></label>
+<label>年龄资金中用于照护<b id="oldLimit"></b><input id="old" type="range" min="0" max="100" step="5" value="60"></label></div>
+<div id="pool" class="stack"></div><div id="poolLegend" class="small"></div>
+<div class="actions"><label>查看地区　<select style="width:auto" id="region"></select></label><button onclick="setFund(0,60)">全按人口</button><button onclick="setFund(60,60)">均衡示例</button><button onclick="setFund(80,90)">侧重养老</button><button onclick="exportRegions()">导出 31 地 CSV</button></div>
+<div id="regionResult" aria-live="polite"></div>
+<div class="split"><div><h4>相对人头方案增加最多</h4><div id="plus"></div></div><div><h4>相对人头方案减少最多</h4><div id="minus"></div></div></div>
+<details><summary>展开 31 地明细与拨款公式</summary>
+<div class="eq">Tᵣ = F [(1−a) Pᵣ/ΣP + a(1−b) Cᵣ/ΣC + ab Eᵣ/ΣE]</div>
+<p>F 是这笔总补助。a 决定多少资金按年龄分，b 决定该部分有多少按 65 岁及以上人口分。P、C、E 分别为总人口、0—14 岁、65 岁及以上人口。分母为本表 31 地之和，分地区口径不含另列的现役军人。年龄人数由普查占比估算，0—14 岁仅是儿童服务需求的代理指标。四舍五入可能产生尾差。</p>
+<div class="scroll"><table class="num"><thead><tr><th>地区</th><th>常住人口 / 万</th><th>儿童 %</th><th>老年 %</th><th>纯人头 / 亿</th><th>新方案 / 亿</th><th>差额 / 亿</th></tr></thead><tbody id="regionTable"></tbody></table></div></details></div>
+<h3>真正拨付时还要做三项修正</h3>
+<ol><li><strong>逐月随人走。</strong> 基础服务按常住人月结算，学位以实际就读和等候名单校正。入学、急救等先服务后清算。举报和独立复核处理强制迁出、双报或漏报。统计用途采用匿名分组，个人可以核正。</li>
+<li><strong>补齐能力差额。</strong> 实施时另算标准服务成本乘以需要人数，加交通不便地区的最低站点费，减去当地按统一标准税率能筹得的财力。避免以少征税争取更多补助。按上述公式分的是新增专项，不替代均等化基础拨款。</li>
+<li><strong>保护薄弱地区。</strong> 不能因为人少，让整座乡镇失去急救、饮水和义务教育。跨县共建、巡回服务和交通补助都可列入。接受外送电力、水源和生态服务的地区要签订受益补偿合同。</li></ol>
+<details><summary>如果全国的钱连基本承诺也不够</summary><div class="eq">Gᵣ = max{0, Σₖ cᵣₖ nᵣₖ + Hᵣ − R̂ᵣ}，　Δ = Σᵣ Gᵣ − B</div><p>G 是地方标准财力缺口，c 是单位服务成本，n 是需求数，H 是必要固定成本，R̂ 是标准税收能力，B 是全国可用于补差的预算。Δ 为正时，要公开缺口。先压缩可推迟项目和动用合法准备金，再提交增税、跨期借款或分期扩展新服务的方案。原有权利不自动打折。短期物理上确实无法供给时，以紧迫性和替代可能性排序，同等情况抽签，公布等待和补救日期。</p></details>
+</section>
+<section id="projects" data-name="试算二 · 投资组合"><span class="no">05　预算与实物一起表决</span><h2>给一座城市和两个县 100 亿元</h2>
+<p class="intro">这是个虚构的跨县项目包。三年内必须新增至少 6,000 人的持续照护能力和 6,000 个学位。代表们还想改电网、建冷链、做研发。你可以改动约束，也可以要求某个项目必须入选。</p>
+<div class="lab"><div class="labtitle"><h3>十个项目，1,024 种组合</h3><span class="flag demo">教学数据 · 非真实工程报价</span></div>
+<div class="actions" id="presets"><button data-case="0">基准预算</button><button data-case="1">优先产业</button><button data-case="2">供电收紧</button><button data-case="3">人手不足</button><button data-case="4">减排加快</button><button data-case="5">资金与电力双紧</button></div>
+<div class="controls" id="projectControls"></div><div class="statline"><label>要求保留　<select id="pin" style="width:auto"><option value="-1">无指定项目</option></select></label><button onclick="exportPlan()">导出本轮方案 JSON</button></div>
+<div id="answer" aria-live="polite"></div>
+<details open><summary>哪些项目入选？每项用了多少资源？</summary><p class="small">点名称可指定或取消保留一项。建设费为三年合计，运维为建成后每年净支出，人员为持续在岗等效人数。负峰荷表示减少外部高峰供电需要，负碳表示相对基准每年减排。服务列单位为千人或千个学位。</p>
+<div class="scroll"><table class="num"><thead><tr><th>项目</th><th>建设<br>亿元</th><th>运维<br>亿元</th><th>峰荷<br>MW</th><th>人员<br>人</th><th>净碳<br>千吨</th><th>照护</th><th>学位</th><th>生活分</th><th>产业分</th></tr></thead><tbody id="prrows"></tbody></table></div><p id="prfoot" class="small"></p></details>
+<details><summary>推导、备选组合和没被选中的理由</summary><p>每个项目只能入选或不选。按建设、年运维、峰荷、人员、年度净碳五项上限，先排除无法执行的组合，再检查照护和学位底线。生活分与产业分是两组假设的评价意见，各项目评分直接相加。它们没有客观统一单位，改动权重相当于作出政治选择。</p>
+<div class="eq">zⱼ ∈ {0,1}，　Cz ≤ b，　Hz ≥ (6,6)ᵀ<br>最大化　w Σⱼ lⱼ zⱼ + (1−w) Σⱼ rⱼ zⱼ</div>
+<p>同分优先建设费低者，再按年运维低者，仍同分按项目编号构成的掩码从小到大展示。实际同分由代表说明取舍。下表列出所有无法同时改善两项评分的方案，包含某些简单加权也不会选中的组合。不存在数值合格方案时，显示需要修复的约束。</p><div id="front"></div><p class="small">本例仅核算完工后的稳态。先验收节能或储能项目，再接入依赖它的负荷。真实工程还需分年现金流、分月施工能力、逐时电力与水文校核，并重估项目之间的替代和互补。候选组合供代表审议，开工仍须正式授权。</p></details></div>
+<h3>一套无论怎么调权重都排不到第一的方案</h3>
+<p>回到基准情景。把“流域净水与回用”换成“机电节能改造”，保留其他四项。建设费从 99 亿变成 100 亿，年运维节省 0.5 亿，净增峰荷从 0 变为 −14 MW，净碳从增加 2 千吨变为减少 6 千吨。学校和照护都不变。代价是放弃净水项目的收益。<strong>哪怕穷举了所有可能的生活与产业权重，这套方案也不会排第一。</strong></p>
+<details><summary>只用两条不等式就能证明</summary>
+<p>把生活权重写成 0 到 1 之间的 w，产业权重为 1−w。基准推荐 A 的两项分数为 (85,45)，节能替代 B 为 (77,49)，另一个可行组合 C 为 (62,65)。C 由城区日间照护、新区学校、配网与储能、通用设备中试线、流域净水与回用组成。</p>
+<div class="eq">B 不低于 A　⇔　49 + 28w ≥ 45 + 40w　⇔　w ≤ 1/3<br>B 不低于 C　⇔　49 + 28w ≥ 65 − 3w　⇔　w ≥ 16/31</div>
+<p>两个条件没有交集。B 在这两项评分上又没有被任何可行方案同时压过。工程不能任意切成小数份数，加权求和就可能漏掉这种选择。因此我要求服务署公布取舍边界，代表能直接提交合规组合。也可以将净碳收紧成硬约束，然后重新表决。这样改变的是可行集合。</p></details>
+<div class="lab" id="voting"><div class="labtitle"><h3>让投资委员会另选一案</h3><span class="flag demo">模拟表决 · 与上方项目联动</span></div>
+<p class="small">假定两轮协商已结束，20 名委员分属四组，每组 5 席。每组调节赞成票数，未投赞成均不计入通过票。须获全体 12 票。更换投资参数或候选方案时，赞成票自动清零。这里的票数全部由你设定。</p>
+<div id="meeting" aria-live="polite"><label>送交表决的候选组合（建设费 · 生活分 / 产业分）<select id="motion"></select></label><div class="actions"><button id="greenMotion">载入基准节能替代案</button><button id="voteExample">演示 12 票通过</button><button id="voteReset">重新投票</button></div>
+<div id="motionView"></div><div class="controls" id="votes"></div><div id="verdict"></div></div>
+<p class="small">本页列出两项评分的非支配组合及程序推荐。真实委员会也可另交已核实的方案。票决只代表组合选择，还须通过权利审查、聘用和分年资金确认。</p><div class="actions"><button onclick="exportPlan()">导出含表决的方案 JSON</button></div></div>
+<h3>从选中到真的开工</h3>
+<p>每个项目先锁定土地、融资、服务单位和关键岗位，公布“谁受益、谁受损、谁赔偿”。建设资金分三道拨付，立项设计、通过中期验收、交付后复核。项目无法继续时，比较剩余投入与未来收益，已经花掉的钱不能单独构成续建理由。预算不得因为年底未用完而自动削减下一年额度。</p>
+<p>常规地方公共投资可先划出可选部分的 10%，由居民直接做参与式预算。另从可竞争的创新资金中保留 15% 给行业外申请者、小团队和新方向，合格且难分高下的小额项目抽签试验。两个比例的分母不同。拒绝项目必须公开缺口或被替代的具体原因。项目发起者能带着独立造价意见再次上会。</p>
+</section>
+
+<section id="network" data-name="怎样形成可行计划"><span class="no">06　从国民核算到工厂交货</span><h2>账上有钱，明年真的交得出来吗？</h2>
+<p>用四列账守住不同的问题。人民币记录谁付款、谁承担损失。产品、场地、工时和逐时可用电力记录能不能做。影子价格估算多用一单位资源会挤掉什么。健康、通勤、闲暇、生态和地区最低服务记录值不值得做。任何一列都不能替代其余三列。</p>
+<div class="chain"><div><span class="no">01　基层报方案</span><b>报一个范围</b>医院报最低用量和可替代品，工厂报正常交付、保守交付与追加成本。</div><div><span class="no">02　中心核对</span><b>找具体矛盾</b>把直接需要沿供应链展开，检查材料、工时、外汇、碳预算和运输窗口。</div><div><span class="no">03　发回修订</span><b>允许替代</b>向相关单位提供短缺程度、边际成本和可用日期，不直接指定工艺。</div><div><span class="no">04　签约与复核</span><b>写明优先级</b>授权机构处理仍有冲突的项目，供应方确认可交付量，执行时跟踪偏差。</div></div>
+<h3>一批设备为什么需要比报价单更多的电</h3>
+<p>下面用两种产品做一个极小的投入产出模型。每造一套设备需要 0.4 兆瓦时电。每供应 1 兆瓦时电，电力部门自身要消耗 0.1 兆瓦时和 0.05 套设备折算的维修件。其余技术条件固定。先保障居民用电和必要设备，再算还能交付多少普通订单。</p>
+<div class="lab"><div class="labtitle"><h3>供电受限时的实物平衡</h3><span class="flag demo">两部门独立算例</span></div>
+<div class="controls"><label>居民终端用电<b id="e1v"></b><input type="range" min="20" max="90" value="50" id="e1"></label><label>设备最终需求<b id="e2v"></b><input type="range" min="30" max="180" step="5" value="100" id="e2"></label><label>可发电量上限<b id="e3v"></b><input type="range" min="40" max="180" value="95" step="5" id="e3"></label></div>
+<div id="ioOut" aria-live="polite"></div>
+<details><summary>手算这两条供应链</summary><div class="eq">电力总产出 E = 0.1E + 0.4M + d₁<br>设备总产出 M = 0.05E + d₂<br>所以 E = (d₁ + 0.4d₂) / 0.88，M = d₂ + 0.05E。</div><p>居民用电为 d₁，设备最终需要为 d₂，电量单位为 MWh，设备按等效套数连续计算。设备中有 20 套属于不可轻易削减的必要使用。只考虑电力瓶颈，全部先满足居民后，设备最多交付 (0.88E上限 − d₁) / 0.4 套。若为负，连居民用电也无法满足。实际系统要继续核对时段、输电线路、备用和设备整套交付条件。</p></details></div>
+<h3>扩展到大陆的跨地区供应网</h3>
+<p>国家统计局的 2023 年竞争型与非竞争型投入产出表提供两个起点。<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/sm03.htm">2025 年鉴公开简表</a>为 20×20 产品部门。用非竞争型表区分国内投入与进口投入，避免假设国内可以立刻生产全部进口品。货币流量表只能做起始估算，须用行业物耗、交付记录、库存和技术替代路线校准。消费品不必按全国逐个规格计划，瓶颈环节要细到实际能互换的规格。</p>
+<details><summary>多地区、多期实物约束与资本运动方程</summary>
+<p>把每种产品在每个地区的每个月作为一个结点。x 为工艺活动量，B 是产出系数，A 是中间投入系数，m 和 e 是进口及出口，S 为库存，f 是跨区运输。d 是本地终端消费，z 是开工的项目，G 将其换算为各期建设物资。给定单位后，每一行对应一种可加总的实物。</p>
+<div class="eq">Sᵣ,ₜ₊₁ = Sᵣ,ₜ + (Bᵣₜ − Aᵣₜ)xᵣₜ + mᵣₜ − eᵣₜ − dᵣₜ − (Gz)ᵣₜ<br>　　　　+ Σₛ(1−ℓₛᵣ) fₛᵣ,ₜ₋τ − Σₛ fᵣₛ,ₜ − 损耗ᵣₜ<br>S ≥ 安全库存，　0 ≤ f ≤ 线路能力，　Lx + Lᴵz ≤ 分技能可用工时<br>Kₜ₊₁ = (1−δ)⊙Kₜ + Σⱼ Qⱼ zⱼ,ₜ₊₁₋τⱼ，　0 ≤ xₜ ≤ HₜKₜ</div>
+<p>ℓ 是运输损耗，τ 是交付时滞，Qⱼ 是项目验收后增加的分项能力。建设物资只在 Gz 中扣一次。维修与新增产能分列，不能同年开工、同年假定全部达产。跨省电网用独立逐时网络模型处理功率平衡、线路约束和储能荷电状态，年电量平衡仅作第一层筛查。</p>
+<div class="eq">Σₜ Cₜxₜ + Cᴵz ≤ 累计碳预算<br>Σᵣ∈流域 Wᵣₜxᵣₜ + 生活用水 ≤ 可供水量ₜ − 生态保留量ₜ<br>Δ外汇储备 = 出口收汇 − 进口付汇 + 净收益及转移 + 净资本流入</div>
+<p>外汇式为忽略估值变化的现金流口径，净资本流入不含储备资产交易。外债到期偿还计入流出。对能源、饲料、关键零件分别估计进口上限、价格冲击和交货时间，设置外汇储备下限。国家层面不把顺差当作永久可用的免费资源。</p>
+</details>
+<details><summary>并行求解、影子价格和公开的停止条件</summary>
+<p>先处理权利与硬约束，再最大化最低地区服务达标率，再在不降低该结果的方案中计算生活、韧性、创新和闲暇的不同组合。不能满足最低保障时单列救急方案，缺口变量不是合法放弃权利的许可。把铁路、储能、工厂等不可分项目放在整数主问题，区域工艺、运输和库存先作为线性子问题，反馈不可行原因和追加成本。</p>
+<div class="eq">地区 r 拟案　xᵣᵏ ∈ argmax [Uᵣ(xᵣ) − (λᵏ)ᵀDᵣxᵣ]，xᵣ ∈ Xᵣ<br>共享上限　Σᵣ Dᵣxᵣ ≤ b<br>协调更新　λᵏ⁺¹ = [λᵏ + ηₖ (ΣᵣDᵣxᵣᵏ − b) / s]₊</div>
+<p>D 抽取共享资源需求。s 是分量尺度，避免把吨和工时直接相加。价格 λ 是对资源瓶颈的反馈，不自动变成零售价。等式平衡的乘子可正可负。区域保留工艺细节，公布可交付组合和可复核的边际信息。必须核对收到价格之后提案有没有真的改变。</p>
+<div class="eq">r = maxⱼ {违反量ⱼ / max(基准量ⱼ, ϵⱼ)}<br>g = (目标上界 − 当前可行值) / max(1, |当前可行值|)</div>
+<p>等式用绝对误差，不等式用超限正部。示例验收要求为普通预测项 r ≤ 1%，关键物资与法定约束逐项通过保守校核，整数方案有有效界时 g ≤ 2%。时限已到但未证最优，公开最优界或写明未知，提交已核可行的备选案。无可行案则列出最小冲突集合和可修订项。凸问题的价格更新经验不能充当含整数决策、策略申报和时滞系统的收敛证明。</p>
+</details><details><summary>怎样把最弱地区、风险和未出生者放进同一份计划</summary>
+<p>先定最低权利，再在每个地区和人群中比较服务。以 yᵣₖω 表示地区或群体 r 在情景 ω 中实际能拿到的第 k 种服务，m 是必须达到的量，t 是希望达到的量。按需求而非绝对人口定义达标率。第一步对事先列明的保障情景逐一要求 y ≥ m、资源不超限，数据不足时给出区间。若可行，再求</p>
+<div class="eq">最大化 η，　0 ≤ η ≤ 1，　yᵣₖω ≥ η tᵣₖω　（所有受保护群体、基本服务及保障情景）</div>
+<p>例如两县的目标各是 100 个床位，底线各是 60，现有 60 和 90，新增 20。若床位人员配套、需求和成本相同，优先把 20 个都给第一县，将最低达标率由 60% 提到 80%。若当地只有 10 个床位的人手，则先兑现 10 个，其余比较培训、转诊和邻县开放名额。床位数不能替代真正可得到的照护。</p>
+<p>固定上一步得到的最低达标率，在符合权利的组合中，代表再比较正常收益和坏年份的损失。把灾害、进口价格、人口迁移写成情景树，建设决定在冲击前作出，库存、调剂和短期进口可在冲击后改变。同一时点看不出差别的历史，必须做相同决定，以免模型事先知道未来。</p>
+<div class="eq">最大化 Σω pω Uω − λ [h + 1/(1−α) Σω pω ξω]<br>ξω ≥ Lω − h，　ξω ≥ 0，　λ ≥ 0，　0 &lt; α &lt; 1</div>
+<p>括号内对阈值 h 取最小，就是<a href="https://sites.math.washington.edu/~rtr/papers/rtr179-CVaR1.pdf">条件风险价值 CVaR</a>。p 是情景概率，和为 1。L 是按批准尺度计量的损失，例如保障线以外的延误天数。α 取 0.95 时关注按概率计算的最差 5% 情况下的平均损失，λ 表示为减少一天尾部延误愿意放弃多少综合得分。概率无法辩护时，同时给出几种概率范围下的结果和最坏情形。不可恢复的生态边界及后代最低自然资产存量单列上限或下限，不参加贴现兑换。</p>
+<p>跨年方案按每年重新规划、只锁定近期承诺的方式执行。为防止把维护成本推到规划期之外，末期要保留设备健康、库存和未偿债务的约束。不同贴现率、维护寿命和气候情景会否改变排序，必须一起展示。第 05 节的小算例只实现一次性组合枚举，未运行这里的跨期风险模型。</p></details>
+</section>
+<section id="incentive" data-name="如何防止虚报"><span class="no">07　激励与自动机制设计</span><h2>给工厂一个说真话的理由</h2>
+<p class="intro">国家需要知道“正常能交多少”和“十有九次能交多少”。它们是两个不同的数字。按超额完成奖励经理，可能使本来能交 100 的厂只愿报 80。只处罚短缺也会鼓励保守申报。</p>
+<div class="lab"><div class="labtitle"><h3>想要怎样的交付承诺？</h3><span class="flag demo">有限规则搜索</span></div><p class="small">默认假设独立检验的可交付产量在 80 到 120 间连续均匀分布。每单位超额奖励 1 点。调整可靠性要求和未达标的扣分上限，让程序寻找最接近目标的整数计分规则。模拟对象是机构绩效，基本工资、个人权益不参与扣减。</p>
+<div class="controls"><label>希望履约的概率<b id="aimv"></b><input id="aim" type="range" min="50" max="95" step="5" value="75"></label><label>扣分系数上限<b id="penv"></b><input id="pen" type="range" min="3" max="21" value="9"></label><label>基准可交付量<b id="midv"></b><input id="mid" type="range" min="60" max="160" step="5" value="100"></label></div><div id="incOut" aria-live="polite"></div>
+<details><summary>展开报量的最优反应和搜索方法</summary><p>上方滑块把产量中心改为 m，区间随之改为 [m−20,m+20]。申报 q，真实可核产出 y，(v)₊ 表示 v 和零中的较大者。设承诺加分 β，欠交扣分 γ，超额加分 α=1，要求 1&lt;β&lt;γ。</p>
+<div class="eq">B(q,y) = C + βq + α(y−q)₊ − γ(q−y)₊<br>∂ E[B] / ∂q = β − α − (γ − α)F(q)<br>F(q*) = (β − α)/(γ − α)，　Pr(y≥q*) = (γ−β)/(γ−α)</div><p>枚举所有整数 2 ≤ β &lt; γ ≤ 扣分上限，最小化实际履约概率与目标的绝对差，同误差时优先较小的 γ，再取较小的 β。产出必须能核实，且其分布不随报告变化。风险中性、单期、无合谋时，这个评分只引出一个分位数。若努力、质量、报告、未来任务会互相影响，须重新设计。<a href="https://pdfs.semanticscholar.org/b869/dfc77c4f26a99a8d21c4c4fbb8cde9f4a2f2.pdf#page=3">Weitzman 的单期模型</a></p></details>
+</div>
+<h3>把容易被钻的空子提前写进试验</h3>
+<div class="scroll"><table><thead><tr><th>偏离行为</th><th>拟用的约束和反馈</th><th>还须检查什么</th></tr></thead><tbody>
+<tr><td>多报物资、囤积库存</td><td>分开登记本期使用和应急储备。公共储备库向脆弱行业承诺补发，向主动交回闲置品的单位保留应急资格。</td><td>让库存有价值再算一次。多领一件能减少停工损失，单期真报规则就可能失效。</td></tr>
+<tr><td>压低目标、隐瞒创新</td><td>分别申报中位数与保守交付量，用多期记录检验校准度。改进收益在约定期内共享，不以一次超产永久上调任务。</td><td>随机核对质量、维护和加班，检验是否把产出推迟到下一期。</td></tr>
+<tr><td>地区联合抬价、交换选票</td><td>关联方披露、独立成本比较，允许外地方案和行业外新团队参选。补偿不经项目发起人代发。</td><td>模拟两地联合申报和拆分组织。个人不能获利不代表集团不能获利。</td></tr>
+<tr><td>服务署用参数替代民意</td><td>每一版目标、硬约束、受益权重和例外情况均有授权编号。接受反方模型，以同一数据复算。</td><td>比较参数变化前后谁得利，随机抽取被拒项目盲审。违法规则可立即停止使用。</td></tr>
+</tbody></table></div>
+<details><summary>算法机制设计、自动机制设计与大模型分别做什么</summary><p><strong>算法机制设计</strong>检查一条规则是否可计算、通信轮次是否过多，以及参与者改变申报能得到什么。<strong>自动机制设计</strong>把规则本身作为变量，在公开约束内搜索。预算小、状态少时可直接枚举或用线性规划。复杂时用模拟和学习筛选，再用独立的反例程序验证。上方实验仅搜索一种评分函数族。</p>
+<div class="eq">Rᵢ(M) = max<sub>θᵢ, bᵢ, b₋ᵢ</sub> [uᵢ(M(bᵢ,b₋ᵢ),θᵢ) − uᵢ(M(θᵢ,b₋ᵢ),θᵢ)]<br>选择 M 使最差情景的社会目标尽量高，要求 Rᵢ(M) ≤ ε 且权利、预算、实物可行。</div><p>θ 是真实类型，b 是申报。若所有类型和报告都检查过，ε=0 对应该模型里的占优策略真报。用样本或梯度寻找的最大获利常常只是下界。跨期还要把未来调标、信息学习和库存结转放进效用。公益组织的效用不能预设为利润，需通过观察与访谈确认。</p><p>大模型可整理多语言提案、提出候选规则和极端情景。受托工程师复核代码，正式计算由版本固定的公开程序执行。个人资格、强制处分和申诉不得交给生成式模型终审。任何新规则都须先影子运行、通过独立挑战、由相应机构重新授权。<a href="民主计划中的机制设计实验.html">工作区的双单位分配实验</a></p></details></section>
+<section id="finance" data-name="钱、信用和外贸"><span class="no">08　财政与金融制度</span><h2>建得起，也得养得起</h2>
+<p class="intro">一栋护理楼的造价可以一次付清，但护理员工资要付几十年。每个公共承诺都必须同时说明建设资金、长期运行支出、偿债与退出条件。任何一项没有着落，先保留为提案。</p>
+<h3>一套人民币体系，四类有边界的账户</h3>
+<div class="split"><div class="box"><h3>公共服务预算</h3><p>全国承担跨区社会保险、基础服务补差和生态补偿，地方负责交付并可用本地税源加码。累进个人所得税、一般消费及增值税、财产与地租税、公共资本上缴是不同收入渠道。低收入家庭取得消费税抵免。</p></div><div class="box"><h3>社会财富基金</h3><p>替全民持有股权，分散管理，养老金单独托管。分红先补必要准备，再按多年实际可分配净收益的保守均值安排社会分红、公共服务和再投资。没有已实现收益，不借债保分红。</p></div><div class="box"><h3>公共开发银行与合作银行</h3><p>开发银行审偿付能力，投资委员会审社会方向。项目获准并不保证放贷。正外部性高但现金流不足的项目须把差额显式列为财政补助。地方政府不为所有本地企业兜底。</p></div><div class="box"><h3>独立履职的中央银行</h3><p>议会设价格稳定、就业与金融稳定目标，央行公开利率、流动性和宏观审慎政策理由，接受质询。支付账户与高风险投资隔离。紧急流动性救助公开担保品和退出计划。</p></div></div>
+<details><summary>全国到底存多少、投多少？用每 100 元可用收入解释</summary>
+<p>把一个假想年度的国民可支配净收入归一为 100，已扣除固定资本消耗。这不是把 GDP 直接切块。以 N 表示可支配净收入，C 和 G 分别是家庭等部门和政府最终消费，Iⁿ 是全社会资本形成净额，CA 是经常账户余额。忽略统计误差，有</p>
+<div class="eq">N = C + G + Iⁿ + CA<br>净积累率 a = Iⁿ / N，　C = (1−a)N − G − CA</div>
+<p>若政府最终消费为 20，对外经常账户顺差为 2，三种净投资候选额为 12、16、20，则其余最终消费分别为 66、62、58。假定基本生活经估算需要 60，最后一案就不能照原样进入表决。若提高生产率、减少其他用途或改变对外收支，要把依据一起拿出来。政府不能用一张资金转账凭空补出 2 单位消费品。</p>
+<p>再看中间一案。净投资为 16，若固定资本消耗为 14，资本形成总额就要达到 30。设无存货变化且当年重置恰好 14，剩下 16 全是新增建设与设备。经民主投资组合决定 10，开放投资 6，民主决定的份额就是 62.5%。如果当年存货大增、更新设备兼有扩产功能或旧设备加速退役，第二节的扩张支出占比和宏观净投资率会分开变化。两者都要报。</p>
+<p>全国委员会先从基本消费、公共服务、重置和已签项目反推可选区间，再把每个候选值下发做实物与区域检验。基本生活是否真的足够，要逐群体查住房、食物和时间预算。若家庭预期储蓄高于企业愿投与财政计划吸收之和，先公布需求不足情景和补足方式。若低于，先重估价格、利率、进口和工期。预算改变后重算，不能把居民消费作为总账最后的被动余数。</p></details>
+<details><summary>一个家庭、一家企业和社会财富基金的账怎样接起来？</summary>
+<p>假定某家企业当年已扣工资、折旧、利息、税收并补足必要准备，利润和现金均允许拿出 1,000 万元。职工与出资人事先约定 200 万元给团队，300 万元留作流动性和小改造，500 万元按股权分红。假定多个社会基金合持普通股的 60%，基金合计收到 300 万元。这笔钱属于受益人共同资产。即使基金再把其中 100 万元分给居民，也不能在国民账上把这两次分配再记成 400 万元新产出。</p>
+<div class="eq">可分配基数ₜ = max{0, min(本期可分配现金净额, 过去五年实际净收益均值折成当期价格)}<br>人均分红ₜ = 可分配基数ₜ × 经表决的分红比例 / 合格受益人数</div>
+<p>工资以集体合同为底，团队部分按有上限的工时、岗位负担与同工同酬原则议定。兼职、派遣和照护假按事先规则折算，不能让经理单方面评“努力程度”。社会分红按人等额，儿童份额用受保护账户。服务、补助和社会分红都随人走，离职与迁居不会让它们消失。受益登记以通常居住为依据，新到者有临时服务资格，跨区重复给付由地区事后清算。</p></details><h3>假想地区的第一年怎样结账</h3>
+<p>沿用上面的 100 亿元基准方案。三年建设上限 100 亿元，选中 99 亿元。为展示现金流，把建设进度设为 33、33、33 亿元。上级资本补助、地方资本预算与长期借款承诺分年到位。稳定年度净运行支出 5.9 亿元，已包括人员工资，另留 0.6 亿元运行空间。下表只对应默认情景，不随滑块变化。</p>
+<div class="scroll"><table><thead><tr><th>账户</th><th>资金来源</th><th>用途与核对</th></tr></thead><tbody>
+<tr><td>第 1 年建设</td><td>跨地区资本补助 12 亿，本地资本预算 15 亿，长期借款 6 亿。</td><td>合计 33 亿付给工程方。后两年按同一假设，累计本金 18 亿。各期拨款先验收。</td></tr>
+<tr><td>第 1 年经常支出</td><td>经常性财力另列 0.18 亿建设期利息。假定年初提款、年息 3%，仅作算例。</td><td>假定建设期只付息，尚未运营。第 2、3 年分别付息 0.36、0.54 亿，均不得挤入工程结算。</td></tr>
+<tr><td>第 4 年开始运行</td><td>每年可用运行拨款 6.5 亿，另有偿债额度 1.5 亿。借款转为 20 年等额还本。</td><td>首年付本 0.90 亿、息 0.54 亿。加运维 5.90 亿，共 7.34 亿。合并余量 0.66 亿，各项仍分别受限。</td></tr>
+<tr><td>运维上涨 20%</td><td>不增加原有经常性财力。</td><td>运维升至 7.08 亿，超过专门额度 0.58 亿。即使依法调剂剩余偿债空间，仍差 0.52 亿。须补财源、改造或调整投产节奏。</td></tr></tbody></table></div>
+<p>住房租金、服务收费已冲减净运维时，不得再作为新增偿债收入。卖地收入和资产处置款只能列一次性来源。项目采购先锁定预算和验收期限，发生争议先付无争议部分。对外公布从交货到付款的中位数及最长逾期，避免把公共缺口转嫁给小供应商。</p>
+<details><summary>合并核算、债务压力与通胀怎样处理</summary>
+<div class="eq">Y = C + I + G + X − M<br>(非政府部门储蓄 − 非政府部门投资) + (政府净收入 − 政府支出) = 对外经常账户余额</div>
+<p>第二式中的政府收支含公共资本开支，不含借款与还本。第二式为按净借贷合并、略去资本转移和统计误差的简式。第一式中 I 包括公共资本形成与存货变动，G 只计政府最终消费。转移支付只改变购买力，不可在最终消费中重复加入。非政府部门包括按企业口径独立核算的公共公司。公共银行放贷是金融交易，只有对应的建设与服务进入相应实物账户。</p>
+<div class="eq">Dₜ₊₁ = (1+iₜ)Dₜ + 初级赤字ₜ + 确认的或有损失ₜ − 清偿用资产处置ₜ<br>净新增能力 = 验收投入使用的能力 − 折旧与退役</div>
+<p>债务式按名义存量，剔除汇率重估，初级赤字不含所列资产处置。将地方融资载体、政策银行担保和养老金承诺按风险另表列示，合并时抵销内部债权。每年同时做利率上升、土地收入归零、进口涨价、增长放缓压力测试。结构性缺口不靠续借掩盖，债务重整由独立程序处理，先保基本服务，再由出资人和合约约定的债权层级承担损失。</p>
+<p>当名义需求超过短期供给，先看是普遍过热还是少数瓶颈。前者由延后可延投资、税收与货币政策协调处理。后者优先动用储备、临时进口、允许替代和定向补贴。不能同时承诺固定低价、不限购买和绝不排队。补贴、排队和短缺均须列账。</p></details>
+<h3>外贸是计划的一部分</h3>
+<p>保留经常项目贸易和多元供应商，企业自行议价与承担经营风险。对外融资纳入币种、期限和压力测试，限制未对冲短债。外资和国内投资适用同一生态、劳动及行业容量标准。出口订单在未签约前只是场景，不能拿预测外汇反复担保项目。优先确保维修、粮食、医疗与能源的关键进口，允许跨区共享库存。本地替代产线须与分散进口、储备、需求替代同时比较总成本。</p>
+</section>
+<section id="shock" data-name="危机、创新与失败"><span class="no">09　压力测试</span><h2>一场枯水期，谁能改动已批准的计划？</h2>
+<p>2025 年大陆全社会用电量为 103,682 亿千瓦时。这个总数无法回答旱季某省晚上八点是否有足够的电送到医院。以下是构造的跨省应急演练，用来规定责任顺序。</p>
+<div class="chain"><div><span class="no">发现</span><b>缺口 1,000 MW</b>未来四小时可接收电力下降。核查本地备用、跨省承诺和配网能力，冻结可能重复调用的容量。</div><div><span class="no">先调已有资源</span><b>补 600 MW</b>调用已确认可送达的外来电 350 MW 和储能 250 MW，储能须有至少 1,000 MWh 可放电量。</div><div><span class="no">执行自愿合同</span><b>再减 300 MW</b>企业在事前合同内错峰，支付可核验补偿，核查停机与复工约束。不可强迫工人无偿补班。</div><div><span class="no">仍差 100 MW</span><b>公布缺口与补救</b>四小时仍缺 400 MWh。按公开顺序限非必要负荷，先保生命支持、饮水、基本居住和关键通信。</div></div>
+<p>调度员有当班紧急权，不能借机批准新的发电项目。24 小时内公布汇总原因与补偿途径，七日内由独立审计复盘。若是长期供给不足，须回到公开投资程序。对技术细节按必要范围保护，公众获得影响、决策依据与恢复进度。</p>
+<h3>哪些表现会让我放弃原来的设计</h3>
+<div class="scroll"><table><thead><tr><th>可能失败的地方</th><th>预警信号</th><th>修订或退出</th></tr></thead><tbody>
+<tr><td>行业代表排斥创新</td><td>新团队申报多但入围锐减，技术来源集中，项目长期只有主管部门推荐。</td><td>将创新预算转给跨行业独立评审，采用小额并行试验、里程碑续期和开放许可。失败可接受，隐瞒结果不可接受。</td></tr>
+<tr><td>职工自治变为内部人分利</td><td>外包人员工资下降、用户投诉上升，员工分红仍在增加。</td><td>外包和长期派遣劳动者纳入代表资格与行业最低标准。暂停分享池的新增分配，启动工资追偿与用户调查。</td></tr>
+<tr><td>地区把成本推给邻省</td><td>本地减排漂亮，上游污染和异地用水恶化。</td><td>同时披露生产地和消费地足迹，单列物理总量避免重复计数。流域机构有权暂停超限取水，受益地共同承担修复。</td></tr>
+<tr><td>计划机关控制信息</td><td>原始假设无法复算，调整次数增加，模型只给唯一结论，申诉长期被搁置。</td><td>恢复上一版经批准的规则，开放匿名样本和反方计算经费，接管权与监督权分开。禁止用模型评分替代司法裁决。</td></tr>
+<tr><td>计划保护低效企业</td><td>同一项目反复靠追加资金维持，服务和技术目标持续落空。</td><td>先以临时运营者接管必要服务，再重组或清算企业。保住劳动者收入过渡与用户连续服务，股东和经理不获自动续任。</td></tr></tbody></table></div>
+</section>
+<section id="path" data-name="怎样试验和退出"><span class="no">10　过渡与反证</span><h2>如果这套制度不如现有办法，怎样发现？</h2>
+<p class="intro">我对电网、公共服务和长期投资采用这套办法的信心，明显高于对全国统一安排日用消费的信心。政治自由与申诉权从第一天就应成立，经济协调的覆盖面要用比较结果来决定。</p>
+<h3>先让新制度有权被拒绝</h3>
+<p>自由选出的制宪会议与独立抽签的公民审议团分别公布草案和异议，公共媒体给不同主张同等的陈述机会。逐项说明产权、税收、地区自治、社会保障的变化，最后以全国公投授权。宪法保护自由选举、工会、基本服务、司法救济和少数人权利。投资门槛、预算份额、计分算法留给普通立法和定期复审。选民有权让主张缩小计划范围或改走另一条路线的团队执政。</p>
+<p>原有支付清算、供电、物流、社会保险和企业合同连续履行。前两年独立清查公共资产、地方融资载体、担保、拖欠工程款和养老负债，并按可收回价值列账。旧债仍由原债务人负责，隐性担保逐项认定。若确需救助，预算同时列明获益者和损失承担者。个人存款、住宅、既有养老金权益与小业主正常经营受保护。</p>
+<p>先将可分离的现有公共股权划入独立受托基金，同额注销原部门对同一收益的重复主张。再用新增公共储蓄、公开增资、职工收购和自愿换股逐步扩大社会持股。法律要求拆分垄断或改变控制权时，给予独立估值、补偿及可诉的过渡期。购买旧股份不能计作新增生产投资。补偿债券要计入公共负债，预期股息不能按无风险收入抵账。买不起就放慢收购，不能挪用养老金。</p>
+<div class="third"><div class="box"><span class="no">第 0—2 年</span><h3>先算一遍，不接管调度</h3><p>在已有订单与服务体系旁，使用当时可得的数据提前封存预测。看是否比原有办法早发现缺口，记录误报和额外人时。开放申诉、预算听证和职工代表选举。</p></div><div class="box"><span class="no">第 3—5 年</span><h3>把有限决定权交出去</h3><p>从自愿加入的地区中选择多组相近县市，分期开放可选投资预算。既有服务不断供。公共账本、独立评价者和退出条款同时启用，未经校验的方案无权直接调度。</p></div><div class="box"><span class="no">第 6—10 年</span><h3>按领域扩展或退回</h3><p>仅把经过检验的模块推向跨市、跨省计划。服务、农业、工业分别复评。每五年重新授权投资覆盖面，未获续期的试验回到原有合法规则，已签合同继续履行。</p></div></div>
+<h3>从差异最大的三类地方检验</h3>
+<div class="scroll"><table><thead><tr><th>拟议地区与任务</th><th>争议双方会提出什么</th><th>能判断成败的记录</th></tr></thead><tbody>
+<tr><td>珠三角制造业城市群<br>学位与租赁住房</td><td>随迁家庭重视就近入学，原有社区担心公共用地和交通紧张。租户、长期派遣工与业主分别进入审议。</td><td>按常住月份和收入组比较实际入学等待、租金负担、通勤时间。检查有没有把家庭挤到邻市。</td></tr>
+<tr><td>川渝城市与周边县域<br>养老和卫生服务</td><td>县里希望保留站点，市里偏好集中设施。护理员可以拒绝不合适的班次。比较固定站、小型巡回组和跨县共建。</td><td>记录最远十分之一家庭的到达时间、无酬照护时数、护理员离职和单位有效照护成本。</td></tr>
+<tr><td>黄河流域上下游<br>水、能源与产业扩张</td><td>上游就业和下游供水发生冲突时，先扣除生态流量与基本生活，再比较节水改造、产能转移和推迟建设。</td><td>按月记录取水与实际耗水、下游可靠供水、外购电隐含用水、退出岗位收入和补偿到达率。</td></tr></tbody></table></div>
+<p class="small">以上是试验选址建议，没有把三地写成已经实施本方案的案例。流域约束不能随机取消，跨区干扰大的项目以联合区域为评价单位。</p>
+<details open><summary>一套可以推翻我偏好的比较办法</summary>
+<p>先在相同的历史数据和冲击情景中回放四种办法。A 延续现行预算与企业投资决策。B 把投资池按部门产能利用率的三次方加相同小常数后归一分配。C 在 A 的基础上增加受影响者协商。D 在 C 的基础上增加实物校核、退回修订和履约机制。分清哪些结果出自改进信息，哪些出自改变权力。比较投资规则时统一资金、技术和服务底线，比较年度协调时则冻结投资组合。B 只作模拟。</p>
+<p>在真实试验中，所有地区保留同样的权利和基本保障。若合格的自愿地区多于首批名额，按规模、财力和产业结构分层，公开随机排定启动批次。先公布评价标准和样本量依据，按最初分配比较。承接外溢的邻区另列。没有随机条件时用尚未启动的可比地区作参照，检查此前趋势，不能排除的差异如实披露。</p>
+<div class="eq">某批次的效果 = (启动地区实施后 − 实施前) − (同期可比未启动地区实施后 − 实施前)</div>
+<p>用同一日历期分别估每批，按预先规定的人口权重汇总，报告以分配单位聚类的不确定区间、退出者与最差十分之一人群结果。某地等候从 30 天降至 20 天，同期对照从 28 天降至 22 天，估计净缩短 4 天。若试验把排队转移给对照区，这个差值就会夸大功效。</p>
+<p><strong>建议的暂停线。</strong>违法征用、挪用个人资料、隐瞒重大缺口，立即停用涉事规则并独立调查。连续两季按期兑现的到期承诺少于 95%，或最不利群体等待时间比对照恶化 10% 以上，冻结扩围。若普通参与者每年投入时间中位数超过 12 小时，或决算超出核准总额 5% 以上，先简化或重审。分母锁定初始承诺，撤回项目不能从统计里消失。</p>
+<p><strong>建议的扩围线。</strong>连续两个年度通过权利、质量与预算检查，事前选定的主要效果如等候天数相对对照至少改善 10%，且区间估计排除零改善，才扩大同类试验。常规管理工时、志愿者负担、维护欠账和环境代价计入成本。若 C 与 D 在事先约定的实质等效区间内而 C 更便宜，保留 C。样本不足就延长观察，不能把“未显著”读成“同样好”。这些数字是可修改的试验条款。</p></details>
+<div class="quote"><strong>最难的检验是权力能否被收回。</strong>如果社会基金的经理能决定谁有资格参选，职工不能拒绝任务，居民能投票却看不到被否决的替代案，即便生产计划年年完成，我也会判定这套制度失败。</div></section>
+<section id="sources" data-name="模型取舍与出处"><span class="no">11　文献与数据</span><h2>哪些来自前人的研究，哪些是我的选择？</h2>
+<p class="intro">选用协商协调来决定谁有投资权，选用参与型经济和多层次迭代来发现供需矛盾。两者冲突时，让使用者与劳动者保有提案和拒绝权，让公共机构对稀缺资源作最后分配。这个组合是制度假说，尚缺全国尺度的直接验证。</p>
+<div class="scroll"><table><thead><tr><th>思路与原始资料</th><th>我采用的部分</th><th>取舍与理由</th></tr></thead><tbody>
+<tr><td><a href="https://newleftreview.org/issues/i221/articles/fikret-adaman-pat-devine-on-the-economic-theory-of-socialism.pdf#page=23">阿达曼与迪瓦恩<br>协商协调</a></td><td>区分使用产能与改变产能。受影响者共同决定后者。</td><td>在多方协商外另设期限、表决、外部申诉与跨行业创新预算，防止既有组织互相保护。</td></tr>
+<tr><td><a href="https://www.aeaweb.org/conference/2020/preliminary/paper/GANT976D">汉内尔等<br>参与型经济</a></td><td>工人和使用者反复提案，指示价帮助比较替代成本。公共服务率先应用。</td><td>保留个人日常购买、独立经营和订单。<a href="https://www.aeaweb.org/conference/2021/preliminary/paper/TG2sZNR5">仿真中的协调轮数</a>不能代替真人参与负担和策略反应。</td></tr>
+<tr><td><a href="https://www.scienceopen.com/hosted-document?doi=10.13169%2Fworlrevipoliecon.15.1.0004">莱布曼<br>多层次民主迭代协调</a></td><td>中心汇总、分解，基层能报告修改条件，适合互相依赖的产业链。</td><td>中央技术机构只能因明确的约束退回提案。修改优先级须重新取得政治授权。</td></tr>
+<tr><td><a href="民主计划经济的制度谱系.html">科克肖特与科特雷尔、GIC、比尔</a></td><td>采用实物核算、公开劳动耗费与异常逐级上报。保留基层自我调节。</td><td>不把工时定为唯一的价值尺度。<a href="https://brightagebeyond.com/wp-content/uploads/2022/05/dapprich-philipp-2021-optimal-planning-with-consumer-feedback-a-simulation-of-a-socialist-economy.pdf#page=17">Dapprich 的算例</a>提示稀缺资源会改变不同产品的机会成本。</td></tr>
+<tr><td><a href="民主计划经济的制度谱系.html">萨罗斯、公地协作、市镇自治与半地社会主义</a></td><td>记录未满足需要，支持开放知识和地方提案，把流域与生态边界写入实物预算。</td><td>不要求个人登记全部消费。自愿协作不能自动补足长期照护和危险岗位。跨区代价必须有共同裁决。</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S089982569990790X">算法机制设计</a>与<a href="https://parkes.seas.harvard.edu/publication/automated-mechanism-design-survey">自动机制设计综述</a></td><td>把策略申报、运行成本和规则搜索列入设计，允许反方复算。</td><td>模型里的类型、信息与效用都可能设错。试验给出一组可争辩的参数，不能替居民确定何为公平。</td></tr>
+</tbody></table></div>
+<h3>我怎样修改知乎文章的模型</h3>
+<p><a href="https://zhuanlan.zhihu.com/p/2116118879420281512">陈元懿《民主计划经济的可行性、稳定性与制度边界》</a>把澳大利亚数据归为 16 个部门。按作者报告，基准扫描中的 4,096 组轨道通过有限期稳定性诊断，达到其计划残差标准的占 33.2%。稳定地缺货仍然是缺货。这个比例依赖参数抽样和合格线，不能解释为民主计划成功的概率。我没有取得作者的原始模拟代码。</p>
+<ol><li>保留中位数规则作总量讨论的起点，另让地区、使用者和职工决定项目构成。式（31）的积累份额无法单独回答学校建在哪里。</li><li>把式（28）的利用率三次方降为筛查信号。两部门利用率若为 90% 和 60%，忽略常数项，前者分到约 77.1%。但高利用率可能源于检修不足，低利用率也可能是必要的应急冗余。新行业甚至没有旧产能。</li><li>对式（24）、（25）一类价格与残差反馈，逐项检查价格扰动能否改变提案、短缺集中在哪些关键品、恢复花了多久。不给吨、工时和人民币的原始误差直接求和。</li></ol>
+<p>关于行业把持创新和多方责任重叠，参见 <a href="https://journals.sagepub.com/doi/full/10.1177/10245294231220690">Rochowicz 对创新的讨论</a>与<a href="https://scholarsjunction.msstate.edu/emancipations/vol4/iss5/3/">南斯拉夫经验比较</a>。<a href="https://www.cambridge.org/core/journals/american-political-science-review/article/abs/direct-democracy-and-local-public-goods-evidence-from-a-field-experiment-in-indonesia/FFEB414874CFF6CFEECCD9944E449B97">Olken 的印尼村庄试验</a>提醒我们把参与满意度和项目实际变化分别测量。<a href="https://economics.mit.edu/sites/default/files/publications/Labor_in_the_Boardroom_QJE.pdf">德国职工董事研究</a>也不足以支持仅靠董事席位保证工资增长。本文另设独立谈判权和服务结果考核。</p>
+<h3>数字从哪里来</h3>
+<ul class="refs"><li>开篇人口和年龄来自<a href="https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html">国家统计局《2025 年国民经济和社会发展统计公报》</a>，跨省流动来自<a href="https://www.stats.gov.cn/sj/zxfb/202604/t20260430_1963472.html">《2025 年农民工监测调查报告》</a>。</li>
+<li>地区试算逐地区使用第七次全国人口普查<a href="https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901083.html">第三号公报</a>和<a href="https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/202302/t20230206_1902005.html">第五号公报表 5-2</a>。31 地人口合计 1,409,778,724 人。该表只说明固定人口结构下的分配差异，实际拨款前须换用同年人口、服务成本、健康和财力数据。</li>
+<li><a href="https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202601/t20260130_3983013.htm">财政部 2025 年度财政收支情况发布会</a>列出地方一般公共预算支出 244,361 亿元，全国 287,395 亿元。比例按两者相除并取整。<a href="https://www.nea.gov.cn/20260121/715f79826488476a9162da7c8bd77c80/c.html">国家能源局 2025 年全社会用电量</a>用于第 09 节背景。实物模型的统计口径参见<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/sm03.htm">《中国统计年鉴 2025》国民经济核算说明</a>。</li>
+<li>项目、两部门技术系数、绩效分布、贷款、调度冲击和试验门槛均为构造值。四个试算彼此独立，财政表只沿用投资试算的默认组合。它们检验局部机制，没有估计全国增长率、福利增幅或最优投资率。</li></ul>
+<div class="foot"><strong>继续阅读 · 本工作区</strong><br><a href="民主计划经济的制度谱系.html">九条路线与本地文献索引</a>　<a href="民主计划经济的可行性比较.pdf">模型可行性比较</a>　<a href="民主计划中的机制设计实验.html">双单位机制设计实验</a>　<a href="核算迭代与投资权重_两个算例.py">两个 Python 算例</a><br><a href="#top">返回开头 ↑</a>　<a href="#projects">再试一笔预算 ↑</a></div>
+</section></main></div>
+<script>
+'use strict';
+const raw = [["北京",21893095,11.84,13.3],["天津",13866009,13.47,14.75],["河北",74610235,20.22,13.92],["山西",34915616,16.35,12.9],["内蒙古",24049155,14.04,13.05],["辽宁",42591407,11.12,17.42],["吉林",24073453,11.71,15.61],["黑龙江",31850088,10.32,15.61],["上海",24870895,9.8,16.28],["江苏",84748016,15.21,16.2],["浙江",64567588,13.45,13.27],["安徽",61027171,19.24,15.01],["福建",41540086,19.32,11.1],["江西",45188635,21.96,11.89],["山东",101527453,18.78,15.13],["河南",99365519,23.14,13.49],["湖北",57752557,16.31,14.59],["湖南",66444864,19.52,14.81],["广东",126012510,18.85,8.58],["广西",50126804,23.63,12.2],["海南",10081232,19.97,10.43],["重庆",32054159,15.91,17.08],["四川",83674866,16.1,16.93],["贵州",38562148,23.97,11.56],["云南",47209277,19.57,10.75],["西藏",3648100,24.53,5.67],["陕西",39528999,17.33,13.32],["甘肃",25019831,19.4,12.58],["青海",5923957,20.81,8.68],["宁夏",7202654,20.38,9.62],["新疆",25852345,22.46,7.76]];
+
+// 每行依次为名称、建设亿元、运行净支出千万元/年、净增峰荷MW、专业人员百人、年净增碳千吨、照护千人、学位千个、居民评分、生产与供应评分。
+const projects=[
+ ['县域上门照护',14,22,2,12,1,6,0,20,3],
+ ['城区日间照护',17,18,5,8,2,7,0,16,4],
+ ['闲校改造与校车',12,12,3,5,1,0,6,14,4],
+ ['新区学校',21,15,7,6,3,0,10,24,5],
+ ['配网与储能',23,6,-22,2,-2,0,0,6,20],
+ ['机电节能改造',16,3,-10,2,-12,0,0,4,16],
+ ['农产冷链',18,7,12,3,4,0,0,7,18],
+ ['保障性租赁住房',26,8,9,2,4,0,0,23,5],
+ ['通用设备中试线',19,9,14,5,6,0,0,4,24],
+ ['流域净水与回用',15,8,4,3,-4,0,0,12,12]
+];
+const bundles=Array.from({length:1<<projects.length},(_,mask)=>{
+  const v=Array(9).fill(0);
+  projects.forEach((p,j)=>{ if(mask&(1<<j)) v.forEach((_,k)=>v[k]+=p[k+1]); });
+  return {mask,v};
+});
+function solve(p) {
+ const cap=[p.money,p.op,p.power,p.staff,p.co2];
+ const score=b=>p.w*b.v[7]+(100-p.w)*b.v[8];
+ const gaps=b=>cap.map((x,j)=>Math.max(0,b.v[j]-x));
+ const pool=bundles.filter(b=>b.v[5]>=6&&b.v[6]>=6&&(p.pin<0||!!(b.mask&(1<<p.pin))));
+ const ok=pool.filter(b=>gaps(b).every(x=>x===0));
+ const rank=(a,b)=>score(b)-score(a)||a.v[0]-b.v[0]||a.v[1]-b.v[1]||a.mask-b.mask;
+ ok.sort(rank);
+ const best=ok[0];
+ const frontier=ok.filter(b=>!ok.some(a=>a.v[7]>=b.v[7]&&a.v[8]>=b.v[8]&&(a.v[7]>b.v[7]||a.v[8]>b.v[8])));
+ const diff=pool.map(b=>({b,g:gaps(b)}));
+ const relax=cap.map((_,k)=>Math.min(...diff.filter(x=>x.g.every((v,j)=>k===j||!v)).map(x=>x.g[k])));
+ const repair=diff.filter(x=>!diff.some(y=>y.g.every((v,j)=>v<=x.g[j])&&y.g.some((v,j)=>v<x.g[j]))).sort((a,b)=>a.g.filter(Boolean).length-b.g.filter(Boolean).length||rank(a.b,b.b));
+ return {best,ok,cap,frontier,relax,score,repair};
+}
+const start={money:100,op:65,power:15,staff:26,co2:8,w:50,pin:-1};
+
+
+const $ = id=>document.getElementById(id);
+const value = id=>Number($(id).value);
+const fmt = (n,d=0)=>n.toLocaleString("zh-CN",{minimumFractionDigits:d,maximumFractionDigits:d});
+const sign = (n,d=2)=> (n>=0.5*Math.pow(10,-d)?'+':'')+fmt(Math.abs(n)<0.5*Math.pow(10,-d)?0:n,d);
+const metric = (label,n,unit='')=>'<div class="metric"><small>'+label+'</small><b>'+n+' <span>'+unit+'</span></b></div>';
+function download(name,content,type){
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([content],{type:type+';charset=utf-8'}));
+  a.download=name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),6000);
+}
+const sumPop = raw.reduce((s,r)=>s+r[1],0);
+const sumKids = raw.reduce((s,r)=>s+r[1]*r[2],0);
+const sumOld = raw.reduce((s,r)=>s+r[1]*r[3],0);
+raw.forEach((r,i)=>$('region').add(new Option(r[0],i)));
+$('region').value=raw.findIndex(r=>r[0]==='四川');
+function setFund(a,b){
+  $('share').value=a;
+  $('old').value=b;
+  showFund();
+}
+function allocations(){
+  const F=value('f'), a=value('share')/100,b=value('old')/100;
+  return raw.map(([name,p,c,e])=>{
+    const base=F*p/sumPop;
+    const amount=(1-a)*base+F*a*((1-b)*p*c/sumKids+b*p*e/sumOld);
+    return {name,p,c,e,base,amount,gap:amount-base};
+  });
+}
+function showFund(){
+  const F=value('f'), a=value('share')/100,b=value('old')/100;
+  const rows=allocations(), chosen=rows[value('region')];
+  $('fLimit').textContent=fmt(F)+' 亿元';
+  $('shareLimit').textContent=value('share')+'%';
+  $('oldLimit').textContent=value('old')+'%';
+  const parts=[1-a,a*(1-b),a*b],labels=['全体人口','儿童','老年人'],colors=['#1e465e','#047568','#ac4c30'];
+  $('pool').innerHTML=parts.map((x,i)=>'<i style="background:'+colors[i]+';width:'+100*x+'%">'+(x>=.2?fmt(x*100,0)+'%':'')+'</i>').join('');
+  $('poolLegend').innerHTML=parts.map((x,i)=>'<strong style="color:'+colors[i]+'">■ '+labels[i]+'</strong> '+fmt(x*F,2)+' 亿元').join('　');
+  $('regionResult').innerHTML='<div class="metrics">'+metric(chosen.name+'得到',fmt(chosen.amount,2),'亿元')+metric('全按人口',fmt(chosen.base,2),'亿元')+metric('比人头方案',sign(chosen.gap),'亿元')+metric('折合每人',fmt(chosen.amount*1e8/chosen.p,1),'元')+'</div>';
+  const scale=Math.max(...rows.map(x=>Math.abs(x.gap)),1e-9);
+  function bars(dir){
+    const top=rows.filter(r=>dir*r.gap>1e-9).sort((x,y)=>dir*(y.gap-x.gap)).slice(0,4);
+    return top.map(r=>'<div class="row"><span>'+r.name+'</span><div class="bar"><i class="'+(dir<0?'c':'')+'" style="width:'+Math.abs(r.gap)*100/scale+'%"></i></div><strong>'+sign(r.gap)+' 亿</strong></div>').join('')||'<p class="small">没有变化，各地按人口分配。</p>';
+  }
+  $('plus').innerHTML=bars(1);
+  $('minus').innerHTML=bars(-1);
+  $('regionTable').innerHTML=rows.map(r=>'<tr class="'+(r===chosen?'chosen':'')+'"><td>'+[r.name,fmt(r.p/1e4,2),fmt(r.c,2),fmt(r.e,2),fmt(r.base,2),fmt(r.amount,2),sign(r.gap)].join('</td><td>')+'</td></tr>').join('');
+}
+function exportRegions(){
+  const header='地区,2020年常住人口,0至14岁占比%,65岁及以上占比%,纯人头亿元,新方案亿元,差额亿元,总额亿元,年龄分配比例%,其中按老年人口分配比例%';
+  const lines=allocations().map(r=>[r.name,r.p,r.c,r.e,r.base.toFixed(8),r.amount.toFixed(8),r.gap.toFixed(8),value('f'),value('share'),value('old')].join(','));
+  download('地区服务补助_七普模拟.csv','\ufeff'+[header,...lines].join('\r\n'),'text/csv');
+}
+['f','share','old','region'].forEach(id=>$(id).addEventListener('input',showFund));
+showFund();
+const sliders=[
+ ['money','三年建设费',25,145,'亿元',1],
+ ['op','年度净运维',20,105,'亿元',.1],
+ ['power','净增峰荷上限',-25,40,'MW',1],
+ ['staff','可用专业人员',10,50,'人',100],
+ ['co2','年净排放上限',-18,20,'千吨',1],
+ ['w','生活评分比重',0,100,'%',1]
+];
+const presetPatches=[{},{w:20},{power:-20},{staff:10},{co2:-10},{money:40,power:0}];
+const baseBest=solve(start).best;
+const names=b=>projects.filter((_,j)=>b&&(b.mask&(1<<j))).map(row=>row[0]);
+const enabled=(b,j)=>Boolean(b&&(b.mask&(1<<j)));
+const qty=(x,i)=>fmt(x*sliders[i][5],i===1?1:0);
+const amountText=(x,i)=>qty(x,i)+' '+sliders[i][4];
+$('projectControls').innerHTML=sliders.map(([id,label,min,max])=>'<label>'+label+'<b id="'+id+'V"></b><input type="range" min="'+min+'" max="'+max+'" value="'+start[id]+'" id="'+id+'"></label>').join('');
+$('projectControls').insertAdjacentHTML('afterend','<p class="small">负上限表示要求净减少。生活评分以外的权重全部给产业评分。选中某个预设会重置各项上限和保留要求。</p>');
+projects.forEach((p,i)=>$('pin').add(new Option(p[0],i)));
+const buttons=[...document.querySelectorAll('#presets button')];
+function getPlan(){
+  const p={pin:value('pin')};
+  sliders.forEach(([id])=>p[id]=value(id));
+  return p;
+}
+function chooseCase(idx){
+  const p={...start,...presetPatches[idx]};
+  Object.keys(p).forEach(id=>$(id).value=p[id]);
+  showPlan();
+}
+buttons.forEach((button,idx)=>button.addEventListener('click',()=>chooseCase(idx)));
+sliders.forEach(([id])=>$(id).addEventListener('input',showPlan));
+$('pin').addEventListener('change',showPlan);
+$('prrows').addEventListener('click',e=>{
+  const btn=e.target.closest('button');
+  if(!btn)return;
+  const j=Number(btn.dataset.j);
+  $('pin').value=j===value('pin')?-1:j;
+  showPlan();
+  $('prrows').querySelector('[data-j="'+j+'"]').focus({preventScroll:true});
+});
+function gapsText(g){
+  return g.map((x,i)=>x?sliders[i][1]+'增加 '+amountText(x,i):'').filter(Boolean).join('，');
+}
+const constituencies=['职工','使用者','属地与外溢地区','公共出资人'];
+$('votes').style.gridTemplateColumns='repeat(auto-fit,minmax(min(100%,160px),1fr))';
+$('votes').innerHTML=constituencies.map((name,j)=>'<label>'+name+'<b id="cv'+j+'"></b><input type="range" min="0" max="5" value="0" id="vote'+j+'"></label>').join('');
+let meetingChoice;
+function recordVote(){
+  if(!meetingChoice)return null;
+  const count=constituencies.map((_,j)=>value('vote'+j));
+  const total=count.reduce((a,b)=>a+b,0);
+  return {表决组合:names(meetingChoice),合计:meetingChoice.v,各组赞成票:Object.fromEntries(constituencies.map((name,j)=>[name,count[j]])),赞成:total,达到门槛:total>=12};
+}
+function showVote(){
+  const record=recordVote();
+  if(!record)return;
+  const n=record.赞成;
+  constituencies.forEach((_,j)=>$('cv'+j).textContent=value('vote'+j)+' / 5');
+  $('verdict').innerHTML='<div class="statline"><strong class="'+(n>=12?'green':'red')+'">'+n+' / 20 票　'+(n>=12?'达到通过门槛':'还差 '+(12-n)+' 票')+'</strong><span class="small">全体五分之三 · 12 票</span></div><div style="display:grid;grid-template-columns:repeat(20,1fr);gap:3px;margin:10px 0 18px" aria-hidden="true">'+Array.from({length:20},(_,i)=>'<span style="height:16px;border-radius:2px;background:'+(i<n?'#027868':'#dce4e1')+';'+(i===11?'border-right:3px solid #bd5835':'')+'"></span>').join('')+'</div><p>'+(n>=12?'这项提案可进入签约审查。少数意见和受损群体的补偿要求须随案公布。':'当前提案未取得授权。即便算法把它排在首位，也不会自动开工。可以另选组合，或把分歧提交同级议会。')+'</p>';
+}
+function resetVote(counts){
+  constituencies.forEach((_,j)=>$('vote'+j).value=counts[j]);
+  showVote();
+}
+function selectMotion(){
+  meetingChoice=bundles[value('motion')];
+  const v=meetingChoice.v, s=solve(getPlan()), d=v.map((x,i)=>x-s.best.v[i]);
+  const diff='相对当前推荐，建设费变化 '+sign(d[0],0)+' 亿元，年运维 '+sign(d[1]/10,1)+' 亿元，峰荷 '+sign(d[2],0)+' MW，年净碳 '+sign(d[4],0)+' 千吨，照护 '+sign(d[5]*1000,0)+' 人，学位 '+sign(d[6]*1000,0)+' 个。';
+  $('motionView').innerHTML='<div class="keys">'+names(meetingChoice).map(t=>'<span>'+t+'</span>').join('')+'</div><p>'+ (s.best===meetingChoice?'本案即当前算法推荐的组合。':diff)+'</p><p class="small">三年建设 '+v[0]+' 亿元　·　年净运维 '+fmt(v[1]/10,1)+' 亿元　·　生活 '+v[7]+' 分　·　产业 '+v[8]+' 分　·　加权 '+fmt(s.score(meetingChoice)/100,2)+' 分</p>';
+  resetVote([0,0,0,0]);
+}
+function updateMeeting(s){
+  const noChoice=!s.best;
+  $('votes').style.display=noChoice?'none':'grid';
+  ['motion','voteExample','voteReset'].forEach(id=>$(id).disabled=noChoice);
+  $('motion').replaceChildren();
+  $('verdict').innerHTML='';
+  meetingChoice=null;
+  if(noChoice){
+    $('motionView').textContent='当前没有可行方案，暂停表决。可以载入基准节能替代案继续演示。';
+    return;
+  }
+  [s.best,...s.frontier.filter(a=>a!==s.best)].forEach((b,i)=>{
+    const v=b.v;
+    const label=(b===s.best?'★ 推荐':'备选 '+i)+' · '+v[0]+' 亿 · '+v[7]+' / '+v[8]+' 分';
+    $('motion').add(new Option(label,b.mask));
+  });
+  selectMotion();
+}
+$('motion').addEventListener('change',selectMotion);
+$('greenMotion').onclick=()=>{
+  chooseCase(0);
+  $('motion').value='185';
+  selectMotion();
+};
+$('voteExample').onclick=()=>resetVote([3,4,3,2]);
+$('voteReset').onclick=()=>resetVote([0,0,0,0]);
+constituencies.forEach((_,j)=>$('vote'+j).addEventListener('input',showVote));
+function showPlan(){
+  const p=getPlan(), s=solve(p), b=s.best;
+  sliders.forEach(([id],i)=>$(id+'V').textContent=amountText(p[id],i));
+  buttons.forEach((btn,idx)=>{
+    const q={...start,...presetPatches[idx]};
+    const same=Object.keys(q).every(k=>p[k]===q[k]);
+    btn.classList.toggle('active',same);
+    btn.setAttribute('aria-pressed',same);
+  });
+  if(b){
+    const v=b.v;
+    const ins=names(b).filter(n=>!names(baseBest).includes(n));
+    const outs=names(baseBest).filter(n=>!names(b).includes(n));
+    const compare=ins.length||outs.length?'与基准相比，'+[ins.length?'增加'+ins.join('、'):'',outs.length?'撤下'+outs.join('、'):''].filter(Boolean).join('，')+'。':'入选项目与基准组合相同。';
+    const ledger=s.cap.map((cap,i)=>'<div class="statline"><span>'+sliders[i][1]+'</span><span><b>'+qty(v[i],i)+'</b> / '+amountText(cap,i)+'　<span class="green">余 '+amountText(cap-v[i],i)+'</span></span></div>').join('');
+    $('answer').innerHTML='<div class="metrics">'+metric('可行组合',s.ok.length,'/ 1,024')+metric('不被支配的组合',s.frontier.length,'套')+metric('照护能力',fmt(v[5]*1000),'人')+metric('新增学位',fmt(v[6]*1000),'个')+'</div><h4>按当前权重优先推荐 '+names(b).length+' 项</h4><div class="keys">'+names(b).map(n=>'<span>'+n+'</span>').join('')+'</div><div class="ledger">'+ledger+'</div><p style="margin:12px 0">生活 '+v[7]+' 分，产业 '+v[8]+' 分，加权得分 <strong>'+fmt(s.score(b)/100,2)+'</strong>。'+compare+'</p>';
+    $('front').innerHTML='<div class="scroll"><table><thead><tr><th>组合</th><th>建设 / 亿</th><th>生活</th><th>产业</th><th>加权</th></tr></thead><tbody>'+s.frontier.map(t=>'<tr class="'+(t===b?'chosen':'')+'"><td>'+(t===b?'优先 · ':'')+names(t).join('、')+'</td><td>'+t.v[0]+'</td><td>'+t.v[7]+'</td><td>'+t.v[8]+'</td><td>'+fmt(s.score(t)/100,2)+'</td></tr>').join('')+'</tbody></table></div>';
+  }else{
+    const single=s.relax.map((x,i)=>Number.isFinite(x)?sliders[i][1]+'至少增加 '+amountText(x,i):'').filter(Boolean);
+    $('answer').innerHTML='<div class="note"><strong>没有同时符合约束的组合。</strong><p>1,024 种组合里，没有一套在现有资源与指定项目条件下能同时保障两项服务。</p><p>'+(single.length?'单独改动一个上限就有解的选项为'+single.join('，或')+'。':'单改一项上限仍然无解。一种可讨论的调整为'+gapsText(s.repair[0].g)+'。')+'</p><p class="small">这只是缺口诊断。生态红线、工时和安全限额仍然有效。可以提出替代技术、调入资源、重排工期或取消保留要求。</p></div>';
+    const unique=new Map(s.repair.map(x=>[x.g.join(','),x]));
+    $('front').innerHTML='<h4>只看资源缺口，不代表允许突破上限</h4><ul>'+[...unique.values()].slice(0,5).map(x=>'<li>'+gapsText(x.g)+'。相应示例为'+names(x.b).join('、')+'。</li>').join('')+'</ul>';
+  }
+  $('prrows').innerHTML=projects.map(([name,...v],j)=>{
+    const mark=j===p.pin?'必留':enabled(b,j)?'入选':'备选';
+    const cells=v.map((x,i)=>i<5?qty(x,i):x).join('</td><td>');
+    return '<tr class="'+(enabled(b,j)?'chosen':'')+'"><td><button data-j="'+j+'" aria-pressed="'+(j===p.pin)+'">'+name+'</button>　'+mark+'</td><td>'+cells+'</td></tr>';
+  }).join('');
+  updateMeeting(s);
+  const free=p.pin<0?s:solve({...p,pin:-1});
+  $('prfoot').textContent=p.pin<0?'当前没有强制保留项目。负数表示节约或减少，表中照护和学位按千计。':('要求保留'+projects[p.pin][0]+'。取消保留时有 '+free.ok.length+' 个可行组合。'+(free.best&&b?'这项要求使最高加权得分降低 '+fmt((free.score(free.best)-s.score(b))/100,2)+' 分。':free.best?'仅取消保留即可恢复可行性。':'取消保留仍无解。'));
+}
+function exportPlan(){
+  const p=getPlan(),s=solve(p);
+  const unpack=b=>({项目:names(b),合计:b.v,加权得分:s.score(b)/100});
+  const record={模拟表决:recordVote(),说明:'虚拟的跨县组合，完工稳态，非实际工程报价。前五项为上限，照护和学位下限均为6。',字段:['建设亿元','年度净运维千万元','净峰荷MW','在岗百人','年度净碳千吨','照护千人','学位千个','生活分','产业分'],原始项目:projects.map(([项目,...数值])=>({项目,数值})),资源上限:s.cap,生活权重百分比:p.w,保留项目:projects[p.pin]?.[0]||null,可行组合数:s.ok.length,推荐:s.best?unpack(s.best):null,非支配组合:s.frontier.map(unpack),资源缺口示例:s.best?[]:s.repair.slice(0,5).map(x=>({缺口:x.g,项目:names(x.b)}))};
+  download('跨县投资试算.json',JSON.stringify(record,null,2),'application/json');
+}
+showPlan();
+
+
+function io(){
+  const d=value('e1'), n=value('e2'), cap=value('e3');
+  $('e1v').textContent=d+' MWh';
+  $('e2v').textContent=n+' 套';
+  $('e3v').textContent=cap+' MWh';
+  const E=(d+.4*n)/.88, M=n+.05*E;
+  const avail=Math.max(0,Math.min(n,(.88*cap-d)/.4));
+  const unserved=Math.max(0,d-.88*cap);
+  const safe=Math.max(0,(d+8)/.88-cap);
+  const color=safe>1e-8?'red':'green';
+  let notice='';
+  if(E<=cap+1e-8)notice='全部订单可交。发电能力还剩 '+fmt(Math.max(0,cap-E),2)+' MWh。';
+  else if(safe<1e-8)notice='居民与必要设备都能保障，需推迟普通设备 '+fmt(n-avail,2)+' 套。要完成全部订单，还需 '+fmt(E-cap,2)+' MWh 发电能力。';
+  else notice='基本保障出现缺口。居民终端用电缺 '+fmt(unserved,2)+' MWh，必要设备少 '+fmt(20-avail,2)+' 套。要同时保住两项底线，至少还需 '+fmt(safe,2)+' MWh 发电能力。';
+  $('ioOut').innerHTML='<div class="metrics">'+metric('满足全部需求须发电',fmt(E,2),'MWh')+metric('含维修件须生产',fmt(M,2),'套')+metric('可向最终用户交设备',fmt(avail,2),'套')+metric('可供居民用电',fmt(d-unserved,2),'MWh')+'</div><p class="'+color+'"><strong>'+notice+'</strong></p>';
+}
+function inc(){
+  const target=value('aim')/100,limit=value('pen'),m=value('mid');
+  $('aimv').textContent=value('aim')+'%';
+  $('penv').textContent=limit;
+  $('midv').textContent=m;
+  let best, count=0;
+  for(let g=3;g<=limit;g++){
+    for(let b=2;b<g;b++){
+      count++;
+      const prob=(g-b)/(g-1), err=Math.abs(prob-target);
+      if(!best||err<best.err-1e-12)best={b,g,prob,err,q:m-20+40*(b-1)/(g-1)};
+    }
+  }
+  const {b,g,prob,q,err}=best;
+  $('incOut').innerHTML='<div class="metrics">'+metric('承诺加分 β',b,'点 / 单位')+metric('欠交扣分 γ',g,'点 / 单位')+metric('最优申报量',fmt(q,2))+metric('实际履约概率',fmt(prob*100,2),'%')+'</div><p>逐一比较了 '+count+' 条规则。可交付量均匀分布在 '+(m-20)+' 到 '+(m+20)+'，平均为 '+m+'。'+(err<1e-10?'当前整数规则可以精确达到目标。':'最接近目标的规则仍相差 '+fmt(err*100,2)+' 个百分点。')+'按这条规则，报 '+fmt(q,2)+' 的预期得分最高。这个数是为履约要求选出的承诺量。</p>';
+}
+['e1','e2','e3'].forEach(id=>$(id).addEventListener('input',io));
+['aim','pen','mid'].forEach(id=>$(id).addEventListener('input',inc));
+io();
+inc();
+const sections=[...document.querySelectorAll('section[data-name]')];
+sections.forEach((s,i)=>{
+  const link=document.createElement('a'), num=('0'+i).slice(-2);
+  link.href='#'+s.id;
+  link.innerHTML='<b>'+num+'</b>'+s.dataset.name;
+  $('chapters').appendChild(link);
+  $('menu').add(new Option(num+' '+s.dataset.name,s.id));
+});
+$('menu').onchange=()=>{location.hash=$('menu').value;};
+const nav=[...$('chapters').children];
+let active=-2;
+function scrollUpdate(){
+  let index=-1;
+  sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<=125)index=i;});
+  $('progress').value=Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight));
+  if(active!==index){
+    active=index;
+    nav.forEach((a,i)=>a.classList.toggle('sel',index===i));
+    $('menu').value=index<0?'top':sections[index].id;
+    const rail=$('chapters').parentElement;
+    if(index>=0&&rail.clientHeight){
+      const top=nav[index].offsetTop;
+      if(top<rail.scrollTop||top+48>rail.scrollTop+rail.clientHeight)rail.scrollTop=Math.max(0,top-90);
+    }
+  }
+}
+window.addEventListener('scroll',scrollUpdate,{passive:true});
+window.addEventListener('resize',scrollUpdate);
+const details=[...document.querySelectorAll('details')];
+function syncDetail(){
+  $('detailToggle').textContent=details.every(d=>d.open)?'收起推导':'展开推导';
+  scrollUpdate();
+}
+details.forEach(d=>d.addEventListener('toggle',syncDetail));
+$('detailToggle').onclick=()=>{
+  const expand=details.some(d=>!d.open);
+  const anchor=active>=0?sections[active]:null;
+  const before=anchor?.getBoundingClientRect().top;
+  details.forEach(d=>d.open=expand);
+  if(anchor)window.scrollBy(0,anchor.getBoundingClientRect().top-before);
+  syncDetail();
+};
+let opened;
+window.addEventListener('beforeprint',()=>{
+  if(!opened)opened=details.map(d=>d.open);
+  details.forEach(d=>d.open=true);
+});
+window.addEventListener('afterprint',()=>{
+  if(opened)details.forEach((d,i)=>d.open=opened[i]);
+  opened=null;
+});
+scrollUpdate();
+</script>
+</body></html>
+

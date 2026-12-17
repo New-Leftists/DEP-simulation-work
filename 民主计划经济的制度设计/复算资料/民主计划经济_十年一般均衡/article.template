@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>能出清，能恢复吗？｜民主计划经济十年一般均衡实验</title>
+<style>
+:root{--ink:#122e33;--dim:#486166;--teal:#076b60;--rust:#a34420;--bg:#f3f4ef;--line:#d6dfd9}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.83 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}p{margin:.8em 0}a{color:var(--teal);text-underline-offset:4px}strong{color:var(--teal)}
+header{background:#102f32;color:white;border-top:6px solid #d7b46d}header>div,main,footer,nav>div{width:min(1050px,92%);margin:auto}header>div{padding:52px 0 44px}header p{max-width:820px;color:#e1ede7;font-size:1.1em}h1,h2,h3{line-height:1.4;margin:0 0 .55em;letter-spacing:.005em}h1,h2{font-family:"Noto Serif SC","Songti SC","SimSun",serif}h1{font-size:clamp(34px,5vw,59px);margin:.26em 0}h2{font-size:clamp(25px,3.1vw,35px);margin-top:4px}h3{margin:24px 0 6px;font-size:1.16em}.eye{font-size:14px;letter-spacing:.12em;font-weight:700;color:#f0d99b}.hero,.cards,.grid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}.hero{margin-top:28px}.hero div{border-top:1px solid #527273;padding-top:9px}.hero b,.cards b{display:block;font:600 clamp(25px,3vw,37px)/1.4 Georgia,serif}.hero span{font-size:14px;color:#c5d7d4}
+nav{border-bottom:1px solid var(--line);background:white}nav>div{display:flex;overflow:auto;gap:22px;padding:12px 0}nav a{font-size:15px;white-space:nowrap;text-decoration:none;font-weight:650}
+section{background:white;margin:25px auto;padding:clamp(18px,4.4vw,50px);border:1px solid #dfe5df;border-radius:12px}.num{color:var(--teal);font-size:14px;font-weight:700;letter-spacing:.11em}.note,figcaption,.small,summary,footer{font-size:.89em;color:var(--dim)}aside{padding:15px 21px;border-left:4px solid var(--teal);background:#edf6f1;margin:21px 0}aside.warn{border-color:#bf5a33;background:#fdf2e8}.warn b{color:var(--rust)}
+.tableBox{overflow:auto;margin:20px 0 12px;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:.9em}th,td{padding:10px 13px;text-align:right;white-space:nowrap}td{border-top:1px solid #e1e8e4}td:first-child,th:first-child{text-align:left}th{background:#edf3ef;color:#264847}tr:nth-child(even){background:#fafbf9}tr:hover td{background:#f3f7ec}code{font-size:.94em;overflow-wrap:anywhere}details{margin-top:21px;border-top:1px solid var(--line);padding-top:13px}summary{cursor:pointer;color:var(--teal);font-weight:650}details p{font-size:.95em}li{margin:.5em 0}
+figure{margin:24px 0 14px;padding:20px 24px;border:1px solid var(--line);border-radius:10px;background:#fcfdfa;break-inside:avoid}svg{display:block;width:100%;max-width:800px;margin:8px auto 0}text{font-size:15px;fill:var(--dim)}.legend{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--dim);font-size:14px;padding-top:6px}.legend i{display:inline-block;width:14px;height:4px;vertical-align:middle;margin-right:6px}
+.lab{background:#eff5f2;padding:22px;border-radius:10px;margin:20px 0}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}.controls label{font-size:15px;font-weight:650}select,input{font:inherit;max-width:100%;accent-color:var(--teal);vertical-align:middle}select{background:white;color:var(--ink);padding:7px 10px;border:1px solid #8ea8a1;border-radius:6px}input{width:200px}output{display:inline-block;min-width:56px}#context{font-size:15px;color:#3d5a5b}.cards{gap:9px}.cards div{background:white;border-radius:7px;padding:14px}.cards b{font-size:26px}.cards span,.cards small{font-size:14px;display:block;color:var(--dim)}.cards .neg{color:var(--rust)}.cards .pos{color:var(--teal)}.eq{font:17px/1.8 "Cambria Math","Times New Roman","SimSun",serif;padding:13px 15px;background:#f3f5f1;border-radius:5px;overflow:auto}
+footer{padding:6px 0 40px}ul,ol{padding-left:1.4em}
+@media(max-width:720px){body{font-size:16px}header>div{padding:31px 0}.hero{gap:8px}.hero b{font-size:23px}.hero span{font-size:12px;display:block;line-height:1.5}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards b{font-size:21px}.cards div{padding:10px}.cards span,.cards small{font-size:12px}.lab{padding:12px}.controls{display:grid;gap:9px}input{width:53%}figure{padding:12px 8px}text{font-size:18px}section{margin:14px auto}th,td{padding:9px}aside{padding:12px 14px}}
+@media print{body{background:white;font-size:11pt}header{background:white;color:var(--ink);border-top:0}header p,.eye,.hero span{color:var(--ink)}header>div{padding:4mm 0}nav{display:none}section{border:0;padding:4mm 0;margin:4mm 0}h2,h3{break-after:avoid}tr,aside,.lab,.tableBox{break-inside:avoid}details>summary{display:none}details:not([open])>*:not(summary){display:block}a{color:inherit}.tableBox{overflow:visible}th,td{padding:5px}figure{max-width:165mm}}
+</style></head><body>
+<header><div><div class="eye">民主计划经济研究　/　中国大陆　/　2026—2035</div>
+<h1>能出清，能恢复吗？</h1>
+<p>在这套制度的简化模型中，家庭可以自己决定劳动和消费，生产资料收益进入公共账户。二十个产品部门和三类劳动能同时找到供求相等的价格。但信息晚到一轮，原本有效的调价规则就可能失稳。大冲击过后，有些部门在十年试验结束时仍明显落后。</p>
+<div class="hero"><div><b>140 / 140</b><span>中心设定下求得均衡的情景年</span></div><div><b>482 / 512</b><span>四条路径均通过求解检查的参数组</span></div><div><b>−19.02%</b><span>三重冲击后期末机械电子资本差距</span></div></div></div></header>
+<nav><div><a href="#model">模型</a><a href="#path">十年路径</a><a href="#iteration">调价</a><a href="#recovery">恢复</a><a href="#claims">储蓄兑付</a><a href="#value">劳动与价格</a><a href="#uncertainty">敏感性</a><a href="#sources">复算依据</a></div></nav>
+<main>
+<section id="model"><div class="num">01　/　实验范围</div><h2>同一组价格能否让四本账同时成立？</h2>
+<p>上次的实物仿真从给定的消费、投资与出口目标出发，考察能否交付。这次把家庭反馈引入年度方程。工资变了，人们可以改工时。分红和到期储蓄变了，人们可以改消费。消费变化又影响各部门的用工、设备收益和下一期订单。最后同时核对产品、劳动、收支和外汇。</p>
+<ol>
+<li><b>家庭</b>分为第一、第二、第三产业三组，组内可以转岗，组间不流动。家庭按固定偏好分配消费、闲暇与新储蓄。账户余额没有利息、股权和雇佣权。</li>
+<li><b>生产组织</b>按固定投入比例消耗中间品，资本短期固定，按劳动边际产值决定用工。二十个部门有二十个产出价格，三组劳动各有一个工资指数。</li>
+<li><b>公共部门</b>汇集资本毛收入和生产税净额，支付分红和公共服务，吸收家庭净储蓄。在满足净出口和存货安排后，剩余资金决定投资总量。设备订单两年后投产。</li>
+<li><b>外部部门</b>给定进口价格，出口需求随国内相对价格变化。以外部商品计价，消费价格指数不是人民币通胀率。允许按外部价格购买进口品，未设实物配额。</li></ol>
+<aside><b>这次验证的范围有限。</b> 价格和劳动报酬能充分调整，投资总额也能随预算缩放。这两项假设有利于出清。原制度中的逐岗报酬加成、投资表决、最低服务权利和银行清算尚未同时进入方程。结果不能直接外推到这些约束都生效的经济体。</aside>
+<details><summary>从河湾厨房的一个算例看懂出清</summary>
+<p>设合计可用时间 270 小时，时薪 40，每份餐需 0.15 工时、0.75 度电，电力限额 675 度，最多做 900 份。维修每单位用一工时，价格 40。电力的稀缺收益全部返还家庭。家庭偏好为 5 ln(餐数)＋ln(维修量)＋2 ln(闲暇)。这是一组独立的教学参数。</p>
+<div class="eq">分红 D＝900(p−6)　　餐食需求 x＝5(10,800＋D)/(8p)</div>
+<p>只按直接工时标价 6，需求达 1,125 份，超出电力可供量 225 份。令需求等于 900，得到价格 10、分红 3,600、维修量 45、闲暇 90 小时。总劳动 180 小时，恰好等于做饭的 135 小时加维修的 45 小时。把旧价格乘以 (需求/900)<sup>0.8</sup>，从 6 出发，66 轮后数量误差小于 10<sup>−8</sup>。若餐食属于最低保障，仍可选择配给或补贴，资金来源和电力分配须另行安排。</p></details>
+</section>
+<section id="path"><div class="num">02　/　基准和对照</div><h2>十年里，产出、消费和劳动怎样一起变动？</h2>
+<p>用 2023 年价格衡量，基准路径的实际增加值由模拟的 135.70 万亿元升至 180.01 万亿元，年均增长 2.87%。人均消费量年均增长 4.32%，劳动总量累计下降 10.44%。劳动量以全年等效岗位计，下降既包括禀赋收缩，也包括主动选择更多闲暇，不能读作失业率。</p>
+%%BASE%%
+<p class="note">2024、2025 年只用于形成初始状态。正式区间是 2026—2035 年，增长率从模拟的 2025 年末起算十期。人均消费量按 2023 年单价加总。平减支出另用固定支出份额的几何价格指数，两者都不包括公共服务。未来的劳动效率、人口和外需均属假设。</p>
+<h3>逐年查看 14 条路径</h3>
+<div class="lab"><div class="controls"><label>情景　<select id="scenario">%%OPTIONS%%</select></label><label>年份　<input type="range" min="2026" max="2035" step="1" value="2030" id="year">　<output id="yr">2030</output></label></div><p id="context"></p><div class="cards" id="cards" aria-live="polite"></div><div id="worst" class="small"></div><noscript>交互对照需启用脚本。下方表格列出了期末结果。</noscript></div>
+<p class="note">卡片下方为相对同年基准的变化。债权倍数等于年末新增制度下累计未兑付余额除以住户全年可支配收入。所有情景均已预先求解。</p>
+<details open><summary>展开或收起各情景的期末对照</summary>%%SCENARIOS%%</details>
+<p>提高分红比例 10 个百分点，期末人均消费高 2.77%，固定投资低 11.24%。提高住户储蓄倾向 5 个百分点，期末人均消费反而低 3.96%，实际增加值高 1.34%。这两种安排将资源分给不同年份。判断哪种更好，还要为闲暇、公共服务、分配公平与未来消费赋予权重。</p>
+</section>
+<section id="iteration"><div class="num">03　/　年内稳定性</div><h2>找到均衡以后，从上一年的价格重新出发</h2>
+<p>先直接解 23 个非线性方程，再把当年答案收起来，只给调价程序上一年的均衡。每轮根据总需求与供给的对数差调整各部门的单位要素成本和三组工资，再由成本方程算出商品价格。每年独立测试，上一年采用直接解，未把试调误差逐年累积。</p>
+%%PRICES%%
+<p>同一口径比较基准与三重冲击各十年。普通迭代使用新鲜数据，步长 0.6 时全部收敛，2028 年三重冲击需要 1,821 轮。利用最近八组变化估计修正方向的 Anderson 加速只需 36 轮。扩展到全部 14 条路径，加速法在 140 个情景年里全部收敛，用了 22—54 轮。</p>
+<aside class="warn"><b>延迟改变了稳定范围。</b> 只把上报数据延迟一轮，步长 0.6 的 20 次试验全都触发保护。减至 0.4 后全部恢复收敛。这里的一轮是计算机重算一次供求，不能等同于一次居民协商。加速法需要额外评估候选价格，尚未在迟报条件下验证。</aside>
+<details><summary>数值条件、起点和停止规则</summary>
+<div class="eq">z<sub>n+1</sub>＝z<sub>n</sub>＋η P F(z<sub>n</sub>)　　延迟时将 F 的自变量改为 z<sub>n−1</sub></div>
+<p>z 是 23 个对数指数，P 是按部门供给弹性缩放的对角矩阵，F 的产品项用国产投入产出逆矩阵把最终需求换算成所需总产出。对每个直接解用步距 10<sup>−6</sup> 做中心差分。普通迭代局部稳定要求 ρ(I＋ηPJ)＜1，J 为 F 的导数。140 个情景年的局部临界步长介于 0.958 和 0.984。η＝0.6 的谱半径约 0.994—0.996，解释了为什么接近解时收敛仍然缓慢。延迟一轮后，20 个案例在 η＝0.6 时的谱半径均超过 1.10。</p>
+<p>最大绝对对数供求差小于 10<sup>−6</sup> 视作调价收敛，迟报要求连续两次达标。上限分别为 4,000 和 6,000 轮。误差大于 5、对数指数绝对值大于 6 或出现非有限误差时停机。中途的试报价仅供计算，未经可执行性审批。直接解另有更严格的核账条件。对基准和三重冲击的 2028、2035 年分别扰动初值 24 次，96 次均回到同一个数值解，解的唯一性仍未证明。</p></details>
+</section>
+<section id="recovery"><div class="num">04　/　跨年稳定性</div><h2>总量回稳时，部门错配可能仍在扩大</h2>
+<p>2028 年初，机械电子和电热气水部门的资本同时损失 1%。到 2035 年，实际增加值相对无冲击路径仅低 0.036%，最大部门资本偏差仍为 0.672%。若要求最后三年内每一年全部门资本和实际增加值偏差都在 0.9% 以内，中心设定通过。门槛收紧到 0.5% 后就通不过。</p>
+<p>继续把 20 个部门逐个增加或减少 1% 的资本。40 次单部门试验全部通过 0.9% 门槛，没有一次通过 0.5% 门槛。整个经济同时损失 1% 资本时，到期末最大部门偏差为 0.668%。</p>
+%%GAINS%%
+<aside><b>可以构造一个反例。</b> 让建筑、批零、交通仓储、住宿餐饮、信息软件、商务服务、其他服务的期初资本各少 1%，其余 13 个部门各多 1%。2035 年实际增加值只高 0.021%，建筑业的资本缺口却从 1% 扩大至 1.065%。这组方向专门用来找弱点，未要求总资本不变，不能用它估计发生频率。</aside>
+<details><summary>为什么图中两条线能朝不同方向走？</summary>
+<p>将 2028 年各部门期初资本的对数分别加减 0.0001，再完整重算到 2035 年。记某年 20 个部门资本对数对初始资本对数的导数为 H。最大奇异值衡量欧氏长度的最坏放大倍数，最大行绝对值之和衡量单一部门可能遭遇的最大偏差。2035 年二者分别为 0.824 与 1.063，差分步距减半后，最大奇异值的差异小于 3×10<sup>−10</sup>。</p>
+<p>沿最大行各元素符号选取正反两个方向，再用实际的 ±1% 扰动重跑非线性方程，得到上述反例和反向的 +1.061%。只扰动期初资本，其他初始状态不变。这是有限期的敏感度检验，不能证明无限期发散或全局稳定。</p></details>
+<h3>更大的损失能靠优先修复解决吗？</h3>
+<p>在 2028 年初让上述两个部门各损失 24% 资本，公用事业在固定用工和设备下两年减产 18%，采矿和机械电子的进口品连续三年涨价 28% 与 35%。这是一组人为设定的压力，包含进口涨价和效率下降，与早期实物仿真的进口配额和电量限制不同。</p>
+%%IMPACT%%
+<p>2028 年实际增加值比同年基准低 3.23%。2030 年人均消费和固定投资的缺口分别达到 6.77%、17.93%。至 2035 年，三项缺口依次为 2.22%、2.04%、0.29%。新投资流量已经接近基准，但机械电子累积的资本仍少 19.02%。</p>
+%%KDIFF%%
+<p>优先修复把 2028 年约 19.50 万亿元的净扩张订单改投受损部门。工程在 2030 年形成产能。最落后的部门转为农林牧渔，2035 年缺口降到 6.57%。同期人均消费相对基准的缺口从 2.04% 增至 2.93%。在 482 组完整结果中，451 组的优先修复路径期末人均消费低于常规修复。单看恢复最快的部门，会漏掉其他部门承担的代价。</p></section>
+<section id="claims"><div class="num">05　/　货币与积累</div><h2>储蓄即使不能买工厂，兑付时仍会占用资源</h2>
+<p>模型从 2024 年起把家庭净储蓄全部记为无息公共债权，未带入改革前任何存量。每年兑付期初余额的 5%，家庭可将到期本金的一部分重新储蓄。到 2035 年，基准路径的净储蓄率为 25.41%，累计债权约等于当年可支配收入的 3.18 倍。这里把住户宏观总储蓄转为单一账户，可能高估实际可兑付余额。</p>
+<div class="eq">新投资支出＝公共毛收入－分红＋住户净储蓄－公共采购－存货变动－净出口</div>
+<p>在其他条件相同的 2032 年，逐步提高本年兑付比例。到 <strong>25.48%</strong> 左右，固定投资订单恰好够补当年折旧。兑付 30% 时，人均消费比基准高 28.78%，劳动量少 15.81%，实际增加值少 10.69%，固定投资少 57.14%。当年投资只有折旧的 82.70%。由于安装有两年时滞，资本存量不会在当年按相同比例下降。</p>
+%%MATURITY%%
+<p>另做一个同额对照。先计算 2032 年兑付 30%、以后每年恢复 5% 时四年的名义兑付总额，再把这笔金额等分到四年。最低投资折旧比由 0.83 升至 1.58，四年累计实际增加值相对基准的损失由 3.39% 缩至 2.99%。但 2035 年本身的增加值缺口由 1.49% 增至 3.18%。错峰有助于缓冲集中兑付，并未消除成本。</p>
+<aside class="warn"><b>25.48% 只适用于这个模型的该年状态。</b> 换了初始负债、居民支取行为、利息、就业反应或公共融资规则，临界点也会改变。把兑付率设为 60%、70%、80%、90%、100% 时，未得到符合正投资等要求的解。不能把求解失败当成破产证明。四年同额比较也没有控制实际购买力和贴现价值。</aside>
+</section>
+<section id="value"><div class="num">06　/　价值规律</div><h2>劳动耗费能解释多少价格差异？</h2>
+<p>先算每单位产品需要的国内直接劳动，再加上整个上游供应链的间接劳动。把每个行业按这套工时比例定价，且使总产出按两套价格计算的总额相等。这样就能比较相对价格结构。</p>
+<div class="eq">国内总劳动 v＝(I−Aᵀ)<sup>−1</sup>ℓ　　劳动折价 pᴸ＝v · (pᵀq)/(vᵀq)<br>加权绝对差距＝Σ qᵢ |pᵢ−pᵢᴸ| / Σ qᵢpᵢ</div>
+<p>2035 年基准下，这一差距为 <strong>28.02%</strong>。若再按当年折旧量和统一投资品构成，把国产设备更新所需的上游劳动也递归计入，差距降至 <strong>20.91%</strong>。例如电热气水的出清价格指数是 0.773，两种劳动折价分别为 0.586 和 0.745。单位换算只能消除总尺度上的区别。</p>
+<details><summary>查看 2035 年全部门价格对照</summary>%%LABOUR%%<p>商品以价值相当于 2023 年一元的该类产出为一单位。劳动折价在每个年份单独归一。上式中的 ℓ 是单位国内产出所需等效岗位。若计入更新，用 A 加上国产固定投资品构成列向量和各行业单位产出折旧行向量的外积，再求逆。</p></details>
+<p>给定实际工资、资本毛收入、生产税和进口品支出，可以沿投入产出网络把出清价格精确拆成这四项。它说明模型把哪些成本计入了价格。这一会计关系本身没有识别哪项因素在现实中决定价值。</p>
+<aside><b>我的解读</b>　计划机构需要同时公布实物劳动耗费和当前的资源稀缺程度。前者能比较生产工艺，后者能提醒哪些约束正在影响分配。本实验的部门用工由工资账反推，未观察到实际工时、复杂劳动折算、境外劳动或无偿照护，也没有设置劳动价值调节的竞争机制。这里检验的是国内等效劳动按比例定价与模型出清价格是否一致，不能据此证实或否定马克思的价值规律。</aside>
+</section>
+<section id="uncertainty"><div class="num">07　/　敏感性</div><h2>把增长、贸易和分配规则一起改变</h2>
+<p>对劳动效率、人口、可用劳动、服务目标、出口增长与弹性、折旧、投资倾斜、兑付、时间禀赋、政府消费份额及分红等 13 个参数，用加扰 Sobol 序列取 512 组。每组使用同一组参数配对运行基准、小幅资本损失、三重冲击和优先修复。482 组完整通过，另 30 组没有找到通过全部检查的解。</p>
+%%PERCENTILES%%
+<ul><li><b>恢复标准很重要。</b> 482 组中有 481 组通过 0.9% 的小扰动恢复标准，只有 34 组通过 0.5% 标准。另有 436 组在每一年人均消费都达到模拟 2025 年水平按年增 2.5% 推算的目标。该检验允许某一年的同比增速低于 2.5%。</li>
+<li><b>调价需要留余量。</b> 在各组基准的 2028 年，步长 1 的普通迭代谱半径全部超过 1。步长 0.6 时仍有 3 组不满足局部收敛条件。此处比较的是导数，没有逐组运行全部调价方法。</li>
+<li><b>外贸假设影响很大。</b> 出口价格弹性绝对值低于 1 的 32 组中，29 组未完整求出。其余 480 组中有 1 组未完成。弹性接近 1 时，出口价格改变较难带动出口收入变化。固定净出口、固定进口比例这一处理值得重新检验。26 组首先在 2024 年基准失败，1 组在 2027 年基准失败，3 组在 2031 年三重冲击失败。</li></ul>
+<p>完整结果中还有极端相对价格。若另要求基准与三重冲击的 2024—2035 年消费价格指数始终在基年 0.5 至 2 倍之间，剩下 411 组，三重冲击最大人均消费损失的中位数为 5.67%，0.5% 恢复标准仅有 29 组通过。这是事后敏感性对照，主表保留全部 482 组。<strong>这些比例衡量给定参数区间内的结果分布，不能解释为制度成功概率。</strong></p>
+</section>
+<section id="sources"><div class="num">08　/　证据和边界</div><h2>哪些来自统计，哪些由模型给定？</h2>
+<p>原始资料来自国家统计局《中国统计年鉴 2025》。<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-23.jpg">表 3-23</a>提供 2023 年国产、进口、最终使用和增加值。采用公开的 20 部门汇总口径，见<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/sm03.htm">国民经济核算说明</a>。各行各列按分项还原，单部门营业盈余的舍入调整不超过 0.4 亿元。表内增加值为 130.10 万亿元，比<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-10.jpg">支出法统计</a>的 129.43 万亿元高约 0.52%。未把差额强行消去。</p>
+<p><a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-11.jpg">表 3-11</a>给出居民与政府消费的总体比例。假定“其他服务”中政府份额 70%，其他产品按统一比例分摊。改为所有部门等比例拆分后，2035 年人均消费相对原基准低 0.69%。<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-15.jpg">资金流量表</a>中的住户总储蓄与可支配总收入之比为 274,770.1 / 786,890.6＝34.92%。这一比例用于校准储蓄偏好。公共分红占毛收入的 16.60% 由基年家庭预算反推，并非观测到的分红率。</p>
+<p><a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C04-02.jpg">就业表</a>和<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C02-04.jpg">人口表</a>给出初始规模，2025 年使用<a href="https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html">统计公报</a>中的人口 140,489 万人、就业 72,504 万人来缩放禀赋。基准假设劳动效率每年增 2%，折旧率 5%，2026 年起可用劳动每年降 0.7%、人口降 0.35%。</p>
+<aside class="warn"><b>历史拟合有明显偏差。</b> 预热期的实际增加值增速分别为 0.62%、3.67%，低于<a href="https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962144.html">2024 年最终核实</a>和<a href="https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html">2025 年统计公报</a>公布的实际 GDP 增速 5.0%、5.0%。初始资本、在建工程和新账户起点都是简化设定。这组结果适合比较同一模型内的机制和风险，不能用来预测中国经济。</aside>
+<h3>如何复核</h3><p>14 条路径各运行 12 年，含两年预热，共 168 个情景年，另有 2023 年校准行。正式比较 140 个情景年。直接求解的主要归一化核账误差最大约 2.20×10<sup>−12</sup>。独立脚本从导出的 3,360 行行业记录和 504 行家庭记录重建生产、边际用工、供求、外汇、储蓄和跨年订单，并另做教学算例核对。</p>
+<p>研究包中的《模型说明.md》列出方程与参数区间，README.md 列出复算顺序。年度、行业、住户三个主表分别是 <code>annual.csv</code>、<code>industries.csv</code>、<code>households.csv</code>。扫描失败组合保存在 <code>sensitivity.csv</code>，不能用零值补齐。</p>
+<h3>下一步的制度检验</h3>
+<p>我会先让最低服务、设备更新和劳动报酬上限成为硬约束，允许方程明确返回短缺、排队与未完成的投资项目。再让不同家庭分别选择储蓄期限，并引入申报误差、修正时滞和公众否决。只有在这些条件下仍能稳定协调，才有更强的理由把结论从年度核算推广到制度运行。</p>
+</section>
+</main><footer>民主计划经济研究 · 十年递归一般均衡实验　｜　2026 年 12 月 17 日　｜　正文、图表与情景查看器可离线使用</footer>
+<script>
+const [data,descriptions]=%%DATA%%;
+const get=id=>document.getElementById(id);
+function show(){
+const c=get('scenario').value, year=get('year').value;
+const a=data[c][year],b=data.base[year];
+get('yr').textContent=year;get('context').textContent=descriptions[c];
+const labels=['实际增加值 · 万亿元','人均消费 · 2023＝100','固定投资 · 万亿元','劳动量 · 亿个等效岗位','消费价格 · 2023＝1','债权 / 年收入 · 倍'];
+const rows=x=>[...x.slice(0,5),x[5]/x[6]];
+const sign=d=>(d>.000001?'+':d<-.000001?'−':'')+Math.abs(d*100).toFixed(Math.abs(d)<.0001&&Math.abs(d)>.000001?4:2)+'%';
+get('cards').innerHTML=rows(a).map((x,i)=>{
+const diff=x/rows(b)[i]-1;
+return '<div><span>'+labels[i]+'</span><b>'+x.toFixed(i===4?3:2)+'</b><small class="'+(diff<0?'neg':'pos')+'">'+(c==='base'?'同年基准':sign(diff))+'</small></div>';
+}).join('');
+get('worst').textContent=Math.abs(a[8])<1e-9?'各部门资本与基准一致。':'资本相对偏差最大的部门为'+a[7]+'，较同年基准变化 '+sign(a[8])+'。';
+}
+get('year').addEventListener('input',show);get('scenario').addEventListener('change',show);show();
+</script></body></html>

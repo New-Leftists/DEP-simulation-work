@@ -1,0 +1,301 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十年的考验｜中国大陆民主计划经济动态仿真</title>
+<style>
+:root{--paper:#f7f7f0;--ink:#142f39;--teal:#007367;--muted:#526872;--rule:#d4ded9;--rust:#a74322;--deep:#123142;--gold:#eabf79;--serif:'Source Han Serif SC','Songti SC','SimSun',serif}*{box-sizing:border-box}body{margin:0;font:17px/1.87 'Microsoft YaHei','PingFang SC',sans-serif;background:var(--paper);color:var(--ink)}html{scroll-padding-top:66px}a{color:var(--teal);text-underline-offset:4px}header{background:var(--deep);color:#f7f7ef;border-bottom:4px solid #b55732}main,.max{width:min(1130px,92%);margin:auto}header .max{padding:48px 0 35px;display:grid;grid-template-columns:1.05fr 1fr;gap:5%;align-items:center}.tag,.over{font-weight:700;color:var(--rust);font-size:13px;letter-spacing:.13em}.tag{color:var(--gold)}h1,h2,h3,h4,p{margin:0}p{margin:0 0 1em}h1,h2{font-family:var(--serif);line-height:1.4;letter-spacing:.015em}h1{font-size:clamp(42px,5vw,68px);margin:12px 0}h2{font-size:clamp(27px,3.1vw,39px);margin:7px 0 20px}h3{font-size:22px;line-height:1.55;margin:30px 0 10px}header p{font-size:18px;line-height:1.85;color:#d8e8e5;margin-bottom:12px}header a{display:inline-block;color:var(--gold);margin-right:18px;font-size:15px}.heroChart{padding:22px 24px;background:#ffffff0a;border:1px solid #ffffff38;border-radius:7px}.heroChart small{color:#bccfd2}.heroChart strong{font-size:18px}.heroChart .numbers{font:700 clamp(27px,3vw,41px) Georgia;color:white;letter-spacing:.02em;margin:12px 0}.heroChart .numbers span{color:#73dfbd}.hrbar{height:22px;margin:7px 0 11px;background:#294b59}.hrbar i,.bar i{height:100%;display:block;background:#47b99c}
+nav{position:sticky;top:0;z-index:6;background:#fafaf5fa;border-bottom:1px solid #b5c7bf}nav div{display:flex;align-items:center;overflow:auto;gap:22px;white-space:nowrap;height:52px}nav a,nav button{font-size:14px;text-decoration:none;color:var(--ink);font-weight:600}nav a:hover,nav a:focus{color:var(--teal)}nav button{margin-left:auto;border:0;background:transparent;cursor:pointer}
+section{padding:46px 0 40px;border-bottom:1px solid #aec2b9}section>p,li{max-width:65em}section>:last-child,.panel>:last-child,details>:last-child,.note>:last-child,.card>:last-child{margin-bottom:0}.intro{font-size:19px;color:#354f5b}.grid,.stats,.pair,.controls{display:grid;gap:17px;margin:20px 0}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.grid,.controls{grid-template-columns:repeat(3,minmax(0,1fr))}.pair{grid-template-columns:1fr 1fr}.card,.panel{padding:22px 24px;background:#fffefa;border:1px solid var(--rule);border-radius:8px;min-width:0}.card{padding:18px 21px;font-size:16px}.card h3,.panel h3{margin:0 0 10px}.panel{border-top:4px solid var(--teal);margin:23px 0}.card h3{font-size:19px;color:var(--teal)}.stat{padding:12px 0;border-top:2px solid #5c948b;min-width:0}.stat b{display:block;color:#14394b;font:700 clamp(24px,2.7vw,37px)/1.45 Georgia,'Microsoft YaHei',sans-serif}.stat small{display:block}.stat em{font:14px 'Microsoft YaHei',sans-serif}small,.small,figcaption{font-size:14px;line-height:1.75;color:var(--muted)}.note,.warn,.eq{margin:19px 0;padding:16px 21px;background:#e3efe9;border-left:4px solid var(--teal)}.warn{background:#f6ead5;border-color:#bb5d2b}.warn strong,.bad{color:var(--rust)}.good{color:var(--teal)}strong{font-weight:700}details{margin:13px 0;padding:0 20px;border:1px solid #c7d7d1;background:#fffefa;border-radius:7px;font-size:16px}summary{font-weight:bold;padding:13px 0;color:#125d53;cursor:pointer}details[open]{padding-bottom:17px}.eq{font:18px/1.8 Cambria,'Times New Roman','Microsoft YaHei',serif;background:#eef3f0;overflow-wrap:anywhere;border:0;border-radius:4px}.scroll{overflow:auto;margin:18px 0 20px;border-radius:6px;border:1px solid var(--rule)}table{border-collapse:collapse;min-width:680px;width:100%;font-size:15px;line-height:1.65;font-variant-numeric:tabular-nums}td,th{padding:10px 13px;text-align:right;vertical-align:top;border-bottom:1px solid #dbe4de;white-space:nowrap}td:first-child,th:first-child{text-align:left;font-weight:600}td{background:#fffefa}th{background:var(--deep);color:#fff;font-weight:500}tr:nth-child(even) td{background:#eff3ef}tr.hi td{background:#d8ede3;color:#07594e;font-weight:600}tr.old td{background:#f9ebd9}tr:last-child td{border-bottom:0}.copy td,.copy th{text-align:left;white-space:normal}.copy td:first-child{min-width:140px}.copy td:last-child{min-width:230px}.bar{height:10px;background:#e2ebe6;border-radius:3px;overflow:hidden}.bar i{background:#0c7c6c}.compare{display:grid;grid-template-columns:8.6em minmax(0,1fr) 6em;gap:10px;align-items:center;margin:10px 0;font-size:15px}.compare b{text-align:right}.controls{background:#eef3ee;padding:14px 18px;border-radius:5px;align-items:end}.controls label{font-size:14px}select,button,input{font-family:inherit;accent-color:var(--teal)}select,.btn{cursor:pointer;border:1px solid #91b2ac;background:white;padding:8px 12px;color:var(--ink);border-radius:5px;font-size:15px}select{width:100%;display:block;margin-top:4px}input[type=range]{display:block;width:100%;height:29px}label b{float:right;color:#006f65}.btn{margin:5px 6px 0 0}.btn:hover{background:#e3f0eb}.badge{display:inline-block;padding:3px 10px;background:#e6f2e8;border-radius:4px;color:#135f4e;font-size:13px;margin-right:5px}.legend{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:14px}.legend i{display:inline-block;height:10px;width:10px;margin-right:5px}.chart{margin-top:6px}svg{display:block;width:100%;height:auto}#explain{min-height:48px}.heat{display:grid;grid-template-columns:repeat(23,1fr);gap:1px}.cell{padding:0;width:100%;aspect-ratio:1.55;border:0;cursor:pointer;min-width:0}.cell:hover,.cell.sel{outline:3px solid #102939;z-index:2}.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin:4px 0}.refs{font-size:15px}li{margin-bottom:8px}footer{background:var(--deep);color:white;padding:27px 0}footer a{color:var(--gold)}
+@media(max-width:830px){header .max,.pair{grid-template-columns:1fr;gap:18px}.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.heroChart{padding:16px}header .max{padding:29px 0 22px}.panel,.card{padding:15px}.controls{grid-template-columns:1fr 1fr;gap:10px}.controls label:last-child{grid-column:1/-1}.panel{margin:14px 0}section{padding:32px 0}body{font-size:16px}.intro,header p{font-size:17px}nav div{gap:18px}nav div a{font-size:13px}.compare{font-size:13px;grid-template-columns:8em 1fr 5em}.stat b{font-size:25px}.stats{gap:7px 12px}details{padding:0 12px}.eq{font-size:16px}.pair>div{min-width:0}.cell{aspect-ratio:1}.controls{padding:12px}select{font-size:14px;padding:7px 3px}}@media(max-width:420px){.panel{padding:12px}.controls{grid-template-columns:1fr}.stat b{font-size:23px}small,.small{font-size:13px}}@media print{nav,input,.btn,button:not(.cell){display:none}main,.max{width:100%}body{font-size:10pt;background:white}header .max{padding:12px 0;grid-template-columns:1fr 1fr}h1{font-size:28pt}h2{font-size:19pt}h3{font-size:14pt}header p,.intro{font-size:11pt}section{padding:18px 0}.card,details,.compare,.refs,.small,small{font-size:9pt}.scroll{overflow:visible}table{min-width:0;font-size:8pt}td,th{padding:5px;white-space:normal}.copy td:last-child,.copy td:first-child{min-width:0}.stats{grid-template-columns:repeat(4,1fr)}.stat b{font-size:17pt}.grid{grid-template-columns:repeat(3,1fr)}.pair{grid-template-columns:1fr 1fr}.note,.warn,tr,.eq,.stats,.chart,.card,.heat{break-inside:avoid}h2,h3,summary{break-after:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{size:A4;margin:14mm}}
+</style></head><body>
+<header id="top"><div class="max"><div><div class="tag">2026—2035　/　中国大陆 20 部门动态投入产出研究</div><h1>十年的考验</h1><p>把民主投资规则放进真实的产业联系中。哪些承诺可以兑现？一次微小的产能变化，会不会改变此后几年的投资方向？</p><a href="#paths">查看十年轨迹 ↓</a><a href="#rules">比较六种规则 ↓</a><a href="#tech">推导与数据 ↓</a></div>
+<div class="heroChart"><small>4,096 组相同条件　·　同时达到供给与稳定标准</small>
+<div class="numbers">64.18%　→　<span>68.21%</span></div>
+<small>每年全案通过或撤回　·　2,629 组</small><div class="hrbar"><i style="background:#e3a060;width:64.1846%"></i></div>
+<small>事先授权 80% 的调整幅度　·　2,794 组</small><div class="hrbar"><i style="width:68.2129%"></i></div>
+<small>条形上限为 100%。这是参数范围中的通过占比，不能用来估计中国实行该制度的成功概率。</small></div></div></header>
+<nav><div class="max"><a href="#find">结论</a><a href="#accounts">真实数据</a><a href="#paths">跨年实验</a><a href="#rules">制度比较</a><a href="#stress">冲击与恢复</a><a href="#bounds">可行边界</a><a href="#tech">数学方法</a><a href="#refs">来源</a><button onclick="print()">打印</button></div></nav>
+<main><section id="find"><div class="over">01　判断</div><h2>能在一组条件下运行，远未证明普遍可行</h2>
+<p class="intro">我会保留公众决定长期投资方向的制度，修改逐年表决的方式。在十年窗口内，六种投资规则的供给表现很接近。一次险胜或惜败却可能改变整笔调整额，让几个行业的投资方向分开。配套劳动、电力和进口能力跟不上时，改进表决也无法兑现全部承诺。</p>
+<div class="grid"><div class="card"><h3>供给能否兑现</h3>在原方案下，4,096 组参数中有 2,795 组在 10 年里每年都完成至少 95% 的三类目标。修改授权方式后仍有 2,795 组。<strong>通过供给检验的样本完全相同。</strong></div>
+<div class="card"><h3>小偏差能否消退</h3>2028 年把机械电子和电热气水部门的资本各减少 1%，再追踪到 2035 年。修改后通过稳定检验的组合从 3,866 组增至 4,094 组。主要变化在这里。</div>
+<div class="card"><h3>大冲击能否扛住</h3>在原方案的中心参数下，进口、电力和资本同时受损，增加值比同期无冲击路径最多低 17.47%。基期消费篮子守住，新增生活改善与投资明显延期。</div></div>
+<div class="warn"><strong>先看历史误差。</strong>用 2024、2025 年预热，两年均不计入十年检验。模型低估了这两年的经济增长和用电量。这里比较同一组约束下的规则表现。不能把 2035 年的模型值当成经济预测，也不能从中判定一种政治制度优于现实经济。</div>
+<p>实验从<a href="https://zhuanlan.zhihu.com/p/2116118879420281512">陈元懿的知乎文章</a>中借用三个问题。投入产出能否核平，资本积累能否在冲击后恢复，技术上稳定的轨迹能否满足社会目标。该文的澳大利亚模型用了不同的部门、抽样范围和残差门槛。本文沿用 4,096 组的实验规模，独立编写中国模型。没有拿到原作者的程序，两个比例不能直接比较。</p>
+</section>
+<section id="accounts"><div class="over">02　校准与核对</div><h2>从国家统计局原表开始</h2>
+<p>采用《中国统计年鉴 2025》表 3-23。两张 20 × 20 矩阵分开记录国产品与进口品的中间使用。用国产投入推算国内各部门产量，再按进口投入系数推算海外采购。货币量按 2023 年固定基期金额理解，不能直接读作吨、台或工时。</p>
+<div class="stats"><div class="stat"><small>总产出，含重复中间流转</small><b>338.15 <em>万亿元</em></b></div><div class="stat"><small>表内增加值</small><b>130.10 <em>万亿元</em></b></div><div class="stat"><small>进口总额</small><b>22.15 <em>万亿元</em></b></div><div class="stat"><small>国产投入矩阵谱半径</small><b>0.57554</b></div></div>
+<details><summary>查看原表复原误差、不同统计口径和 20 个部门</summary>
+<p>把消费、固定资本形成、存货变动与出口全部放回，复原 20 部门。各部门总产出与原表相差最多 0.460 亿元，进口相差最多 0.299 亿元。原表保留一位小数，录入行列核对最大差 0.3 亿元。动态实验保留这些原值，从 2024 年起假定存货净变动为零，不把基期的负库存变化无限外推。</p>
+<div id="compareAccounts"></div><p>投入产出表的消费、固定投资和存货与支出法 GDP 分项有差异，逐项合计解释数值差额。表内增加值比五经普修订的 GDP 多 6,693.2 亿元，约 0.517%。不对某个部门强行平差。服务业产品与三次产业按产品组近似映射，不能作为行业统计的精确复刻。</p>
+<p>下表的国产产出乘数表示该产品增加 1 元国产最终使用，需要各部门合计多生产多少元。乘数包含中间流转，不等于新增 GDP。</p><div id="accountRows"></div></details>
+<h3>先看它没能解释的两个年份</h3>
+<p>用已知人口与就业总量作为资源条件，从 2023 年出发，保持中心假设，不把实际增长塞进目标。下表对照无冲击的原方案。前两年的增长比较包含停止新增存货的影响。现实中并未实行该反事实制度，这只是量级检查。</p>
+<div id="history"></div>
+<p class="small">增加值和产业列为同比实际增速。用电列为亿千瓦时。2024 年采用最终核实增长率，2025 年采用统计公报。模型固定技术结构、忽略新品和存货周期，外需与消费目标也不是历史估计。模型若用于预测，必须另做历史参数估计与更长留出期检验。</p>
+<details open><summary>若按 2025 年真实就业和用电总量重新定标，结果有多大变化？</summary>
+<p>把各参数组 2025 年目标组合对应的有效劳动和用电强度重新缩放，使其在这一年恰好需要 72,504 万人和 103,682 亿千瓦时。自 2026 年起沿用缩放后的需求，再应用各自的效率增长率。表中列出不同处理下的十年供给通过率。</p><div id="anchor"></div><p>两项都校准时，原表决规则从 68.24% 降至 66.41%。几种规则之间的差异比这种口径变化小得多。它校正了总量对应关系，仍然没有解释历史 GDP 增速，也没有获得每个部门真实工时。</p></details></section>
+<section id="paths"><div class="over">03　十年轨迹</div><h2>把三类冲击放在同一个年份</h2>
+<p>先看 2028 年。原方案同时遭遇两部门资本受损、进口收紧和限电。在中心参数下，这一年的计划中的消费能兑现 93.2%，投资能兑现 69.0%，出口能兑现 74.2%。选择其他情景，可以看到哪一项约束真正起作用。</p>
+<div class="panel">
+<div class="controls"><label>社会投资规则<select id="policy"></select></label><label>冲击情景<select id="shock"></select></label><label>查看年份<b id="yearNum"></b><input id="year" type="range" min="2026" max="2035" value="2028"></label></div>
+<div class="legend" id="legend"></div><div id="line" class="chart"></div>
+<div id="pick"><button class="btn" data-y="2026">起步</button><button class="btn" data-y="2028">冲击当年</button><button class="btn" data-y="2031">限制解除</button><button class="btn" data-y="2035">第 10 年</button><button class="btn" id="export">导出这条轨迹 CSV</button></div>
+<div class="stats" id="quick"></div><div id="explain" aria-live="polite" class="note"></div>
+<div id="annualBars"></div>
+<details><summary>展开这一年的供给、投资、就业与表决记录</summary><div id="rowData"></div></details>
+<small>这张图调用已算好的 36 条中心情景轨迹。所有金额使用基年价格。四舍五入前比较是否达标。图中重合的线表示本模型在这些条件下给出相同结果。</small></div>
+<p>实际执行按三步分配。先保障随人口与老龄变化调整的 2023 年人均消费篮子，再用可用投资补折旧，最后按同一比例推进剩余消费、建设和净出口余量。每一步同时留出支付进口所需的出口生产。基期篮子含政府消费，不能推断每个家庭都得到同样的服务。全程尽量守住它，是本轮制度选择的一部分。</p>
+</section>
+<section id="rules"><div class="over">04　对照实验</div><h2>同样的资源，换一种投资规则</h2>
+<p>每个参数点让六种规则面对相同的偏好、贸易、技术和用工条件。对已获实物支持的投资，先支付折旧重置。剩下的扩张投资，中心设定有 65% 由社会决定，其余按基期折旧权重分配。所有规则共用同一套消费、投资总量目标与配给次序。没有把任何一条规则命名为现实资本主义的表现。</p>
+<div class="grid"><div class="card"><h3>F　计划可行</h3>无外加冲击。每一年，消费、固定资本形成、出口各自实际量都达到该项目标的 95%。任一用途任一年失守就未通过。</div><div class="card"><h3>S　有限期稳定</h3>2028 年减掉两部门各 1% 资本。从 2033 到 2035 年，各部门资本和总增加值对原路径的偏离均不超过 0.9%。原路径最后三年的最低达成率单年变化不超 2 个百分点。</div><div class="card"><h3>F ∩ S　同时通过</h3>目标兑现和偏差消退分别计数。S 衡量这次扰动及这段时期的表现。即使通过，也没有证明任意冲击下都能收敛。</div></div>
+<div id="ruleTable"></div>
+<p class="small">无冲击中心参数下，六种规则均可全额兑现。相同样本下，按部门规模修正的利用率规则与原方案在供给通过数上只差 1 组。既有产能和在建投资覆盖了许多差异。不能据此认定更复杂的规则在十年内有明显的产出优势。</p>
+<details><summary>六条规则的差别与配对得失</summary>
+<p>固定份额按基期各使用部门的折旧份额分配新增资本。等基数利用率³采用 min(实际产出/能力, 0.8)³ + 0.05。规模修正版再乘基期折旧份额。上限和常数是本实验取值。只检验原文式（28）一类机制在新环境中的表现。</p>
+<p>仅缺口反馈按未经配给的需求相对能力来分配，并加入消费关联和 45% 的上期提案惯性。逐年表决时，20 票中有 12 票可通过调整，否则当年按固定份额分配。事前授权八成时，同一套规则和调整方向已获授权，未达 12 票时走完从固定份额到新提案的 80%，通过则走完 100%。80% 指偏移幅度，社会统筹的资金占比另计。</p>
+<div id="pairTable"></div><p>比较 10 年最低达成率的时间平均，差距超过 0.1 个百分点才算明显胜负。最后两列比较在同一个参数点谁单独满足 F。两套方案可能在不同年份各有优势。</p></details>
+<h3>改变门槛会不会改变结论？</h3>
+<div class="panel"><div class="controls"><label>每年最低达成率<select id="cut"><option>90%</option><option selected>95%</option><option>99%</option><option>近乎 100%</option></select></label><label>最后三年允许的偏离<select id="tol"><option>0.75%</option><option selected>0.90%</option><option>1.00%</option></select></label><div class="small">独立改变 F 和 S 两列。上方同时通过率固定用主检验口径。</div></div><div id="threshold"></div><p class="small">若仅要求原方案 10 年平均达成率达到 95%，通过占比为 77.49%。主检验逐年逐项看，降为 68.24%。不同口径回答的问题不同。</p></div>
+<h3>一票之差，究竟改变了什么？</h3>
+<p>从第一批中选出编号 69 的示例。机械电子和电热气水资本在 2028 年各少了 1%。2032 年，两次运行的赞成票分别为 12 和 11。受扰动的提案没有通过。到 2034 年，“其他服务”部门资本偏差放大至约 1.68%，2035 年全体部门的最大偏差又回落至 0.43%。两条路径上的总增加值却始终相同。</p>
+<div class="panel"><div class="legend"><span><i style="background:#b04d29"></i>逐年整案表决</span><span><i style="background:#007669"></i>事先授权八成</span></div><div id="sample" class="chart"></div><small>纵轴是各年差距最大部门的资本偏差。比较时，分别以各自规则下未经扰动的路径为基准。这是刻意挑选的机制示例，所有样本的汇总见下表。</small></div>
+<div id="macroTable"></div>
+<p>如果只关心总产出，两项表决规则的稳定通过率都达到 99.95%。产业分布不同也可能是合理替代，因而我把“资本路径敏感”和“生活水平恶化”分开。检验中出现前者，不能直接宣称后者发生。</p>
+<h3>用第二批参数复测后再选规则</h3><div id="second"></div>
+<p>这批参数重新打乱 Sobol 序列，抽样区间不变。八成授权比逐年整案表决更能吸收偏差，全额按公式的合格数与八成授权相同。我的选择仍是由选民先确定方向、授权边界和有效期，保留争议项目重审、依法暂停及撤销授权的权力。八成只是一档试验值，政治权利的价值没有包含在分数里。</p></section>
+<section id="stress"><div class="over">05　短缺与恢复</div><h2>最早卡住计划的往往是人手</h2>
+<div class="pair"><div><p>原方案有 1,301 组在 10 年中至少一次未达标。其中劳动占 75.7%，用电占 24.2%。以下统计每组第一次跌破 95% 时，最先阻止继续分配的约束。多重约束并列时按代码列序计首项。</p><div id="bottlenecks"></div></div>
+<div class="card"><h3>为什么只有增加投资不够</h3><p>劳动生产率增速固定为 2.2%，其他参数照常抽取，原方案的全期通过率降到约 35.5%。多建厂房不能直接补上工时。全国总劳动约束还允许劳动在部门间完全流动，现实中的岗位错配可能进一步加剧这一问题。</p><p>若把人均消费增速目标固定为 1.75%，通过占比升至约 94.4%，代价是期末实际人均消费篮子也较低。把目标调低会让统计更好看，必须同时公布实际交付。</p></div></div>
+<h3>切断外部供给，再恢复</h3>
+<p>三重冲击设在 2028 年。机械电子与电热气水部门各损失当年期初资本的 24%，可用电量下降 18% 并持续两年，进口采矿品与机械电子品的可用上限分别下降 28% 和 35%，持续三年。参数扫描中资本损失在 12% 到 38% 变化。它们都是人为压力情景。</p>
+<div id="shockRows"></div>
+<p>三重冲击下，原方案没有任何一组全程满足 F。不过，4,095 组样本从 2031 年起连续三年的增加值回到自身无冲击路径的 ±2% 内。这个恢复速度依赖进口和供电上限按设定恢复、没有长时间招工和复产摩擦，也不抵销此前的消费损失。回到原本就不足的路径，依旧可能缺货。</p>
+<details open><summary>如果部分设备投入可以国产替代</summary><div id="replaceRows"></div><p>在 2026、2027 两年逐步把机械电子一行的部分进口中间投入转为同额国产投入，每年重新求逆核算。直接进口的最终产品保持原比例。只设等成本、等性能的技术反事实，没有计入学习成本、技术壁垒和改造周期。不能据此直接确定国产化目标。即使替代四分之一，叠加冲击时仍未守住 95%。</p></details>
+<details><summary>在什么条件下连基期消费也保不住？</summary><p>在更严厉的构造情景中，2028—2030 年电量、采矿品进口都只剩正常上限的 45%，再逐步收紧机械电子进口。这里没有额外资本毁损。支出顺序允许把投资压至零。</p><div id="tailRows"></div><p>这里的极端电量上限已经使基期消费受损。机械电子进口进一步收紧后情况更加严重。基期篮子一旦失守，必须另做不同家庭、药品和食品的保障模型。非竞争表的 20 部门没有这种精度。</p></details></section>
+<section id="bounds"><div class="over">06　可行边界</div><h2>增长目标与劳动生产率要怎样搭配？</h2>
+<p>下图固定其他参数为中心值，改变原规则的人均消费年增目标和劳动生产率年增率，重新运行 529 组模型。每格显示十年中最弱一年的最低达成率。点击方格或拖动滑块查看结果。</p>
+<div class="panel"><div class="pair"><div><div class="scale"><span>劳动生产率年增 4.50%</span><span>较高 ↑</span></div><div class="heat" id="heat"></div><div class="scale"><span>1.75%</span><span>人均消费目标提高 →</span></div><div class="scale"><span>目标 1.25%</span><span>4.00%</span></div><div class="legend" id="heatkey"></div></div><div>
+<label>人均消费增长目标<b id="gv"></b><input type="range" min="0" max="22" value="10" id="goal"></label>
+<label>劳动生产率增长<b id="pv"></b><input type="range" min="0" max="22" value="10" id="prod"></label>
+<div class="note" id="cellResult" aria-live="polite"></div><button id="central" class="btn">回到中心值</button><button id="push" class="btn">提高消费目标</button>
+<p class="small">这是一张双参数切片。它保留了老龄、外贸、电力和行业产能约束。即使提高劳动生产率，也可能遇到另一道上限。颜色见图例，网格间距为 0.125 个百分点。</p>
+</div></div></div>
+<h3>同一个十年，分阶段看</h3><div id="horizon"></div>
+<p>从 2026 年起，累计两年全部达标的样本占比为 88.82%，累计十年降至 68.24%。这是一项逐年兑现的严格检验。后几期可以恢复，但不能抹去之前的失约。技术路线若出现跳变，应以新数据重新估计投入系数。</p>
+<details><summary>16 个参数、扫描区间与敏感性排序</summary>
+<p>第一批 4,096 个 Sobol 点等权重。下表按各参数与 10 年时间平均最低达成率之间的 Spearman 等级相关绝对值排序。低组和高组表示参数最低、最高四分位样本中满足 F 的占比。离散时滞的分组按取值分。相关性反映本次模型与范围，不能解释为现实政策的因果效果。</p><div id="parameters"></div></details>
+<details><summary>一次只改一项参数，表决门槛、报量偏差和社会投资份额有什么影响？</summary><p>沿用全部 4,096 组参数，覆盖被点名的一项后重新计算。原设定保留全范围分布。放慢、加快分别把人均消费目标锁定为 1.75%、3.25%。高门槛改为 16 票，低和高响应分别为 2 和 9。通过年占比按全部样本年份计算，无扩张年也在分母内。</p><div id="policyTest"></div></details>
+</section>
+<section id="tech"><div class="over">07　方法附录</div><h2>每一年，电脑到底算了什么？</h2>
+<div class="note">以下规则是对上一版制度设计的可计算近似。全国公民的偏好、企业私有信息和议员行为没有全国观测数据。模型把长期授权写成参数，把四组代表写成有不同评价标准的模拟投票人。它检验经济协调机制，无法检验谁在现实中会被选举出来。</div>
+<details><summary>1　国产需求、进口和增加值</summary>
+<p>从年鉴记录国产中间使用 Zᵈ、进口中间使用 Zᵐ 和各部门总产出 x₀。列表示使用部门。令 D 为 x₀ 构成的对角阵，Fᵈ、Fᵐ 的四列分别对应基期消费、额外其他服务、投资品和出口品。存货仅在核对基期时纳入。</p>
+<div class="eq">A = Zᵈ D⁻¹，　Aᵐ = Zᵐ D⁻¹，　H = (I−A)⁻¹ Fᵈ<br>U = Aᵐ H + Fᵐ，　xₜ = H yₜ，　mₜ = U yₜ<br>Yₜ = (v₀ ⊘ x₀)ᵀ xₜ，　yₜ = (cₜ, aₜ cₜ, iₜ, eₜ)ᵀ</div>
+<p>c、i、e 是相对基期的实际规模倍数，v₀ 是分部门增加值，⊘ 表示对应分量相除。A 的谱半径小于 1 保证这里的固定投入系数静态求逆具有经济意义。它与投资、申报和表决的动态稳定性是两个问题。</p>
+<p>外贸替代试验用 Aₜ = A + Δₜ，Aᵐₜ = Aᵐ − Δₜ。只移动机械电子中间品那一行，Δₜ 按基期该行进口投入系数乘替代比例计算。每次重新求解 H 和 U。</p></details>
+<details><summary>2　人口、老龄、消费与积累目标</summary>
+<p>2023 年人口 140,967 万，65 岁及以上 21,676 万。2024 和 2025 年取统计数，这两年只预热经济与在建队列，投资按折旧权重分配。从 2026 年开始按各样本的人口、就业增长率递推。老年占比从 2025 年值按 24 年时间常数向 30% 逼近。把老年占比相对基期的增幅乘以 0.5，作为“其他服务”消费篮子的额外需要 aₜ。这个部门也包括许多非照护活动。</p>
+<div class="eq">c*ₜ = (Pₜ/P₀)(1+g)ᵗ，　Bₜ = 736678.9 + aₜ × 294359.3<br>sₜ = s∞ + (s₀−s∞) exp(−t/12)，　s₀ = 525068 / (525068+736678.9)<br>i*ₜ = c*ₜ Bₜ sₜ / [(1−sₜ) 525068]，　e*ₜ = (1+gₓ)ᵗ</div>
+<p>金额单位为亿元，t 从 2023 年开始计。s 是消费与固定资本形成合计中用于固定资本形成的目标份额。它不代表净投资率或 GDP 中的投资率。s∞ 是公民授权结果的外生代理，本文没有估计真实选民的理想点。目标增长率给定，因此不能把目标都达成后的增长率当成模型内生发现。</p></details>
+<details><summary>3　劳动、电力、资本和两类进口上限</summary>
+<p>按农林牧渔、采矿至建筑、批零及以后分为三组。将 2023 年三次产业就业 16,882、21,520、35,639 万人按组内劳动者报酬分摊。三组用电 1,278、60,745、16,694 亿千瓦时按组内电热气水中间投入分摊，生活用电 13,524 亿千瓦时随基础消费倍数变动。分摊是代理假设。电量只作为额外的可行性筛选条件，费用不重复加入产值。</p>
+<div class="eq">Σⱼ (就业₀ⱼ / x₀ⱼ) xⱼₜ ≤ 可用就业ₜ (1+gᴸ)ᵗ<br>Σⱼ (用电₀ⱼ / x₀ⱼ) xⱼₜ + 13524 cₜ ≤ 92241 [(1+gᴱ)(1+gᵉ)]ᵗ<br>Kⱼ₀ = 折旧ⱼ₀/δ，　Qⱼₜ = (xⱼ₀/uⱼ₀) (Kⱼₜ/Kⱼ₀)ᵅ (1+gᴷ)ᵗ，　xⱼₜ ≤ Qⱼₜ</div>
+<p>gᴸ 是劳动生产率增速，gᴱ 与 gᵉ 分别是可用电量和效率增速。工业部门基准利用率用 75.1%，农业、建筑和服务假设为 86%。5% 的折旧率反推中心 K₀ 约为表内年增加值的 3 倍。折旧来自真实表格，资本存量没有被直接观测。改变折旧也会改变这笔初始存量。采矿和机械电子进口分别以基期同类进口额的 112% 为初始上限，按外贸增速 gₓ 扩张。</p></details>
+<details><summary>4　年度配给与外汇闭合</summary>
+<p>每一倍出口也要消耗进口。设四个篮子的完全进口额为 μ = 1ᵀU，每 1 倍出口净收汇 b = 248877.7 − μ₄。消费、附加服务和投资每多交付一倍，先配上 μⱼ/b 倍出口，把相应出口的国内资源需求一起算进去。忽略净海外收入、资本流动、储备和价格变化。出口上限同时是外需目标。</p>
+<div class="eq">eₜ ≥ [(μ₁+aₜ μ₂)cₜ + μ₃ iₜ] / b，　eₜ ≤ e*ₜ<br>每轮可追加的比例 λ = min(1, minⱼ 剩余上限ⱼ / 该轮新增需求ⱼ)</div>
+<p>第一轮保人口与年龄调整的基期篮子，第二轮保不超过投资目标的折旧额，第三轮将剩余消费、投资和超过最低结汇需要的出口一同扩张。各轮都检查 20 个部门、劳动、电力、两类进口和出口市场共 25 项上限。缺货时记下第一个未能分足的层级和限制项。该方法给出所选优先次序下的可执行解，未对所有可能的替代路径求全局最优。</p>
+<p>最终执行量物量账和预算上限误差与原方案目标缺口分开测量。主扫描中归一化国产平衡、进口平衡和硬约束误差均小于 10⁻⁸。由于年鉴舍入，增加值与消费、投资、净出口之和并非精确相等，主扫描误差不超过基期增加值的 0.00007%。</p></details>
+<details><summary>5　投资流向、表决、在建工程与资本积累</summary>
+<p>固定资本形成产品列说明购买什么，例如建筑和设备。它没有逐一说明由哪个部门取得这些资产。这里只能用折旧份额 w 近似基期使用部门的权重。总投资不够补折旧时按折旧比例分。有余量时才做扩张选择。不同目的地所用投资品篮子相同，这是本模型的一项强简化。</p>
+<div class="eq">rⱼ = 所需总产出ⱼ / (可用能力ⱼ uⱼ₀) − 1<br>zⱼ ∝ wⱼ exp{clip[κ(rⱼ − Σᵢ wᵢrᵢ), −3, 3] + 0.25 hⱼ}<br>pₜ = 0.55 z + 0.45 pₜ₋₁，　p₀ = w<br>Jₜ = 维护分配 + 扩张总额 × [w + β bₜ (pₜ − w)]</div>
+<p>h 是基期消费引致产出占该部门三类用途引致产出的比例，扣除折旧加权均值。κ 调节缺口响应。设备部门的计划申报量乘 1 加偏差，实际资源核算仍用原需求。β 是社会决定的扩张份额。表决通过时 bₜ = 1，未通过时原规则取 0，授权版取 0.8。两种规则都对完整提案做同一种模拟表决。</p>
+<p>四组各 5 票。组别权重分别按就业、消费引致产出、各部门等权、折旧额归一化。等部门权重只能粗略代替地区利益。用已知在建队列计算按固定份额和按提案投产后两套资本 K̂。投票者比较部门压力的四次方损失。</p>
+<div class="eq">Lᵍ(K̂) = Σⱼ qᵍⱼ [(1+rⱼ)(Kⱼ/K̂ⱼ)ᵅ]⁴<br>赞成条件　1 − Lᵍ(完整提案) / Lᵍ(固定份额) &gt; τ<br>τ ∈ {0, 0.025%, 0.05%, 0.10%, 0.20%}</div>
+<p>每组五票依次采用上述五个阈值。需求维持当期，投产时共同技术趋势在两案相对比较中抵销。阈值、四次方和偏好均为实验构造。它们不代表居民的现实投票数据。表决改变扩张投资的部门去向，不能改变既有消费底线。</p>
+<div class="eq">Kₜ₊₁ = (1−δ)Kₜ + Jₜ₊₁₋ℓ，　ℓ ∈ {1,2,3}</div>
+<p>当年投资当年使用建设物资，最快下一年可用。在建项目用基期固定资本形成总额按 w 预填。冲击时损失现存资本，在建项目保持不变。该年所需替换额随受损存量减少，可能造成三重冲击下某些单项达成率略好于进口单一冲击的反直觉结果。未额外计入恢复原有设施的专项重建需求。</p></details>
+<details><summary>6　稳定性、尺度敏感性和有限差分</summary>
+<div class="eq">fₜ = min(cₜ/c*ₜ, iₜ/i*ₜ, eₜ/e*ₜ)<br>Dₜ = max{ |Y′ₜ/Yₜ − 1|, maxⱼ |K′ⱼₜ/Kⱼₜ − 1| }<br>S = [maxₜ₌₂₀₃₃…₂₀₃₅ Dₜ ≤ 0.009] 且 [maxₜ₌₂₀₃₄…₂₀₃₅ |fₜ−fₜ₋₁| ≤ 0.02]</div>
+<p>此处 fₜ 表示最低达成率。0.9% 是要求原来 1% 的扰动到第五年起至少缩小一成的试验门槛。带撇号的轨迹在 2028 年受微扰，其余参数完全相同。宏观检验只移除 D 中的逐行业资本要求。大冲击恢复另看 2031 年起第一次连续三年相对无冲击增加值偏离不超过 2% 的起始年。未恢复记 −1。</p>
+<p>另对每个部门分别施加正负 0.01% 与 1% 的资本扰动，计算 2028 年资本相对变化到各年资本相对变化的中心差分映射，并取最大奇异值。若投票跨越阈值，差分只是有限尺度响应。既不声称导数处处存在，也不把一次收缩当成全局李雅普诺夫证明。</p><div id="gainTable"></div>
+<p>这套诊断仍未涵盖所有可能的扰动方向、隐藏在建状态和政治策略。两批序列的种子为 202312 与 202624。第二批只复测授权方式，属于同一模型的数值复核。置信区间和现实概率需要对参数分布另取证据。</p></details>
+<h3>哪些制度问题仍然没有回答</h3>
+<p>模型把全国劳动和资金视为可跨部门使用的总量，没有逐省物流、职业技能匹配、分时电网、碳水上限和分户收入。它也没有居民真实的议价过程、共谋与策略学习、内生技术创新、价格形成、债务违约、政策信用或民主权利损失。因此它不能检验整套政治制度是否会长期维持民主，也不能单凭表中结果判定福利优劣。</p>
+<div class="note"><strong>我会如何修订上一版。</strong>公众先决定约束、方向和授权幅度，年内允许按公开规则分批执行。出现不可逆项目、居民权利争议或大额偏离时重新审议。把原定承诺、实际交付与修订后的目标分列，避免通过降低承诺改善考核结果。对外依赖和劳动短缺另做物资与岗位储备，不能期待更换计票制度替代真实资源。</div></section>
+<section id="refs"><div class="over">08　原始证据与复算</div><h2>数据出处与复算入口</h2>
+<ol class="refs">
+<li>国家统计局<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/sm03.htm">国民经济核算说明</a>、<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-23.jpg">表 3-23　2023 年非竞争型投入产出表</a>。录入国产、进口矩阵与六行初始投入、增加值及总投入。原始表格在研究包 data 文件夹。</li>
+<li>与<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-10.jpg">支出法 GDP</a>、<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-11.jpg">消费分项</a>及<a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202412/t20241227_1957915.html">2023 年 GDP 修订公告</a>交叉核对。人口见<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C02-04.jpg">表 2-4</a>，就业见<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C04-02.jpg">表 4-2</a>。</li>
+<li>国家统计局<a href="https://www.stats.gov.cn/sj/zxfb/202401/t20240116_1946617.html">2023 年工业产能利用率</a>、<a href="https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html">2024 年统计公报</a>、<a href="https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html">2024 年 GDP 最终核实</a>和<a href="https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html">2025 年统计公报</a>。</li>
+<li>国家能源局全社会用电量，见 <a href="https://prpq.nea.gov.cn/jnyw/10291.html">2023 年分项</a>、<a href="https://www.nea.gov.cn/20250120/4f7f249bac714e7693adecac996d742f/c.html">2024 年</a>及<a href="https://www.nea.gov.cn/20260121/715f79826488476a9162da7c8bd77c80/c.html">2025 年</a>。</li>
+<li><a href="https://documents1.worldbank.org/curated/en/846601594661216544/pdf/Estimating-Capital-Formation-and-Capital-Stock-by-Economic-Sector-in-China-The-Implications-for-Productivity-Growth.pdf#page=12">Herd（2020），世界银行工作论文</a>报告截至 2016 年的十年间非住宅资本平均折旧率约 4.9%。这只提供数量级参照，中心折旧率 5% 并非 2023 年全经济观测值。</li>
+<li><a href="https://zhuanlan.zhihu.com/p/2116118879420281512">陈元懿《民主计划经济的可行性、稳定性与制度边界》</a>。本研究沿用前次阅读整理的稳定性与目标残差区分、利用率投资规则和积累份额问题。本文没有复现其澳大利亚样本、效用函数、指示价迭代或年龄组投票。</li>
+</ol>
+<p>研究包内的 <b>model.py</b> 定义制度与经济约束，<b>simulate.py</b> 生成两批实验和中心情景，<b>checks.py</b> 复算稳定性、代表样本与十年分阶段结果，<b>anchor_test.py</b> 复核 2025 年资源定标，<b>build.py</b> 生成本报告。所有试算都能在本地完成。主要数据在 results 文件夹，查看 README.md 可找到每个指标的定义。</p>
+<p class="small">研究用途　·　基期 2023 年　·　历史对照 2024—2025 年　·　十年仿真 2026—2035 年。页面离线可用，只有外部参考资料需要联网。</p></section></main>
+<footer><div class="max"><strong>中国大陆民主计划经济动态仿真</strong>　<a href="#top">返回开头 ↑</a>　<a href="#paths">再试一个情景 ↑</a></div></footer>
+<script>
+'use strict';
+const Q=__MODEL_RESULTS__;
+
+
+const $=id=>document.getElementById(id);
+const val=id=>$(id).value;
+const number=(n,d=2)=>Number(n).toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const percent=(n,d=2)=>number(100*n,d)+'%';
+const table=(id,heads,rows,cls=[])=>{
+ $(id).innerHTML='<div class="scroll"><table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((row,i)=>'<tr class="'+(cls[i]||'')+'"><td>'+row.join('</td><td>')+'</td></tr>').join('')+'</tbody></table></div>';
+};
+const rules=Q.meta.rules,keys=Object.keys(rules),names=Object.values(rules),shocks=Q.meta.shocks,N=Q.meta.N;
+const cls=keys.map(r=>r==='plan'?'old':r==='band'?'hi':'');
+const label=(name,value,unit='')=>'<div class="stat"><small>'+name+'</small><b>'+value+' <em>'+unit+'</em></b></div>';
+const bar=(name,value,desc,color='#087564')=>'<div class="compare"><span>'+name+'</span><div class="bar"><i style="width:'+Math.max(0,Math.min(100,value*100))+'%;background:'+color+'"></i></div><b>'+desc+'</b></div>';
+const teal='#007669',rust='#b04d29',navy='#214c72';
+const colors=[navy,teal,rust,'#896e9d','#b88522'];
+function chart(id,lines,mark,percentScale=false,top=null,shade=null,reference=null){
+ const wid=Math.max(285,Math.floor($(id).getBoundingClientRect().width||720));
+ const height=wid<500?235:285, ml=percentScale?52:44,mr=20,mt=18,mb=32;
+ const maxY=top||Math.max(1,Math.ceil(Math.max(...lines.flatMap(l=>l.values))*1.08*2)/2);
+ const x=i=>ml+i*(wid-ml-mr)/9;
+ const y=v=>mt+(1-v/maxY)*(height-mt-mb);
+ const txt=(s,xx,yy,anchor='middle',fill='#4e6674')=>'<text x="'+xx+'" y="'+yy+'" text-anchor="'+anchor+'" fill="'+fill+'" font-size="12">'+s+'</text>';
+ let html='<svg role="img" aria-label="'+(percentScale?'扰动后部门资本相对偏差':'所选经济情景轨迹')+'" viewBox="0 0 '+wid+' '+height+'">';
+ if(shade)html+='<rect x="'+x(shade[0]-.5)+'" width="'+(x(shade[1]+.5)-x(shade[0]-.5))+'" y="'+mt+'" height="'+(height-mt-mb)+'" fill="#f6e4c8"/>';
+ for(let t=0;t<=4;t++){
+   const v=maxY*t/4;
+   html+='<path d="M'+ml+' '+y(v)+' H'+(wid-mr)+'" stroke="#d6dfdb"/>'+txt(percentScale?percent(v,1):number(v,2),ml-7,y(v)+4,'end');
+ }
+ for(const i of (wid<480?[0,2,5,7,9]:[0,1,2,3,4,5,6,7,8,9]))html+=txt(2026+i,x(i),height-9);
+ if(reference!==null)html+='<path d="M'+ml+' '+y(reference)+' H'+(wid-mr)+'" stroke="#987443" stroke-dasharray="4 4"/>';
+ for(const l of lines){
+   html+='<polyline points="'+l.values.map((v,i)=>x(i)+','+y(v)).join(' ')+'" stroke="'+l.color+'" stroke-width="'+(l.dash?2:2.65)+'" '+(l.dash?'stroke-dasharray="6 4"':'')+' fill="none" stroke-linejoin="round"/>';
+ }
+ if(mark!==null){
+    html+='<path d="M'+x(mark)+' '+mt+' V'+(height-mb)+'" stroke="#203e4a" stroke-width="1"/>';
+    for(const l of lines)html+='<circle cx="'+x(mark)+'" cy="'+y(l.values[mark])+'" r="4.5" fill="'+l.color+'" stroke="#fff" stroke-width="1.2"/>';
+ }
+ $(id).innerHTML=html+'</svg>';
+}
+for(const r of keys)$('policy').add(new Option(rules[r],r));
+for(const [k,s] of Object.entries(shocks))$('shock').add(new Option(s,k));
+$('policy').value='plan'; $('shock').value='joint';
+function drawPath(){
+ const rule=val('policy'),shock=val('shock'),i=Number(val('year'))-2026;
+ const z=Q.central[rule][shock],base=Q.central[rule].none;
+ const a=z[i],change=a[0]/base[i][0]-1;
+ const lines=[{label:'所选情景增加值',color:teal,values:z.map(t=>t[0])},
+ {label:'相同规则无冲击',color:navy,dash:true,values:base.map(t=>t[0])},
+ {label:'三类目标最低达成率',color:rust,values:z.map(t=>t[8])}];
+ $('legend').innerHTML=lines.map(l=>'<span><i style="background:'+l.color+'"></i>'+l.label+'</span>').join('')+'<span>增加值以 2023 年为 1，达成率 1 = 100%</span>';
+ $('yearNum').textContent=i+2026;
+ chart('line',lines,i,false,null,shock==='none'?null:[2,shock==='capital'?2:shock==='grid'?3:4]);
+ $('quick').innerHTML=label('当年增加值指数',number(a[0],3))+label('相对无冲击路径',percent(change))+label('最弱目标达成率',percent(a[8],1))+label('基期消费底线',percent(a[7],1));
+ const vote=a[20]===-1?'':('本轮为 '+a[20]+' 票赞成，'+(a[20]>=12?'执行全部调整。':rule==='band'?'执行已授权的八成调整。':'回到固定份额。'));
+ $('explain').innerHTML='<strong>'+val('year')+' 年 · '+(a[15]<0?'当年三类目标都能兑现':Q.meta.limits[a[15]]+'首先限制交付')+'。</strong> '+vote+' 该情景 10 年中有 '+z.filter(v=>v[8]<.95).length+' 年低于 95% 门槛。';
+ $('annualBars').innerHTML=['最终消费','固定资本形成','出口'].map((name,j)=>bar(name,a[4+j],percent(a[4+j],1),a[4+j]>=.95?teal:rust)).join('');
+ table('rowData',['指标','当年交付','当年目标或说明'],[
+ ['人均消费篮子',number(a[1],3)+' 倍',number(a[24],3)+' 倍，另加老龄需要'],
+ ['固定资本形成',number(a[2],3)+' 倍',number(a[25],3)+' 倍'],
+ ['出口',number(a[3],3)+' 倍',number(a[26],3)+' 倍'],
+ ['所需就业',number(a[29],0)+' 万人','可用劳动的 '+percent(a[11])],
+ ['用电量',number(a[30],0)+' 亿千瓦时','可用电量的 '+percent(a[12])],
+ ['进口',number(a[31]/1e4)+' 万亿元','直接及间接需求合计'],
+ ['投资品支出',number(a[34]/1e4)+' 万亿元','其中净扩张 '+number(a[16]*Q.audit.gfcf/1e4)+' 万亿元'],
+ ['资本期初量',number(a[9]/a[0])+' 倍','相对当年增加值'],
+ ['部门投资挪动量',number(a[21]*Q.audit.gfcf/1e4)+' 万亿元','相对固定份额的单边调动量'],
+ ['模拟赞成票',a[20]<0?'无表决':a[20]+' / 20','仅在有扩张的表决规则下记录']]);
+}
+['policy','shock','year'].forEach(k=>$(k).addEventListener('input',drawPath));
+document.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{$('year').value=b.dataset.y;drawPath()});
+$('export').onclick=()=>{
+ const rule=val('policy'),shock=val('shock');
+ const content=[['年份',...Q.meta.head,'首个限制项'],...Q.central[rule][shock].map((r,j)=>[2026+j,...r,Q.meta.limits[r[15]]||'无短缺'])].map(row=>row.join(',')).join('\r\n');
+ const a=document.createElement('a');a.download=rules[rule]+'_'+shocks[shock]+'.csv';
+ a.href=URL.createObjectURL(new Blob(['\ufeff'+content],{type:'text/csv;charset=utf-8'}));
+ document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+};
+table('compareAccounts',['口径 / 亿元','最终消费','固定资本形成','存货变动','净出口','合计'],[
+ ['投入产出表','736,678.9','525,068.0','11,871.6','27,346.8','1,300,965.3'],['支出法年鉴','734,595','523,590','8,740','27,347','1,294,272']]);
+table('accountRows',['部门','总产出 / 亿','增加值 / 亿','折旧 / 亿','进口 / 亿','国产乘数'],Q.accounts.map(r=>[r[0],...r.slice(1,5).map(n=>number(n,1)),number(r[5],3)]));
+const observed=[[.05,.037,.05,.051,98521],[.05,.039,.045,.054,103682]],historic=[];
+observed.forEach((row,i)=>{
+ const z=Q.warm;
+ historic.push([(2024+i)+' 统计',...row.slice(0,4).map(v=>percent(v,1)),number(row[4],0)]);
+ historic.push([(2024+i)+' 模拟',...[0,35,36,37].map(j=>percent(z[i][j]/(i?z[i-1][j]:1)-1)),number(z[i][30],0)]);
+});
+table('history',['年份与口径','总体','第一产业','第二产业','第三产业','用电量'],historic,['','old','','old']);
+table('anchor',['规则','基准','重估劳动','重估用电','共同重估'],Object.entries(Q.anchor).map(([k,a])=>[rules[k],...['default','jobs25','power25','both25'].map(m=>percent(a[m][1]))]));
+
+table('ruleTable',['投资规则','F 供给','S 稳定','F ∩ S','同时通过组数','平均最低达成率'],keys.map(k=>{
+ const z=Q.stats[k];return [rules[k],...z.n.map(n=>percent(n/N)),z.n[2],percent(z.mean)];
+}),cls);
+table('pairTable',['原表决规则对照','原规则明显好','原规则明显差','平均差 / 百分点','仅原规则达标','仅对照达标'],keys.filter(k=>k!=='plan').map(k=>{
+ const z=Q.paired[k];return [rules[k],z.win,z.lose,number(z.diff*100,5),z.prefer,z.lost]
+}));
+function thresholds(){
+ const i=$('cut').selectedIndex,j=$('tol').selectedIndex;
+ table('threshold',['规则','供给通过率 F','稳定通过率 S','全期最低达成率中位数'],keys.map(k=>[rules[k],percent(Q.stats[k].rate[i]),percent(Q.stats[k].altS[j]),percent(Q.stats[k].median[1])]),cls);
+}
+['cut','tol'].forEach(id=>$(id).onchange=thresholds);
+function sample(){
+ const ex=Q.checks.example;
+ chart('sample',[{color:rust,values:ex.plan.map(a=>a[0])},{color:teal,values:ex.band.map(a=>a[0])}],null,true,.02,null,.009);
+}
+table('macroTable',['稳定检查','原表决规则','八成授权','只用反馈公式'],[
+ ['原指标 S（含资本）',...['plan','band','auto'].map(k=>percent(Q.stats[k].n[1]/N))],
+ ['移除资本检查，仍要求末期平滑',...['plan','band','auto'].map(k=>percent(Q.checks[k].macro))],
+ ['只查总量与平滑，同时通过 F',...['plan','band','auto'].map(k=>percent(Q.checks[k].both))],
+ ['至少一年表决结果翻转',percent(Q.checks.plan.flip),percent(Q.checks.band.flip),'无表决']
+]);
+table('second',['第二批样本','F','S','同时满足','组数'],Object.entries(Q.robust.second).map(([label,q])=>[label,...q.n.map(n=>percent(n/N)),q.n[2]]),['old','','hi','','']);
+const fails=Q.stats.plan.failures.sort((a,b)=>b[1]-a[1]);
+$('bottlenecks').innerHTML=fails.map(([k,n])=>bar(k,n/(N-Q.stats.plan.n[0]),n+' 组',k==='劳动'?rust:teal)).join('');
+table('shockRows',['原规则中心情景','全期最低达成率','基期篮子最小覆盖','2028—30 增加值最大跌幅'],Object.entries(shocks).map(([k,label])=>{
+ const z=Q.central.plan[k];return [label,percent(Math.min(...z.map(a=>a[8]))),percent(Math.min(...z.map(a=>a[7]))),percent(Math.max(0,...[2,3,4].map(j=>1-z[j][0]/Q.central.plan.none[j][0])))];
+}),['','','','','old','']);
+table('replaceRows',['替代比例','冲击期最低达成','增加值最大跌幅','无冲击最低达成','2028 进口 / 万亿'],Object.entries(Q.robust.substitution).map(([k,r])=>[percent(Number(k),0),percent(r[0]),percent(r[1]),percent(r[2]),number(r[4]/10000)]));
+table('tailRows',['设备进口剩余上限','基期消费最小覆盖','三类目标最低达成','2028 年增加值指数'],Q.robust.tail.map(r=>[percent(r[0],0),percent(r[1]),percent(r[2]),number(r[3],3)]));
+const grid=Q.robust.grid;
+const heatColor=z=>z>=.95?'#087665':z>=.85?'#77b6a2':z>=.70?'#e7c88e':z>=.50?'#d68856':'#a34126';
+$('heatkey').innerHTML=['≥95%','85–95%','70–85%','50–70%','<50%'].map((label,i)=>'<span><i style="background:'+heatColor([.97,.9,.78,.58,.4][i])+'"></i>'+label+'</span>').join('');
+const cells=[];
+for(let h=22;h>=0;h--){
+ for(let w=0;w<=22;w++){
+  const z=grid.z[h][w],b=document.createElement('button');
+  b.className='cell';b.style.background=heatColor(z);
+  b.title='目标 '+percent(grid.x[w],3)+'，生产率 '+percent(grid.y[h],3)+'，最低达成 '+percent(z);
+  b.setAttribute('aria-label',b.title);b.tabIndex=-1;
+  b.onclick=()=>{$('goal').value=w;$('prod').value=h;cell()};
+  $('heat').appendChild(b);cells.push(b);
+ }
+}
+function cell(){
+ const i=Number(val('goal')),j=Number(val('prod')),z=grid.z[j][i];
+ $('gv').textContent=percent(grid.x[i],3);
+ $('pv').textContent=percent(grid.y[j],3);
+ cells.forEach((b,k)=>b.classList.toggle('sel',k===(22-j)*23+i));
+ const possible=grid.x.filter((x,k)=>grid.z[j][k]>=.95);
+ $('cellResult').innerHTML='<strong>全期最低达成率 '+percent(z)+'</strong><br>'+(z>=.95?'达到':'低于')+'逐年 95% 的要求。'+(possible.length?'这一行已测试的合格目标最高为 '+percent(Math.max(...possible),3)+'。':'这一行没有目标通过。');
+}
+$('central').onclick=()=>{$('goal').value=10;$('prod').value=10;cell()};
+$('push').onclick=()=>{$('goal').value=18;$('prod').value=10;cell()};
+$('goal').oninput=cell;$('prod').oninput=cell;
+table('horizon',['规则','2026–27','至 2029','至 2031','至 2033','至 2035'],keys.map(k=>[rules[k],...Q.checks[k].horizon.map(n=>percent(n))]),cls);
+table('parameters',['参数','中心值','区间','秩相关','低组 F','高组 F'],Object.entries(Q.sensitivity).sort((a,b)=>Math.abs(b[1].rho[0])-Math.abs(a[1].rho[0])).map(([k,s])=>{
+ const [c,l,h,title]=Q.meta.params[k];
+ return [title,c,l+' 至 '+h,number(s.rho[0],3),percent(s.low),percent(s.high)];
+}));
+table('policyTest',['覆盖条件','F 通过率','平均最低达成','期末人均篮子倍数均值','通过年占比'],Object.entries(Q.robust.policy).map(([label,r])=>[label,percent(r[0]),percent(r[1]),number(r[2],3),percent(r[3])]));
+table('gainTable',['中心情景','2033 微小扰动增益','2035 微小扰动增益','2035 扰动 1% 增益','翻票方向数 / 40'],keys.map(k=>{
+ const p=Q.gains[k+'0.0001'],r=Q.gains[k+'0.01'];return [rules[k],number(p[1],3),number(p[0],3),number(r[0],3),r[4]];
+}),cls);
+let relayout;
+function render(){drawPath();sample()}
+window.addEventListener('resize',()=>{clearTimeout(relayout);relayout=setTimeout(render,80)});
+const expand=[...document.querySelectorAll('details')];let before;
+window.onbeforeprint=()=>{if(!before)before=expand.map(d=>d.open);expand.forEach(d=>d.open=true);render()};
+window.onafterprint=()=>{if(before)expand.forEach((d,i)=>d.open=before[i]);before=null;render()};
+render();thresholds();cell();
+</script></body></html>

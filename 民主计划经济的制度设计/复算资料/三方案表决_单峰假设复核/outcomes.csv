@@ -1,0 +1,8 @@
+﻿rule,exposed,profitable,exposed_single,one_off,two_off,majority_fail,epsilon
+median,36,96,0,24,12,0,1.0
+cw_fixed,24,36,0,24,0,0,1.0
+cw_extreme,24,36,0,12,12,0,1.0
+cw_lottery,48,108,12,24,12,0,0.3333333333333333
+cw_keep_sp,36,72,0,24,12,0,0.5
+majority_lottery,48,288,12,24,12,0,0.3333333333333333
+random_rep,0,0,0,0,0,144,0.0
